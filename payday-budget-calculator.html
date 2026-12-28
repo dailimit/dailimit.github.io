@@ -1,0 +1,112 @@
+---
+layout: null
+permalink: /payday-budget-calculator/
+---
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Daily Budget Calculator Until Payday | Dailimit</title>
+  <meta name="description" content="Calculate your daily budget until payday for free. Enter your balance and a payday, then see how a purchase changes today’s spending money and tomorrow’s limit.">
+  <link rel="canonical" href="https://dailimit.github.io/payday-budget-calculator/">
+  <link rel="alternate" hreflang="en" href="https://dailimit.github.io/payday-budget-calculator/">
+  <link rel="alternate" hreflang="fi" href="https://dailimit.github.io/fi/paivabudjettilaskuri/">
+  <link rel="alternate" hreflang="x-default" href="https://dailimit.github.io/payday-budget-calculator/">
+  <link rel="icon" href="/assets/dailimit-icon.webp" type="image/webp">
+  <link rel="stylesheet" href="/styles.css">
+  <meta name="theme-color" content="#111916">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Dailimit">
+  <meta property="og:title" content="Daily Budget Calculator Until Payday | Dailimit">
+  <meta property="og:description" content="Calculate your daily budget until payday for free. Enter your balance and a payday, then see how a purchase changes today’s spending money and tomorrow’s limit.">
+  <meta property="og:url" content="https://dailimit.github.io/payday-budget-calculator/">
+  <meta property="og:image" content="https://dailimit.github.io/assets/today-v18.png">
+  <script src="/assets/payday-calculator.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="masthead wrap">
+    <a class="wordmark" href="/" aria-label="Dailimit home">
+      <img src="/assets/dailimit-icon.webp" width="36" height="36" alt="">Dailimit
+    </a>
+    <nav aria-label="Page links">
+      <a href="/">About Dailimit</a>
+      <a href="/fi/paivabudjettilaskuri/" lang="fi" hreflang="fi">Suomeksi</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="calculator wrap" aria-labelledby="headline">
+      <h1 id="headline">Daily budget calculator</h1>
+      <p class="lead">See how much you can spend each day until payday. Enter your balance after bills and your next payday. Add a purchase to see what would change tomorrow.</p>
+
+      <button class="sample" id="lunch" type="button" hidden>Try the $12 lunch example</button>
+      <div class="calculator-grid">
+        <form class="calculator-form" id="payday-calculator" novalidate>
+          <div class="calculator-field">
+            <label for="amount">Money left to spend</label>
+            <input id="amount" type="text" inputmode="decimal" placeholder="600.00" autocomplete="off" required
+              data-error="Enter an amount of zero or more, with up to two decimal places. Use a space to separate thousands.">
+          </div>
+          <div class="calculator-field">
+            <label for="payday">Next payday</label>
+            <input id="payday" type="date" required aria-describedby="payday-help" data-error="Choose a payday after today.">
+            <p class="calculator-help" id="payday-help">The budget covers today through the day before payday.</p>
+          </div>
+          <div class="calculator-field">
+            <label for="currency">Currency</label>
+            <select id="currency">
+              <option value="USD">US dollar ($)</option>
+              <option value="EUR">Euro (€)</option>
+              <option value="GBP">British pound (£)</option>
+            </select>
+          </div>
+          <div class="calculator-field">
+            <label for="spent">Spending today (optional)</label>
+            <input id="spent" type="text" inputmode="decimal" placeholder="0.00" autocomplete="off" aria-describedby="spent-help" data-error="Enter zero or a positive amount with up to two decimal places.">
+            <p class="calculator-help" id="spent-help">Only include spending you haven’t already deducted from the balance above.</p>
+          </div>
+          <p class="calculator-error" id="calculation-error" role="alert" hidden></p>
+          <button type="submit" class="button">Calculate daily budget</button>
+          <noscript><p class="calculator-help">Enable JavaScript to use the calculator. The example below shows how the calculation works.</p></noscript>
+        </form>
+
+        <div class="calculator-result" id="results" tabindex="-1">
+          <div id="daily-result" aria-live="polite" aria-atomic="true">
+            <h2 id="daily-label">Daily budget</h2>
+            <output for="amount payday currency" aria-labelledby="daily-label">–</output>
+            <p class="calculator-help" id="daily-details" hidden>Days until payday <strong id="result-days"></strong></p>
+            <dl class="breakdown" id="breakdown" hidden>
+              <div><dt id="today-label">Left today</dt><dd id="today-total"></dd></div>
+              <div><dt>Remaining balance</dt><dd id="balance-total"></dd></div>
+              <div id="tomorrow-row"><dt>Per day from tomorrow</dt><dd id="tomorrow-total"></dd></div>
+            </dl>
+            <p class="calculator-help" id="scenario-note" hidden></p>
+          </div>
+          <div class="calculator-app">
+            <p>Want to see what’s left after each purchase? Log your expenses in Dailimit.</p>
+            <a class="button" href="https://play.google.com/store/apps/details?id=com.dailimit.app&amp;hl=en&amp;referrer=utm_source%3Ddailimit_calculator_en%26utm_medium%3Dreferral%26utm_campaign%3Ddailimit_launch_2027%26utm_content%3Dpayday_calculator_en">Get Dailimit on Google Play</a>
+            <p class="platform">Free, offline and ad-free on Android</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="calculator-example wrap" aria-labelledby="example-title">
+      <h2 id="example-title">How to calculate a daily budget until payday</h2>
+      <p>Set aside any bills you still need to pay. Divide the money left by the number of days until payday. Count today and stop at the day before payday.</p>
+      <p>With $600 for 30 days, your daily limit is $20. Spend $12 on lunch and you have $8 left today. The remaining $588 divided over 29 days gives you about $20.28 a day from tomorrow.</p>
+      <p><a href="/how-to-calculate-a-daily-budget/">Which bills and days should I count?</a> &nbsp; <a href="/how-much-can-i-spend-until-payday/">What if I go over today’s limit?</a></p>
+    </section>
+  </main>
+
+  <footer class="footer wrap">
+    <a class="wordmark" href="/">Dailimit</a>
+    <nav aria-label="Footer links">
+      <a href="/">About the app</a>
+      <a href="/privacy/">App privacy policy</a>
+    </nav>
+  </footer>
+</body>
+</html>
