@@ -1,0 +1,127 @@
+---
+layout: null
+permalink: /weekly-budget-planner/
+---
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Free Weekly Budget Planner &amp; Printable PDF | Dailimit</title>
+  <meta name="description" content="Plan seven days of spending, reserve money for bigger purchases and print a daily budget with space to track actual costs. Free and no sign-up.">
+  <link rel="canonical" href="https://dailimit.github.io/weekly-budget-planner/">
+  <link rel="icon" href="/assets/dailimit-icon.webp" type="image/webp">
+  <link rel="stylesheet" href="/styles.css">
+  <meta name="theme-color" content="#111916">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Dailimit">
+  <meta property="og:title" content="Weekly budget planner">
+  <meta property="og:description" content="Plan seven days of spending, reserve money for bigger purchases and print a daily budget with space to track actual costs. Free and no sign-up.">
+  <meta property="og:url" content="https://dailimit.github.io/weekly-budget-planner/">
+  <meta property="og:image" content="https://dailimit.github.io/dailimit-daily-budget-android.png">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Dailimit", "item": "https://dailimit.github.io/"}, {"@type": "ListItem", "position": 2, "name": "Weekly budget planner", "item": "https://dailimit.github.io/weekly-budget-planner/"}]}</script>
+<style>
+.week{max-width:54rem;margin:auto;padding-block:2.1rem;border-bottom:1px solid var(--line);font-variant-numeric:tabular-nums}
+.week h1{font-size:clamp(2rem,4vw,3.8rem);letter-spacing:-.05em}
+.week p,.week .bottom span,.figure span:last-child{color:var(--muted);font-size:.94rem}
+.week .intro{font-size:1.13rem;max-width:68ch;margin:.85rem 0 1.6rem}
+.top{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center}
+.figure{border-radius:1rem;background:var(--panel);padding:1.1rem 1.3rem;display:grid;overflow-wrap:anywhere}
+.figure strong{font-size:clamp(1.7rem,3vw,2.4rem);line-height:1.4;color:var(--mint)}
+.week input,.week select,.week button{font:inherit;border:1px solid #536a5c;color:var(--text);background:var(--panel);border-radius:.5rem;padding:.38em .6em;min-height:44px;min-width:0}
+.week button,.week select{cursor:pointer}
+.week button{color:var(--mint)}
+.week button.button,.guide-body a.button{background:var(--mint);color:var(--ink);font-weight:650;padding:.65rem 1.1rem}
+.week button:disabled{opacity:.55;cursor:default}
+.week button:hover:not(:disabled){border-color:var(--mint)}
+.week :focus-visible{outline:2px solid var(--mint);outline-offset:2px}
+.funds,.tools{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap}
+.funds{margin:.4rem 0;flex-wrap:nowrap}
+.funds input{width:100%;font-size:1.2rem}
+.tools{margin:1.35rem 0 .65rem}
+.tools label{margin-right:auto}
+.tools label select{margin-left:.3rem}
+.week input[aria-invalid=true]{border:2px solid #ffb59a}
+.figure .warn{color:#ffb59a}
+.week table{border-collapse:collapse;width:100%;margin-top:.7rem;table-layout:fixed}
+.week th,.week td{border-bottom:1px solid var(--line);text-align:right;padding:.38rem 0;overflow-wrap:anywhere}
+.week th:first-child{text-align:left;width:26%}
+.week th:nth-child(2){width:34%}
+.week thead th{color:var(--muted);line-height:1.2;font-size:.92em;padding-bottom:.75rem}
+.week td input{width:min(100%,10rem);text-align:right}
+.week tfoot>*{color:var(--mint);font-weight:700}
+.week tfoot td,.week tfoot th{padding-block:.8rem}
+.bottom{justify-content:space-between}
+.paper{display:none}
+@media(max-width:700px){.top{grid-template-columns:1fr;gap:1rem}.week .tools label{width:100%}.week tbody th{font-size:.85rem}.week th:first-child{width:29%}.week td input{padding-inline:.25rem}.week{padding-top:1.5rem}}
+@media print{
+ @page{margin:14mm}
+ :root{color-scheme:light;--text:#111;--bg:white;--muted:#333;--mint:#111;--panel:white;--line:#aaa}
+ .masthead,.footer,.tools,.guide-body,.intro,.skip,#help,.week td input,.top>div:first-child{display:none!important}
+ .week .paper{display:revert}
+ .guide.wrap,.week{width:100%;max-width:none;padding:0;margin:0}
+ .week h1{font-size:21pt}
+ .week table{font-size:10pt}
+ .week th:first-child,.week th:nth-child(2){width:23%}
+ .week th,.week td{padding:.75rem .4rem;border:1px solid #aaa}
+ .top{display:block}.figure{padding:.8rem 0}.figure strong{font-size:18pt}
+ .week p.paper{margin-top:1rem}
+}
+.tools a{color:var(--mint)}.week .bottom span{flex-basis:100%}.top>*{min-width:0}.week input::placeholder{color:var(--muted)}
+</style>
+<script defer src="/weekly-plan.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="masthead wrap">
+    <a class="wordmark" href="/" aria-label="Dailimit home"><img src="/assets/dailimit-icon.webp" width="36" height="36" alt="">Dailimit</a>
+    <nav aria-label="Page links"><a href="/">About the app</a><a href="/payday-budget-calculator/">Budget calculator</a><a href="/#budget-guides">Guides</a></nav>
+  </header>
+  <main id="main">
+    <article class="guide wrap">
+<section class="week" aria-labelledby="week-title">
+  <h1 id="week-title">Weekly budget planner</h1>
+  <p class="intro">How much can you spend each day if you have a big purchase coming up? Enter your seven-day budget and set aside planned costs. The rest is split across the week.</p>
+  <noscript>Turn on JavaScript to edit the plan. The example below works on paper too.</noscript>
+  <div class="top">
+    <div><label for="money">Weekly spending money</label><div class="funds"><input id="money" inputmode="decimal" value="210" autocomplete="off" maxlength="12"><select id="currency" aria-label="Currency"><option>USD</option><option>EUR</option><option>GBP</option><option>CAD</option><option>AUD</option><option>INR</option><option>BRL</option><option>PLN</option><option>CHF</option><option>NZD</option><option>MXN</option><option>ZAR</option></select></div>
+    <p>Use the balance after bills. Leave out expenses you’ve already deducted.</p></div>
+    <div class="figure" role="status" aria-atomic="true"><span id="what">Per day after planned costs</span><strong id="amount">$20.00</strong><span id="detail">$210.00 − $70.00 = $140.00 for 7 days</span></div>
+  </div>
+  <div class="tools"><label>Start on <select id="start"><option value="0">Monday</option><option value="1">Tuesday</option><option value="2">Wednesday</option><option value="3">Thursday</option><option value="4">Friday</option><option value="5">Saturday</option><option value="6">Sunday</option></select></label><button id="empty" type="button">Clear costs</button><button type="button" id="sample">Use example</button></div>
+  <p id="help">Enter a total for each day’s planned purchases. Leave a day blank if you have none. The daily total includes those purchases.</p>
+  <table aria-describedby="help">
+    <thead><tr><th scope="col">Day</th><th scope="col">Planned costs</th><th scope="col">Daily total</th><th class="paper" scope="col">Actual spending</th></tr></thead>
+    <tbody><tr><th scope="row">Monday</th><td><input inputmode="decimal" autocomplete="off" maxlength="12" value="50" placeholder="0" aria-label="Monday planned costs"><span class="paper">$50.00</span></td><td><output aria-label="Monday total">$70.00</output></td><td class="paper"></td></tr>
+<tr><th scope="row">Tuesday</th><td><input inputmode="decimal" autocomplete="off" maxlength="12" value="" placeholder="0" aria-label="Tuesday planned costs"><span class="paper">$0.00</span></td><td><output aria-label="Tuesday total">$20.00</output></td><td class="paper"></td></tr>
+<tr><th scope="row">Wednesday</th><td><input inputmode="decimal" autocomplete="off" maxlength="12" value="" placeholder="0" aria-label="Wednesday planned costs"><span class="paper">$0.00</span></td><td><output aria-label="Wednesday total">$20.00</output></td><td class="paper"></td></tr>
+<tr><th scope="row">Thursday</th><td><input inputmode="decimal" autocomplete="off" maxlength="12" value="" placeholder="0" aria-label="Thursday planned costs"><span class="paper">$0.00</span></td><td><output aria-label="Thursday total">$20.00</output></td><td class="paper"></td></tr>
+<tr><th scope="row">Friday</th><td><input inputmode="decimal" autocomplete="off" maxlength="12" value="" placeholder="0" aria-label="Friday planned costs"><span class="paper">$0.00</span></td><td><output aria-label="Friday total">$20.00</output></td><td class="paper"></td></tr>
+<tr><th scope="row">Saturday</th><td><input inputmode="decimal" autocomplete="off" maxlength="12" value="20" placeholder="0" aria-label="Saturday planned costs"><span class="paper">$20.00</span></td><td><output aria-label="Saturday total">$40.00</output></td><td class="paper"></td></tr>
+<tr><th scope="row">Sunday</th><td><input inputmode="decimal" autocomplete="off" maxlength="12" value="" placeholder="0" aria-label="Sunday planned costs"><span class="paper">$0.00</span></td><td><output aria-label="Sunday total">$20.00</output></td><td class="paper"></td></tr>
+</tbody>
+    <tfoot><tr><th scope="row">Week</th><td id="reserved">$70.00</td><td id="total">$210.00</td><td class="paper"></td></tr></tfoot>
+  </table>
+  <div class="tools bottom"><button class="button" type="button" id="print">Print or save as PDF</button><a href="/dailimit-weekly-budget.pdf" download>Download blank PDF</a><span>Amounts stay in this tab. The planner doesn’t save entries.</span></div>
+  <p class="paper">Week of _____________________ &nbsp; Currency <span id="unit">USD</span> &nbsp; · &nbsp; dailimit.github.io/weekly-budget-planner/</p>
+</section>
+<div class="guide-body">
+  <h2>How do I split $210 across a week?</h2>
+  <p>Suppose you plan to spend $50 on groceries on Monday and $20 on a ticket on Saturday. That leaves $140 for everyday spending, or <strong>$20 per day</strong>. Monday’s total is $70, Saturday’s is $40 and the other five days are $20 each.</p>
+  <p>Try changing Saturday’s ticket to $34. The extra $14 reduces the everyday allowance by $2 per day. If your planned costs exceed the week’s budget, the planner shows the shortfall.</p>
+  <h2>What if my week starts on payday?</h2>
+  <p>Choose your first day above. Costs stay with their weekday when the order changes. For a pay period longer or shorter than a week, use the <a href="/payday-budget-calculator/">daily budget calculator until payday</a> first. Multiply its daily amount by seven to estimate one full week.</p>
+  <h2>How do I track the plan?</h2>
+  <p>Print the table or <a href="/dailimit-weekly-budget.pdf">download the blank weekly budget template (PDF)</a>. Write what you actually spent in the last column. For a phone alternative, set up a seven-day budget in <a href="/">Dailimit for Android</a>. Enter the full $210 and record the groceries and ticket when you pay. If you enter only the $140 left after setting them aside, leave both purchases out of the app.</p>
+  <p>This planner reserves money for specific days. The app recalculates your daily limit from the remaining balance as you log purchases. You enter your budget separately in each.</p>
+  <p><a class="button" href="https://play.google.com/store/apps/details?id=com.dailimit.app&amp;referrer=utm_source%3Ddailimit_website%26utm_medium%3Dreferral%26utm_campaign%3Ddailimit_launch_2027%26utm_content%3Dweekly-budget-planner">Get Dailimit on Google Play</a></p>
+  <p><a href="/daily-budget-widget-android/">Check today’s balance on your Android home screen</a></p>
+</div>
+    </article>
+  </main>
+  <footer class="footer wrap">
+    <a class="wordmark" href="/">Dailimit</a>
+    <nav aria-label="Footer links"><a href="/privacy/">App privacy policy</a><a href="https://play.google.com/store/apps/details?id=com.dailimit.app&amp;referrer=utm_source%3Ddailimit_website%26utm_medium%3Dreferral%26utm_campaign%3Ddailimit_launch_2027%26utm_content%3Dweekly-budget-planner">Google Play</a></nav>
+  </footer>
+</body>
+</html>
