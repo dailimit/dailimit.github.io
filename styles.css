@@ -427,3 +427,26 @@ html { scroll-padding-top: 1.5rem; }
 .policy-text { max-width: 46rem; overflow-wrap: anywhere; color: var(--muted); }
 .policy-text h2 { font-size: 1.4rem; margin-top: 1.5rem; color: var(--text); letter-spacing: -.025em; }
 .policy-text p { margin-top: .75rem; }
+
+/* Calculator period selector */
+.budget-period { min-inline-size: 0; border: 0; padding: 0; margin: 0; }
+.budget-period legend { padding: 0; margin-bottom: .35rem; font-weight: 650; }
+.period-switch { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .25rem; padding: .25rem; border: 1px solid #536a5c; border-radius: .65rem; background: var(--bg); }
+.period-switch label { display: grid; position: relative; cursor: pointer; }
+.period-switch input { position: absolute; width: 1px; height: 1px; opacity: 0; }
+.period-switch span { display: grid; place-items: center; padding: .55rem .25rem; min-height: 2.75rem; border-radius: .45rem; line-height: 1.3; font-weight: 600; text-align: center; overflow-wrap: anywhere; color: var(--muted); }
+.period-switch input:checked + span { color: var(--ink); background: var(--mint); }
+.period-switch input:focus-visible + span { outline: 2px solid var(--text); outline-offset: 2px; }
+.period-switch label:hover input:not(:checked) + span { color: var(--text); background: var(--panel); }
+.calculator-app p a { color: var(--mint); }
+@media (forced-colors: active) { .period-switch input:checked + span { outline: 2px solid Highlight; } }
+
+.example strong, .screens strong { color: var(--text); }
+.screens a, .questions a { color: var(--mint); }
+.choices th, .choices td { overflow-wrap: anywhere; }
+@media (min-width: 48.01rem) {
+  .calculator-result { position: sticky; top: 1.25rem; }
+}
+@media (max-width: 32rem) {
+  .guide-hero .button, .calculator-app .button { text-align: center; }
+}

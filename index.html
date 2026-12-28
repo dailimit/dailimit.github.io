@@ -33,10 +33,12 @@
     "installUrl": "https://play.google.com/store/apps/details?id=com.dailimit.app",
     "sameAs": "https://play.google.com/store/apps/details?id=com.dailimit.app",
     "image": "https://dailimit.github.io/assets/dailimit-icon.webp",
+    "featureList": ["Daily spending limit until payday", "Balance after bills", "Manual expense tracking", "Android home screen widget"],
     "screenshot": [
       "https://dailimit.github.io/assets/today-v18.png",
       "https://dailimit.github.io/assets/overview-v18.png",
-      "https://dailimit.github.io/assets/spending.png"
+      "https://dailimit.github.io/assets/spending.png",
+      "https://dailimit.github.io/dailimit-widget-android.png"
     ],
     "inLanguage": "en",
     "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
@@ -79,16 +81,17 @@
         </ul>
       </div>
       <figure class="hero-media">
-        <img class="screen" src="/assets/today-v18.png" width="1080" height="2400" alt="Dailimit Today screen showing $8 left, $12 spent, and the limits for today and tomorrow">
-        <figcaption>Spending left today and the limits for today and tomorrow</figcaption>
+        <img class="screen" fetchpriority="high" src="/assets/today-v18.png" width="1080" height="2400" alt="Dailimit Today screen showing $8 left, $12 spent, and the limits for today and tomorrow">
+        <figcaption>Today shows $8 left after a $12 lunch</figcaption>
       </figure>
     </section>
 
     <section class="example" aria-labelledby="example-title">
       <div class="wrap example-inner">
         <div>
-          <h2 id="example-title">What does $600 over 30 days look like?</h2>
-          <p>A $12 lunch leaves $8 of today’s $20 limit. If you spend nothing else today, you’ll have $588 for the next 29 days, or about $20.28 a day.</p>
+          <h2 id="example-title">How much can I spend today?</h2>
+          <p>Start with $705. In <strong>Balance</strong>, set aside $65 for electricity and $40 for internet. That leaves $600 until payday. With 30 days to go, your daily budget is <strong>$20</strong>.</p>
+          <p>Log a $12 lunch and <strong>Today</strong> shows $8 left. If that’s all you spend, the remaining $588 gives you about $20.28 a day for the next 29 days.</p>
         </div>
         <dl class="amounts">
           <div><dt>Daily limit</dt><dd>$20</dd></div>
@@ -104,15 +107,15 @@
         <figure>
           <img class="screen" src="/assets/overview-v18.png" width="1080" height="2400" loading="lazy" decoding="async" alt="Dailimit Overview showing the days left, remaining budget, and total spent">
           <figcaption>
-            <h3>Set your budget and payday</h3>
-            <p>Enter what you have available to spend and choose your next payday. Overview shows your remaining budget, total spending for the period, and days left.</p>
+            <h3>Work out your budget after bills</h3>
+            <p>In <strong>Overview</strong>, choose your next payday. Enter what’s available after bills or tap <strong>Help me calculate</strong> to subtract upcoming payments in Balance. <a href="/how-to-calculate-a-daily-budget/">See which bills to count</a>.</p>
           </figcaption>
         </figure>
         <figure>
           <img class="screen" src="/assets/spending.png" width="1080" height="2400" loading="lazy" decoding="async" alt="Dailimit Spending screen listing a $3.50 coffee and $8.50 in groceries">
           <figcaption>
             <h3>Log purchases as you go</h3>
-            <p>Record an expense in the app. Today shows what’s left to spend, what you’ve spent, today’s limit, and tomorrow’s estimated limit. You can edit entries in Spending.</p>
+            <p>Record a purchase in <strong>Today</strong> to see what’s left for the day and how tomorrow’s limit changes. Tap <strong>Spending</strong> to edit an entry or remove a duplicate.</p>
           </figcaption>
         </figure>
       </div>
@@ -136,8 +139,12 @@
           <dd>Yes. Choose the date your money needs to last until, and enter the amount available for that period.</dd>
         </div>
         <div>
-          <dt>How is tomorrow’s spending limit calculated?</dt>
-          <dd>Dailimit divides the balance remaining after recorded expenses by the number of days left from tomorrow until payday.</dd>
+          <dt>Does unused money roll over?</dt>
+          <dd>Yes. The $8 left after lunch stays in your budget. Spread across 29 days, it adds about 28 cents to each day. <a href="/how-much-can-i-spend-until-payday/">See what changes if you go over today’s limit</a>.</dd>
+        </div>
+        <div>
+          <dt>Can I see my daily budget on my Android home screen?</dt>
+          <dd>Yes. The <a href="/daily-budget-widget-android/">Dailimit widget</a> shows how much you have left today or how far you’ve gone over. Tap it to open Today and log a purchase.</dd>
         </div>
         <div>
           <dt>Can I use Dailimit offline?</dt>
@@ -151,9 +158,9 @@
     </section>
     <section class="guide-index wrap" aria-labelledby="guides" id="budget-guides">
       <h2 id="guides">Daily budgeting guides</h2>
-      <ul><li><a href="/how-to-calculate-a-daily-budget/">How to calculate a daily budget until payday</a></li><li><a href="/how-much-can-i-spend-until-payday/">How much can I spend each day until payday?</a></li><li><a href="/offline-budget-app-android/">Budgeting offline on Android</a></li><li><a href="/daily-budget-original-alternative-android/">An Android alternative to Daily Budget Original</a></li></ul>
+      <ul><li><a href="/how-to-calculate-a-daily-budget/">How to calculate a daily budget until payday</a></li><li><a href="/how-much-can-i-spend-until-payday/">How much can I spend each day until payday?</a></li><li><a href="/offline-budget-app-android/">Budgeting offline on Android</a></li><li><a href="/daily-budget-original-alternative-android/">An Android alternative to Daily Budget Original</a></li><li><a href="/daily-budget-widget-android/">How to add a daily budget widget on Android</a></li></ul>
     </section>
-    <section class="wrap legacy-privacy" aria-label="App privacy policy">
+    <section data-nosnippet class="wrap legacy-privacy" aria-label="App privacy policy">
       <details>
         <summary>Privacy Policy</summary>
         <div class="policy-text">

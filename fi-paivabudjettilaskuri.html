@@ -8,21 +8,22 @@ permalink: /fi/paivabudjettilaskuri/
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Päiväbudjettilaskuri palkkapäivään asti | Dailimit</title>
-  <meta name="description" content="Paljonko voit käyttää rahaa päivässä ennen palkkapäivää? Syötä käyttövarasi ja seuraava palkkapäivä, niin laskuri näyttää päiväbudjettisi.">
+  <meta name="description" content="Laske päiväbudjetti palkkapäivän tai päivien määrän perusteella. Varaa rahaa laskuihin ja katso, paljonko voit käyttää tänään ja huomisesta alkaen.">
   <link rel="canonical" href="https://dailimit.github.io/fi/paivabudjettilaskuri/">
   <link rel="alternate" hreflang="en" href="https://dailimit.github.io/payday-budget-calculator/">
   <link rel="alternate" hreflang="fi" href="https://dailimit.github.io/fi/paivabudjettilaskuri/">
   <link rel="alternate" hreflang="x-default" href="https://dailimit.github.io/payday-budget-calculator/">
   <link rel="icon" href="/assets/dailimit-icon.webp" type="image/webp">
-  <link rel="stylesheet" href="/styles.css">
+  <link rel="stylesheet" href="/styles.css?v=2">
   <meta name="theme-color" content="#111916">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Dailimit">
   <meta property="og:title" content="Päiväbudjettilaskuri palkkapäivään asti | Dailimit">
-  <meta property="og:description" content="Paljonko voit käyttää rahaa päivässä ennen palkkapäivää? Syötä käyttövarasi ja seuraava palkkapäivä, niin laskuri näyttää päiväbudjettisi.">
+  <meta property="og:description" content="Laske päiväbudjetti palkkapäivän tai päivien määrän perusteella. Varaa rahaa laskuihin ja katso, paljonko voit käyttää tänään ja huomisesta alkaen.">
   <meta property="og:url" content="https://dailimit.github.io/fi/paivabudjettilaskuri/">
   <meta property="og:image" content="https://dailimit.github.io/assets/fi-today-v18.png">
-  <script src="/assets/payday-calculator.js" defer></script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Dailimit", "item": "https://dailimit.github.io/fi/"}, {"@type": "ListItem", "position": 2, "name": "Päiväbudjettilaskuri", "item": "https://dailimit.github.io/fi/paivabudjettilaskuri/"}]}</script>
+  <script src="/daily-budget-calculator.js" defer></script>
 </head>
 <body>
   <a class="skip" href="#main">Siirry sisältöön</a>
@@ -38,21 +39,16 @@ permalink: /fi/paivabudjettilaskuri/
 
   <main id="main">
     <section class="calculator wrap" aria-labelledby="headline">
-      <h1 id="headline">Budjettilaskuri palkkapäivään asti</h1>
-      <p class="lead">Katso, paljonko voit käyttää rahaa päivässä ennen palkkapäivää. Syötä laskujen jälkeen käytettävissä oleva summa ja seuraava palkkapäivä.</p>
+      <h1 id="headline">Päiväbudjettilaskuri</h1>
+      <p class="lead">Paljonko voit käyttää päivässä? Syötä saldo ja valitse palkkapäivä tai päivien määrä. Näet, miten ostos vaikuttaa tämän päivän käyttövaraan ja huomisen päiväbudjettiin.</p>
 
       <button class="sample" id="lunch" type="button" hidden>Kokeile 12 euron lounasesimerkkiä</button>
       <div class="calculator-grid">
         <form class="calculator-form" id="payday-calculator" novalidate>
           <div class="calculator-field">
-            <label for="amount">Käytettävissä oleva summa</label>
+            <label for="amount">Alkusaldo</label>
             <input id="amount" type="text" inputmode="decimal" placeholder="600,00" autocomplete="off" required
               data-error="Syötä nolla tai suurempi summa, jossa on enintään kaksi desimaalia. Käytä tuhaterottimena välilyöntiä.">
-          </div>
-          <div class="calculator-field">
-            <label for="payday">Seuraava palkkapäivä</label>
-            <input id="payday" type="date" required aria-describedby="payday-help" data-error="Valitse palkkapäiväksi huominen tai myöhempi päivä.">
-            <p class="calculator-help" id="payday-help">Budjetti alkaa tänään ja päättyy palkkapäivää edeltävänä päivänä.</p>
           </div>
           <div class="calculator-field">
             <label for="currency">Valuutta</label>
@@ -62,10 +58,34 @@ permalink: /fi/paivabudjettilaskuri/
               <option value="GBP">Englannin punta (£)</option>
             </select>
           </div>
+          <fieldset class="budget-period">
+            <legend>Budjettijakso</legend>
+            <div class="period-switch">
+              <label><input id="by-date" type="radio" name="period" value="date" checked><span>Palkkapäivä</span></label>
+              <label><input id="by-days" type="radio" name="period" value="days"><span>Päivien määrä</span></label>
+            </div>
+          </fieldset>
+          <div class="calculator-field" id="date-field">
+            <label for="payday">Seuraava palkkapäivä</label>
+            <input id="payday" type="date" required aria-describedby="payday-help" data-error="Valitse palkkapäiväksi huominen tai myöhempi päivä.">
+            <p class="calculator-help" id="payday-help">Budjetti alkaa tänään ja päättyy palkkapäivää edeltävänä päivänä.</p>
+          </div>
+          <div class="calculator-field" id="days-field" hidden>
+            <label for="days">Päiviä tämä päivä mukaan lukien</label>
+            <input id="days" type="text" inputmode="numeric" placeholder="14" autocomplete="off" disabled
+              aria-describedby="days-help" data-error="Syötä kokonaisluku väliltä 1–9999.">
+            <p class="calculator-help" id="days-help">Jos jakso kestää tästä päivästä viikon, syötä 7.</p>
+          </div>
+          <div class="calculator-field">
+            <label for="bills">Maksamattomat laskut (valinnainen)</label>
+            <input id="bills" type="text" inputmode="decimal" placeholder="0,00" autocomplete="off" aria-describedby="bills-help"
+              data-error="Syötä laskujen summa enintään kahden desimaalin tarkkuudella. Summa ei saa olla negatiivinen eikä ylittää alkusaldoa.">
+            <p class="calculator-help" id="bills-help">Laske mukaan vain jakson aikana erääntyvät laskut. Jätä tyhjäksi, jos olet jo vähentänyt laskut alkusaldosta.</p>
+          </div>
           <div class="calculator-field">
             <label for="spent">Tämän päivän menot (valinnainen)</label>
             <input id="spent" type="text" inputmode="decimal" placeholder="0,00" autocomplete="off" aria-describedby="spent-help" data-error="Syötä nolla tai suurempi summa, jossa on enintään kaksi desimaalia.">
-            <p class="calculator-help" id="spent-help">Lisää vain menot, joita et ole vielä vähentänyt yllä olevasta summasta.</p>
+            <p class="calculator-help" id="spent-help">Jätä pois ostokset, jotka on jo vähennetty alkusaldosta tai laskettu mukaan laskuihin.</p>
           </div>
           <p class="calculator-error" id="calculation-error" role="alert" hidden></p>
           <button type="submit" class="button">Laske päiväbudjetti</button>
@@ -75,9 +95,10 @@ permalink: /fi/paivabudjettilaskuri/
         <div class="calculator-result" id="results" tabindex="-1">
           <div id="daily-result" aria-live="polite" aria-atomic="true">
             <h2 id="daily-label">Päivän käyttövara</h2>
-            <output for="amount payday currency" aria-labelledby="daily-label">–</output>
-            <p class="calculator-help" id="daily-details" hidden>Päiviä palkkapäivään <strong id="result-days"></strong></p>
+            <output for="amount payday days bills currency" aria-labelledby="daily-label">–</output>
+            <p class="calculator-help" id="daily-details" hidden>Jakson pituus päivinä <strong id="result-days"></strong></p>
             <dl class="breakdown" id="breakdown" hidden>
+              <div id="net-row" hidden><dt>Käyttövara laskujen jälkeen</dt><dd id="net-total"></dd></div>
               <div><dt id="today-label">Tänään jäljellä</dt><dd id="today-total"></dd></div>
               <div><dt>Rahaa jäljellä</dt><dd id="balance-total"></dd></div>
               <div id="tomorrow-row"><dt>Päivässä huomisesta alkaen</dt><dd id="tomorrow-total"></dd></div>
@@ -85,7 +106,7 @@ permalink: /fi/paivabudjettilaskuri/
             <p class="calculator-help" id="scenario-note" hidden></p>
           </div>
           <div class="calculator-app">
-            <p>Haluatko nähdä, paljonko ostoksen jälkeen jää jäljelle? Kirjaa menosi Dailimitissa.</p>
+            <p>Kirjaa ostoksesi <a href="/fi/">Dailimitin Android-sovelluksessa</a>. Näet päivän jäljellä olevan käyttövaran ilman pankkiyhteyttä.</p>
             <a class="button" href="https://play.google.com/store/apps/details?id=com.dailimit.app&amp;hl=fi&amp;referrer=utm_source%3Ddailimit_calculator_fi%26utm_medium%3Dreferral%26utm_campaign%3Ddailimit_launch_2027%26utm_content%3Dpayday_calculator_fi">Lataa Dailimit Google Playsta</a>
             <p class="platform">Maksuton ja mainokseton Android-sovellus. Toimii ilman nettiä.</p>
           </div>
@@ -96,6 +117,7 @@ permalink: /fi/paivabudjettilaskuri/
     <section class="calculator-example wrap" aria-labelledby="example-title">
       <h2 id="example-title">Näin lasket päiväbudjetin palkkapäivään asti</h2>
       <p>Varaa ensin rahaa vielä maksamatta oleviin laskuihin. Jaa jäljelle jäävä summa päivien määrällä. Laske mukaan tämä päivä ja jätä palkkapäivä pois.</p>
+      <p>Jos tililläsi on 530 € ja varaat laskuun 180 €, käyttöösi jää 350 €. Se riittää 14 päiväksi, kun käytät <strong>25 € päivässä</strong>. Jos syötät alkusaldoksi suoraan 350 €, jätä laskujen kenttä tyhjäksi.</p>
       <p>Kun käytettävissä on 600 € 30 päiväksi, päiväbudjetti on 20 €. Jos lounas maksaa 12 €, tälle päivälle jää 8 €. Kun jaat jäljellä olevat 588 € seuraaville 29 päivälle, saat huomisesta alkaen noin 20,28 € päivässä.</p>
     </section>
   </main>
