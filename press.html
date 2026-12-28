@@ -35,7 +35,15 @@ permalink: /press/
 .media li a{display:inline-block;padding:.38rem 0}
 .media li div a:first-child{font-weight:650}
 @media(max-width:850px){.press-top{grid-template-columns:1fr}.media li{display:block}.media li div{gap:.15rem .9rem}}
-</style></head><body>
+#links input,#links button,#links select{max-width:100%;padding:.65rem .85rem;font:inherit;border:1px solid #536a5c;color:var(--text);background:var(--panel);border-radius:.5rem}
+#links select{margin:.25rem 0 .25rem .4rem}
+#links .copy-row{display:flex;flex-wrap:wrap;gap:.75rem;margin:.75rem 0}
+#links input{min-width:0;flex:1 1 17rem}
+#links button{cursor:pointer;background:var(--mint);color:var(--ink);font-weight:650}
+#links :focus-visible{outline:2px solid var(--mint);outline-offset:3px}
+#copy-status{color:var(--mint)}
+@media(max-width:480px){#links select{display:block;margin-left:0}}
+</style><script src="/press-links.js" defer></script></head><body>
   <a class="skip" href="#main">Skip to content</a>
   <header class="masthead wrap">
     <a class="wordmark" href="/" aria-label="Dailimit home"><img src="/assets/dailimit-icon.webp" width="36" height="36" alt="">Dailimit</a>
@@ -54,6 +62,14 @@ permalink: /press/
 <section class="media"><h2>Try the $12 lunch example</h2>
 <p>Start with $600 for 30 days. That gives you $20 per day. Record a $12 lunch in Today. You have $8 left for the rest of the day. If you spend nothing else, tomorrow’s limit is $20.28, based on $588 for the next 29 days.</p>
 <p><a href="/#daily-budget-demo">Try the interactive demo</a> · <a download href="/assets/dailimit-lunch-1-8.mp4">Download the video (MP4)</a> · <a download href="/assets/dailimit-icon.webp">App icon (WebP)</a></p></section>
+<section class="media" id="links"><h2>Google Play links for coverage</h2>
+<p>Choose where you’ll share Dailimit and copy the link. All options open the same Android listing. The optional tags tell Google Play which type of publication sent the visit.</p>
+<div id="copy-tools" hidden><label for="channel">Publication type</label>
+<select id="channel"><option value="https://play.google.com/store/apps/details?id=com.dailimit.app&amp;referrer=utm_source%3Dpress_review%26utm_medium%3Dreferral%26utm_campaign%3Ddailimit_press">Article or app review</option><option value="https://play.google.com/store/apps/details?id=com.dailimit.app&amp;referrer=utm_source%3Dpress_directory%26utm_medium%3Dreferral%26utm_campaign%3Ddailimit_press">App directory</option><option value="https://play.google.com/store/apps/details?id=com.dailimit.app&amp;referrer=utm_source%3Dpress_video%26utm_medium%3Dreferral%26utm_campaign%3Ddailimit_press">Video description</option><option value="https://play.google.com/store/apps/details?id=com.dailimit.app&amp;referrer=utm_source%3Dpress_newsletter%26utm_medium%3Dreferral%26utm_campaign%3Ddailimit_press">Newsletter</option><option value="https://play.google.com/store/apps/details?id=com.dailimit.app">Direct link without tags</option></select></div>
+<div class="copy-row"><input id="store-link" type="text" aria-label="Google Play link" readonly value="https://play.google.com/store/apps/details?id=com.dailimit.app"><button id="copy" type="button" hidden>Copy link</button></div>
+<span id="copy-status" role="status"></span>
+<noscript>Copy the direct Google Play link above. The tagged options require JavaScript.</noscript>
+</section>
 <section class="media"><h2>Images by language</h2>
 <p>Select a language to visit the local website or a file to download it. Each row includes a 1024 × 500 banner and five Google Play images. The banner backgrounds and phone frames were created with AI. The screens show the app with example budgets.</p>
 <ul><li><a href="/" lang="en" dir="ltr">English</a><div><a href="/dailimit-daily-budget-android.png" download>Banner</a><a href="/dailimit-en-today.png" download>Today</a><a href="/dailimit-en-balance.png" download>Balance</a><a href="/dailimit-en-overview.png" download>Overview</a><a href="/dailimit-en-spending.png" download>Spending</a><a href="/dailimit-en-widget.png" download>Widget</a></div></li>
