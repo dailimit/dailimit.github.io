@@ -10,7 +10,8 @@ permalink: /ko/calculator/
   <title>하루 예산 계산기 | Dailimit</title>
   <meta name="description" content="하루에 얼마까지 쓸 수 있을까요? 잔액을 입력하고 월급날이나 일수를 선택하세요. 오늘 쓴 금액을 입력하면 내일부터의 한도도 확인할 수 있습니다.">
   <link rel="canonical" href="https://dailimit.github.io/ko/calculator/">
-  <link rel="icon" href="/assets/dailimit-icon.webp" type="image/webp">
+  <link rel="icon" href="/favicon.ico" type="image/x-icon" sizes="16x16 32x32 48x48 192x192">
+  <link rel="icon" href="/assets/dailimit-icon.webp" sizes="192x192" type="image/webp">
   <link rel="stylesheet" href="/styles.css?v=2">
   <meta name="theme-color" content="#111916">
   <meta property="og:type" content="website">
@@ -54,7 +55,7 @@ permalink: /ko/calculator/
   <link rel="stylesheet" href="/languages.css?v=1">
   <script src="/language-menu.js" defer></script>
   <script type="application/json" id="calc-config">{"locale":"ko-KR","currency":"KRW","budget":900000,"lunch":10400,"left":"오늘 더 쓸 수 있는 금액","over":"오늘 한도 초과액","estimate":"오늘 더 쓰지 않는다고 가정해 내일부터의 예산을 계산합니다.","lastDay":"오늘이 이 예산의 마지막 날입니다.","overspent":"지출이 전체 기간의 예산을 넘었습니다."}</script>
-  <script src="/daily-budget-local.js?v=1" defer></script>
+  <script src="/daily-budget-local.js?v=3" defer></script>
 </head>
 <body class="localized">
   <a class="skip" href="#main">본문 바로가기</a>
@@ -131,6 +132,7 @@ permalink: /ko/calculator/
       <h2>하루 예산은 어떻게 정하나요?</h2><p>시작 잔액에서 앞으로 낼 돈을 빼세요. 남은 금액을 오늘을 포함한 전체 일수로 나누면 됩니다. 일주일이라면 7을 입력하세요.</p>
       <h3>점심을 먹고 나면 얼마나 남을까요?</h3><p>30일간 예산이 <bdi>₩900,000</bdi>이면 하루 예산은 <bdi>₩30,000</bdi>입니다. 점심값이 <bdi>₩10,400</bdi>이라면 오늘 더 쓸 수 있는 금액은 <bdi>₩19,600</bdi>입니다. 오늘 더 쓰지 않으면 잔액은 <bdi>₩889,600</bdi>입니다. 앞으로 29일간 하루 예산은 약 <bdi>₩30,676</bdi>입니다.</p>
       <p><a href="/ko/android-widget/">Android용 하루 예산 위젯</a></p>
+      <p><a href="/ko/days-left-calculator/">남은 돈으로 며칠을 생활할 수 있을까요?</a> 월급날을 입력해 그때까지 돈이 충분한지 확인하세요. 하루 지출액을 바꿔 가며 결과를 비교할 수 있습니다.</p>
     </section>
   </main>
   <footer class="footer wrap">

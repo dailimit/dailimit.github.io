@@ -1,0 +1,37 @@
+.days-page .calculator { padding-block-start:clamp(2rem,4vw,3.8rem); }
+.days-page .calculator .lead { max-width:60ch; }
+.days-page .calculator-grid { grid-template-columns:minmax(0,1.05fr) minmax(0,1fr); gap:clamp(1rem,3vw,2.25rem); }
+.days-page .calculator-form { align-content:start; }
+.days-page .calculator-result { background:linear-gradient(155deg,#203b2e,#17231e 78%); }
+.days-page .calculator-result h2 { font-size:clamp(1.25rem,2.8vw,1.9rem); }
+.days-page .calculator-result h3 { font-size:1.15rem; }
+.days-page .calculator-result output { font-size:clamp(2.6rem,6.2vw,4.35rem); }
+.days-page .breakdown { border:0; padding:0; margin:.25rem 0 0; }
+.days-page .breakdown div { column-gap:.8rem; }
+.days-page .breakdown dd { color:var(--text); font-size:1.04rem; letter-spacing:normal; }
+.days-page h3 { line-height:1.33; }
+.days-page .breakdown .deficit { color:#ffb79b; }
+.days-page #exact, .days-page .breakdown #limit-value { color:var(--mint); font-weight:700; }
+.days-page #comparison { border-block-start:1px solid #40584b; margin-block-start:1.2rem; padding-block-start:1.1rem; }
+.days-page #progress { height:.65rem; width:100%; overflow:hidden; background:#53665c; border-radius:.25rem; margin-block:.85rem;
+  --tick:calc(100% / var(--segments));
+  mask-image:repeating-linear-gradient(to right,#000 0 calc(var(--tick) - 2px),transparent calc(var(--tick) - 2px) var(--tick)); }
+.days-page #progress::after { display:block; content:""; height:100%; width:var(--covered); background:var(--mint); }
+.days-page .calculator-example { display:grid; grid-template-columns:minmax(0,1.1fr) minmax(0,1fr); gap:clamp(2rem,5vw,5rem); }
+.days-page .calculator-example h2 { font-size:clamp(1.5rem,3vw,2.2rem); }
+.days-page .calculator-example p { font-size:1.04rem; }
+.days-page .calculator-example .ledger { margin-block-start:1.2rem; background:var(--panel); }
+.days-page .ledger dd { font-size:1.07rem; letter-spacing:normal; }
+.days-page .ledger div:last-child dd { font-size:1.35rem; }
+.days-page h2 + p { margin-block-start: .7rem; }
+.days-page #results { scroll-margin-block:1rem; }
+.days-page input[type=date] { min-width:0; max-width:100%; }
+.days-page .calculator-app { border-color:#40584b; }
+.days-page button.sample { text-align:start; }
+@media (max-width:48rem) {
+  .days-page .calculator-grid,.days-page .calculator-example { grid-template-columns:minmax(0,1fr); }
+  .days-page .calculator-grid { gap:1.2rem; }
+}
+@media (max-height:52rem) {
+  .days-page .calculator-result { position:static; }
+}

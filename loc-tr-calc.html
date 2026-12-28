@@ -10,7 +10,8 @@ permalink: /tr/gunluk-butce-hesaplama/
   <title>Günlük bütçe hesaplama | Dailimit</title>
   <meta name="description" content="Günde ne kadar harcayabilirsiniz? Bakiyenizi girip maaş gününüzü veya gün sayısını seçin. Örnek bir harcama ekleyerek yarının limitini görün.">
   <link rel="canonical" href="https://dailimit.github.io/tr/gunluk-butce-hesaplama/">
-  <link rel="icon" href="/assets/dailimit-icon.webp" type="image/webp">
+  <link rel="icon" href="/favicon.ico" type="image/x-icon" sizes="16x16 32x32 48x48 192x192">
+  <link rel="icon" href="/assets/dailimit-icon.webp" sizes="192x192" type="image/webp">
   <link rel="stylesheet" href="/styles.css?v=2">
   <meta name="theme-color" content="#111916">
   <meta property="og:type" content="website">
@@ -54,7 +55,7 @@ permalink: /tr/gunluk-butce-hesaplama/
   <link rel="stylesheet" href="/languages.css?v=1">
   <script src="/language-menu.js" defer></script>
   <script type="application/json" id="calc-config">{"locale":"tr-TR","currency":"TRY","budget":13500,"lunch":265,"left":"Bugün kalan","over":"Bugünkü limit aşımı","estimate":"Yarının tahmini limiti, bugün başka harcama yapmayacağınız varsayılarak hesaplanır.","lastDay":"Bugün bu bütçe döneminin son günü.","overspent":"Harcamalarınız tüm dönemin bütçesini aşıyor."}</script>
-  <script src="/daily-budget-local.js?v=1" defer></script>
+  <script src="/daily-budget-local.js?v=3" defer></script>
 </head>
 <body class="localized">
   <a class="skip" href="#main">İçeriğe geç</a>
@@ -131,6 +132,7 @@ permalink: /tr/gunluk-butce-hesaplama/
       <h2>Günlük bütçe nasıl çalışır?</h2><p>Başlangıç bakiyenizden ödenmemiş faturaları çıkarın. Kalan tutarı bugün dahil paranın yetmesi gereken gün sayısına bölün. Bir hafta için 7 gün girin.</p>
       <h3>Öğle yemeğinden sonra ne kadar kalır?</h3><p>30 günlük bütçeniz <bdi>₺13.500</bdi> ise günlük limitiniz <bdi>₺450</bdi> olur. Öğle yemeğine <bdi>₺265</bdi> harcadığınızda bugün için <bdi>₺185</bdi> kalır. Bugün başka harcama yapmazsanız sonraki 29 güne <bdi>₺13.235</bdi> kalır. Bu da günde yaklaşık <bdi>₺456,38</bdi> eder.</p>
       <p><a href="/tr/gunluk-butce-widget/">Android için günlük bütçe widget’ı</a></p>
+      <p><a href="/tr/param-kac-gun-yeter/">Param kaç gün yeter?</a> Paranızın yetip yetmeyeceğini görmek için maaş gününüzü girin. Günlük harcamanızı değiştirerek sonuçları karşılaştırın.</p>
     </section>
   </main>
   <footer class="footer wrap">

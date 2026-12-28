@@ -10,7 +10,8 @@ permalink: /ja/calculator/
   <title>1日の予算を計算 | Dailimit</title>
   <meta name="description" content="1日いくら使えるか、手元の残高と給料日または日数を入力して計算できます。今日の支出を入力すると、明日からの上限額もわかります。">
   <link rel="canonical" href="https://dailimit.github.io/ja/calculator/">
-  <link rel="icon" href="/assets/dailimit-icon.webp" type="image/webp">
+  <link rel="icon" href="/favicon.ico" type="image/x-icon" sizes="16x16 32x32 48x48 192x192">
+  <link rel="icon" href="/assets/dailimit-icon.webp" sizes="192x192" type="image/webp">
   <link rel="stylesheet" href="/styles.css?v=2">
   <meta name="theme-color" content="#111916">
   <meta property="og:type" content="website">
@@ -54,7 +55,7 @@ permalink: /ja/calculator/
   <link rel="stylesheet" href="/languages.css?v=1">
   <script src="/language-menu.js" defer></script>
   <script type="application/json" id="calc-config">{"locale":"ja-JP","currency":"JPY","budget":66000,"lunch":1030,"left":"今日使える残りの額","over":"今日の予算を超えた額","estimate":"明日からの予算は、今日これ以上お金を使わない場合の目安です。","lastDay":"今日がこの予算の最終日です。","overspent":"支出が期間全体の予算を超えています。"}</script>
-  <script src="/daily-budget-local.js?v=1" defer></script>
+  <script src="/daily-budget-local.js?v=3" defer></script>
 </head>
 <body class="localized">
   <a class="skip" href="#main">本文へ移動</a>
@@ -131,6 +132,7 @@ permalink: /ja/calculator/
       <h2>1日の予算はどうやって決まる？</h2><p>開始時の残高から未払いの分を引き、残りを今日を含めた日数で割ります。1週間なら「7」と入力します。</p>
       <h3>ランチの後、いくら残る？</h3><p>30日間の予算が<bdi>￥66,000</bdi>なら、1日あたり<bdi>￥2,200</bdi>です。ランチに<bdi>￥1,030</bdi>使うと、今日はあと<bdi>￥1,170</bdi>使えます。このまま今日は他に支出がなければ、残りの<bdi>￥64,970</bdi>を次の29日間で分けて、1日あたり約<bdi>￥2,240</bdi>使えます。</p>
       <p><a href="/ja/android-widget/">Android で1日の予算を表示するウィジェット</a></p>
+      <p><a href="/ja/days-left-calculator/">今あるお金であと何日暮らせる？</a> 給料日を入力すると、それまでお金が足りるか確認できます。1日あたりの支出を変えて比べてみましょう。</p>
     </section>
   </main>
   <footer class="footer wrap">

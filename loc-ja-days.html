@@ -1,0 +1,160 @@
+---
+layout: null
+permalink: /ja/days-left-calculator/
+---
+<!doctype html>
+<html lang="ja" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>今あるお金であと何日暮らせる？ | Dailimit</title>
+  <meta name="description" content="支払い分を除いた残高と1日あたりの支出を入力すると、何日分の生活費をまかなえるか、次の給料日までお金が足りるかがわかります。">
+  <link rel="canonical" href="https://dailimit.github.io/ja/days-left-calculator/">
+  <link rel="alternate" hreflang="en" href="https://dailimit.github.io/how-long-will-my-money-last/">
+  <link rel="alternate" hreflang="fi" href="https://dailimit.github.io/fi/kuinka-kauan-rahat-riittavat/">
+  <link rel="alternate" hreflang="de" href="https://dailimit.github.io/de/wie-lange-reicht-mein-geld/">
+  <link rel="alternate" hreflang="ja" href="https://dailimit.github.io/ja/days-left-calculator/">
+  <link rel="alternate" hreflang="es" href="https://dailimit.github.io/es/cuanto-dura-mi-dinero/">
+  <link rel="alternate" hreflang="fr" href="https://dailimit.github.io/fr/combien-de-jours-avec-mon-budget/">
+  <link rel="alternate" hreflang="ko" href="https://dailimit.github.io/ko/days-left-calculator/">
+  <link rel="alternate" hreflang="pt-BR" href="https://dailimit.github.io/pt-br/quanto-tempo-meu-dinheiro-vai-durar/">
+  <link rel="alternate" hreflang="hi" href="https://dailimit.github.io/hi/days-left-calculator/">
+  <link rel="alternate" hreflang="id" href="https://dailimit.github.io/id/berapa-lama-uang-cukup/">
+  <link rel="alternate" hreflang="zh-Hant" href="https://dailimit.github.io/zh-hant/days-left-calculator/">
+  <link rel="alternate" hreflang="it" href="https://dailimit.github.io/it/quanto-durano-i-miei-soldi/">
+  <link rel="alternate" hreflang="tr" href="https://dailimit.github.io/tr/param-kac-gun-yeter/">
+  <link rel="alternate" hreflang="ar" href="https://dailimit.github.io/ar/days-left-calculator/">
+  <link rel="alternate" hreflang="ru" href="https://dailimit.github.io/ru/na-skolko-dney-hvatit-deneg/">
+  <link rel="alternate" hreflang="nl" href="https://dailimit.github.io/nl/hoe-lang-kan-ik-met-mijn-geld-doen/">
+  <link rel="alternate" hreflang="pl" href="https://dailimit.github.io/pl/na-ile-dni-wystarczy-pieniedzy/">
+  <link rel="alternate" hreflang="th" href="https://dailimit.github.io/th/days-left-calculator/">
+  <link rel="alternate" hreflang="vi" href="https://dailimit.github.io/vi/tien-du-dung-bao-nhieu-ngay/">
+  <link rel="alternate" hreflang="sv" href="https://dailimit.github.io/sv/hur-lange-racker-pengarna/">
+  <link rel="alternate" hreflang="ur" href="https://dailimit.github.io/ur/days-left-calculator/">
+  <link rel="alternate" hreflang="da" href="https://dailimit.github.io/da/hvor-laenge-raekker-pengene/">
+  <link rel="alternate" hreflang="nb" href="https://dailimit.github.io/nb/hvor-lenge-varer-pengene/">
+  <link rel="alternate" hreflang="cs" href="https://dailimit.github.io/cs/na-kolik-dni-vystaci-penize/">
+  <link rel="alternate" hreflang="he" href="https://dailimit.github.io/he/days-left-calculator/">
+  <link rel="alternate" hreflang="ro" href="https://dailimit.github.io/ro/cate-zile-imi-ajung-banii/">
+  <link rel="alternate" hreflang="el" href="https://dailimit.github.io/el/days-left-calculator/">
+  <link rel="alternate" hreflang="hu" href="https://dailimit.github.io/hu/meddig-eleg-a-penzem/">
+  <link rel="alternate" hreflang="pt-PT" href="https://dailimit.github.io/pt-pt/quanto-tempo-dura-o-dinheiro/">
+  <link rel="alternate" hreflang="x-default" href="https://dailimit.github.io/how-long-will-my-money-last/">
+  <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48 192x192" type="image/x-icon">
+  <link rel="icon" href="/assets/dailimit-icon.webp" sizes="192x192" type="image/webp">
+  <link rel="stylesheet" href="/styles.css?v=2">
+  <link rel="stylesheet" href="/languages.css?v=2">
+  <link rel="stylesheet" href="/days-left.css">
+  <meta name="theme-color" content="#111916">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Dailimit">
+  <meta property="og:title" content="今あるお金であと何日暮らせる？ | Dailimit">
+  <meta property="og:url" content="https://dailimit.github.io/ja/days-left-calculator/">
+  <meta property="og:description" content="支払い分を除いた残高と1日あたりの支出を入力すると、何日分の生活費をまかなえるか、次の給料日までお金が足りるかがわかります。">
+  <meta property="og:image" content="https://dailimit.github.io/assets/ja-today.png">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Dailimit","item":"https://dailimit.github.io/ja/"},{"@type":"ListItem","position":2,"name":"今あるお金であと何日暮らせる？","item":"https://dailimit.github.io/ja/days-left-calculator/"}]}</script>
+  <script type="application/json" id="days-config">{"locale":"ja-JP","currency":"JPY","funds":10000,"rate":1200,"gap":"給料日までに足りない金額","spare":"給料日に残る金額"}</script>
+  <script src="/language-menu.js" defer></script>
+  <script src="/days-left.js" defer></script>
+</head>
+<body class="localized days-page">
+  <a class="skip" href="#main">本文へ移動</a>
+  <header class="masthead wrap">
+    <a class="wordmark" href="/ja/"><img src="/assets/dailimit-icon.webp" width="36" height="36" alt="">Dailimit</a>
+    <nav><a href="/ja/">アプリ</a><a href="/ja/calculator/">1日の予算を計算</a></nav>
+    <details class="language-menu">
+      <summary aria-label="言語 · 日本語" title="言語"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M2.5 12h19M12 2.5c-5.3 5.2-5.3 13.8 0 19 5.3-5.2 5.3-13.8 0-19Z"/></svg><span>日本語</span></summary>
+      <ul><li><a href="/how-long-will-my-money-last/" lang="en" hreflang="en" dir="ltr">English</a></li><li><a href="/id/berapa-lama-uang-cukup/" lang="id" hreflang="id" dir="ltr">Bahasa Indonesia</a></li><li><a href="/cs/na-kolik-dni-vystaci-penize/" lang="cs" hreflang="cs" dir="ltr">Čeština</a></li><li><a href="/da/hvor-laenge-raekker-pengene/" lang="da" hreflang="da" dir="ltr">Dansk</a></li><li><a href="/de/wie-lange-reicht-mein-geld/" lang="de" hreflang="de" dir="ltr">Deutsch</a></li><li><a href="/el/days-left-calculator/" lang="el" hreflang="el" dir="ltr">Ελληνικά</a></li><li><a href="/es/cuanto-dura-mi-dinero/" lang="es" hreflang="es" dir="ltr">Español</a></li><li><a href="/fr/combien-de-jours-avec-mon-budget/" lang="fr" hreflang="fr" dir="ltr">Français</a></li><li><a href="/it/quanto-durano-i-miei-soldi/" lang="it" hreflang="it" dir="ltr">Italiano</a></li><li><a href="/hu/meddig-eleg-a-penzem/" lang="hu" hreflang="hu" dir="ltr">Magyar</a></li><li><a href="/nl/hoe-lang-kan-ik-met-mijn-geld-doen/" lang="nl" hreflang="nl" dir="ltr">Nederlands</a></li><li><a href="/nb/hvor-lenge-varer-pengene/" lang="nb" hreflang="nb" dir="ltr">Norsk bokmål</a></li><li><a href="/pl/na-ile-dni-wystarczy-pieniedzy/" lang="pl" hreflang="pl" dir="ltr">Polski</a></li><li><a href="/pt-br/quanto-tempo-meu-dinheiro-vai-durar/" lang="pt-BR" hreflang="pt-BR" dir="ltr">Português (Brasil)</a></li><li><a href="/pt-pt/quanto-tempo-dura-o-dinheiro/" lang="pt-PT" hreflang="pt-PT" dir="ltr">Português (Portugal)</a></li><li><a href="/ro/cate-zile-imi-ajung-banii/" lang="ro" hreflang="ro" dir="ltr">Română</a></li><li><a href="/fi/kuinka-kauan-rahat-riittavat/" lang="fi" hreflang="fi" dir="ltr">Suomi</a></li><li><a href="/sv/hur-lange-racker-pengarna/" lang="sv" hreflang="sv" dir="ltr">Svenska</a></li><li><a href="/tr/param-kac-gun-yeter/" lang="tr" hreflang="tr" dir="ltr">Türkçe</a></li><li><a href="/vi/tien-du-dung-bao-nhieu-ngay/" lang="vi" hreflang="vi" dir="ltr">Tiếng Việt</a></li><li><a href="/ru/na-skolko-dney-hvatit-deneg/" lang="ru" hreflang="ru" dir="ltr">Русский</a></li><li><a href="/he/days-left-calculator/" lang="he" hreflang="he" dir="rtl">עברית</a></li><li><a href="/ar/days-left-calculator/" lang="ar" hreflang="ar" dir="rtl">العربية</a></li><li><a href="/ur/days-left-calculator/" lang="ur" hreflang="ur" dir="rtl">اردو</a></li><li><a href="/hi/days-left-calculator/" lang="hi" hreflang="hi" dir="ltr">हिन्दी</a></li><li><a href="/th/days-left-calculator/" lang="th" hreflang="th" dir="ltr">ไทย</a></li><li><a href="/ko/days-left-calculator/" lang="ko" hreflang="ko" dir="ltr">한국어</a></li><li><a href="/ja/days-left-calculator/" lang="ja" hreflang="ja" dir="ltr" aria-current="page">日本語</a></li><li><a href="/zh-hant/days-left-calculator/" lang="zh-Hant" hreflang="zh-Hant" dir="ltr">繁體中文</a></li></ul>
+    </details>
+  </header>
+  <main id="main">
+    <section class="calculator wrap" aria-labelledby="headline">
+      <h1 id="headline">今あるお金であと何日暮らせる？</h1>
+      <p class="lead">支払い分を除いた残高と1日あたりの支出を入力すると、何日分の生活費をまかなえるか、次の給料日までお金が足りるかがわかります。</p>
+      <button class="sample" id="try-ten" type="button" hidden>10日間の例で試す</button>
+      <div class="calculator-grid">
+        <form class="calculator-form" id="days-tool" novalidate>
+          <div class="calculator-field">
+            <label for="funds">支払い分を引いた残高</label>
+            <input id="funds" inputmode="decimal" type="text" autocomplete="off" required data-error="0以上の正しい金額を入力してください。" aria-describedby="funds-hint">
+            <p class="calculator-help" id="funds-hint">家賃や未払いの請求額、貯金に回したい分は先に取り分けてください。</p>
+          </div>
+          <div class="calculator-field">
+            <label for="currency">通貨</label>
+            <select id="currency"><option value="JPY" selected>JPY · 日本円</option><option value="USD">USD · 米ドル</option><option value="EUR">EUR · ユーロ</option><option value="GBP">GBP · 英国ポンド</option><option value="AED">AED · アラブ首長国連邦ディルハム</option><option value="AUD">AUD · オーストラリア ドル</option><option value="BDT">BDT · バングラデシュ タカ</option><option value="BRL">BRL · ブラジル レアル</option><option value="CAD">CAD · カナダ ドル</option><option value="CDF">CDF · コンゴ フラン</option><option value="CHF">CHF · スイス フラン</option><option value="CNY">CNY · 中国人民元</option><option value="CZK">CZK · チェコ コルナ</option><option value="DKK">DKK · デンマーク クローネ</option><option value="EGP">EGP · エジプト ポンド</option><option value="ETB">ETB · エチオピア ブル</option><option value="HKD">HKD · 香港ドル</option><option value="HUF">HUF · ハンガリー フォリント</option><option value="IDR">IDR · インドネシア ルピア</option><option value="ILS">ILS · イスラエル新シェケル</option><option value="INR">INR · インド ルピー</option><option value="IRR">IRR · イラン リアル</option><option value="KRW">KRW · 韓国ウォン</option><option value="MXN">MXN · メキシコ ペソ</option><option value="MYR">MYR · マレーシア リンギット</option><option value="NGN">NGN · ナイジェリア ナイラ</option><option value="NOK">NOK · ノルウェー クローネ</option><option value="NZD">NZD · ニュージーランド ドル</option><option value="PHP">PHP · フィリピン ペソ</option><option value="PKR">PKR · パキスタン ルピー</option><option value="PLN">PLN · ポーランド ズウォティ</option><option value="RON">RON · ルーマニア レイ</option><option value="RUB">RUB · ロシア ルーブル</option><option value="SAR">SAR · サウジ リヤル</option><option value="SEK">SEK · スウェーデン クローナ</option><option value="SGD">SGD · シンガポール ドル</option><option value="THB">THB · タイ バーツ</option><option value="TRY">TRY · トルコ リラ</option><option value="TWD">TWD · 新台湾ドル</option><option value="TZS">TZS · タンザニア シリング</option><option value="VND">VND · ベトナム ドン</option><option value="ZAR">ZAR · 南アフリカ ランド</option></select>
+          </div>
+          <div class="calculator-field">
+            <label for="rate">1日あたりの支出</label>
+            <input id="rate" inputmode="decimal" type="text" autocomplete="off" required data-error="1日あたりの支出には0より大きい金額を入力してください。" aria-describedby="rate-hint">
+            <p class="calculator-help" id="rate-hint">食費や交通費など、日々の支出を含めます。先に取り分けた支払い分は除いてください。</p>
+          </div>
+          <div class="calculator-field">
+            <label for="payday">次の給料日（任意）</label>
+            <input id="payday" type="date" max="9999-12-31" data-error="明日以降の給料日を選んでください。" aria-describedby="date-hint">
+            <p class="calculator-help" id="date-hint">今日から給料日の前日までを数えます。</p>
+          </div>
+          <p class="calculator-error" role="alert" id="calculation-error" hidden></p>
+          <button type="submit" class="button">何日分もつか計算する</button>
+          <noscript><p>計算するには JavaScript を有効にしてください。</p></noscript>
+          <p class="calculator-help">計算はブラウザ内で行います。入力した金額がこの端末の外に送られることはありません。</p>
+        </form>
+        <div class="calculator-result" id="results" tabindex="-1">
+          <div aria-live="polite" aria-atomic="true">
+            <h2 id="duration-label">丸1日分をまかなえる日数</h2>
+            <output id="duration" for="funds rate currency" aria-labelledby="duration-label">–</output>
+            <p id="initial" class="calculator-help">給料日を入力すると、それまでお金が足りるか確認できます。1日あたりの支出を変えて比べてみましょう。</p>
+            <div id="summary" hidden>
+              <dl class="breakdown">
+                <div><dt>その後に残る金額</dt><dd id="remainder"></dd></div>
+                <div id="date-row"><dt>1日分の生活費が足りなくなる日</dt><dd id="first-short"></dd></div>
+              </dl>
+              <div id="comparison" hidden>
+                <h3>次の給料日までお金は足りる？</h3>
+                <div id="progress" aria-hidden="true"></div>
+                <p id="exact" hidden>給料日までちょうど足ります。</p>
+                <dl class="breakdown">
+                  <div><dt>給料日までの日数</dt><dd id="until-days"></dd></div>
+                  <div id="delta-row"><dt id="delta-label"></dt><dd id="delta-value"></dd></div>
+                  <div><dt>給料日までの1日あたりの上限</dt><dd id="limit-value"></dd></div>
+                  <div id="less-row"><dt>1日あたりに減らす支出</dt><dd id="reduce"></dd></div>
+                </dl>
+              </div>
+              <p class="calculator-help">毎日同じ金額を使い、追加の収入がないと仮定した目安です。利息や手数料は含みません。 </p>
+            </div>
+          </div>
+          <div class="calculator-app">
+            <p>Android 版 Dailimit で実際の支出を記録すると、そのたびに明日からの予算の上限が更新されます。</p>
+            <a class="button" href="https://play.google.com/store/apps/details?id=com.dailimit.app&amp;hl=ja&amp;referrer=utm_source%3Ddailimit_calculator_ja%26utm_medium%3Dreferral%26utm_campaign%3Ddailimit_launch_2027%26utm_content%3Ddays_left_ja">Google Play で入手</a>
+            <p class="platform">無料・広告なし・オフライン対応</p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="calculator-example wrap">
+      <div>
+        <h2>給料日が10日後なら？</h2>
+        <p>手元に<bdi>￥10,000</bdi>あり、毎日<bdi>￥1,200</bdi>使うと、丸8日分をまかなえて<bdi>￥400</bdi>残ります。給料日が10日後なら、<bdi>￥2,000</bdi>足りません。1日あたり<bdi>￥1,000</bdi>に抑えれば、10日間まかなえます。</p>
+        <dl class="ledger">
+          <div><dt>支払い分を引いた残高</dt><dd><bdi>￥10,000</bdi></dd></div>
+          <div><dt>1日あたりの支出</dt><dd><bdi>￥1,200</bdi></dd></div>
+          <div><dt>給料日までに足りない金額</dt><dd><bdi>￥2,000</bdi></dd></div>
+          <div><dt>給料日までの1日あたりの上限</dt><dd><bdi>￥1,000</bdi></dd></div>
+        </dl>
+      </div>
+      <div>
+        <h2>何日分まかなえるかの計算方法</h2>
+        <p>残高を1日あたりの支出で割り、小数点以下を切り捨てます。割り算の余りが、その翌日に使える金額です。</p>
+        <h3>1週間の支出しかわからないときは？</h3>
+        <p>直近の1週間の支出を合計し、7で割ります。週末に出費が増える場合は、土日も含めて平均を出しましょう。</p>
+        <h3>あと何日分必要か、もうわかっていますか？</h3>
+        <p><a href="/ja/calculator/">1日の予算を計算</a></p>
+        <p><a href="/ja/">1日の予算がわかる Android 向け家計簿アプリ</a></p>
+      </div>
+    </section>
+  </main>
+  <footer class="footer wrap">
+    <a class="wordmark" href="/ja/">Dailimit</a>
+    <nav><a href="/ja/calculator/">予算計算</a><a href="/ja/android-widget/">ウィジェット</a><a href="/privacy/" hreflang="en">プライバシーポリシー（英語）</a><a href="https://play.google.com/store/apps/details?id=com.dailimit.app&amp;hl=ja&amp;referrer=utm_source%3Ddailimit_calculator_ja%26utm_medium%3Dreferral%26utm_campaign%3Ddailimit_launch_2027%26utm_content%3Ddays_left_ja">Google Play</a></nav>
+  </footer>
+</body>
+</html>

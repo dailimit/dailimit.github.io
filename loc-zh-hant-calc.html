@@ -10,7 +10,8 @@ permalink: /zh-hant/calculator/
   <title>每日預算計算機 | Dailimit</title>
   <meta name="description" content="每天可以花多少錢？輸入餘額，選擇發薪日或輸入天數。再試著加上一筆今天的消費，就能看到明天起的預算上限。">
   <link rel="canonical" href="https://dailimit.github.io/zh-hant/calculator/">
-  <link rel="icon" href="/assets/dailimit-icon.webp" type="image/webp">
+  <link rel="icon" href="/favicon.ico" type="image/x-icon" sizes="16x16 32x32 48x48 192x192">
+  <link rel="icon" href="/assets/dailimit-icon.webp" sizes="192x192" type="image/webp">
   <link rel="stylesheet" href="/styles.css?v=2">
   <meta name="theme-color" content="#111916">
   <meta property="og:type" content="website">
@@ -54,7 +55,7 @@ permalink: /zh-hant/calculator/
   <link rel="stylesheet" href="/languages.css?v=1">
   <script src="/language-menu.js" defer></script>
   <script type="application/json" id="calc-config">{"locale":"zh-TW","currency":"TWD","budget":19500,"lunch":235,"left":"今天還能花","over":"今天超支","estimate":"試算明天起的預算時，會假設今天沒有其他支出。","lastDay":"今天是這個預算期間的最後一天。","overspent":"支出已超過整段期間的總預算。"}</script>
-  <script src="/daily-budget-local.js?v=1" defer></script>
+  <script src="/daily-budget-local.js?v=3" defer></script>
 </head>
 <body class="localized">
   <a class="skip" href="#main">跳到主要內容</a>
@@ -131,6 +132,7 @@ permalink: /zh-hant/calculator/
       <h2>每天的預算怎麼算？</h2><p>從起始餘額扣掉未繳的帳單，再把剩下的錢除以包含今天在內的天數。要算一週的預算，天數就填 7。</p>
       <h3>吃完午餐還能花多少？</h3><p>30 天的預算是 <bdi>$19,500</bdi>，每天就能花 <bdi>$650</bdi>。午餐花了 <bdi>$235</bdi>，今天還能花 <bdi>$415</bdi>。如果今天沒有其他支出，剩下的 <bdi>$19,265</bdi> 分配到接下來 29 天，每天約可花 <bdi>$664.31</bdi>。</p>
       <p><a href="/zh-hant/android-widget/">Android 每日預算小工具</a></p>
+      <p><a href="/zh-hant/days-left-calculator/">手上的錢還能用幾天？</a> 輸入發薪日，就能查看手上的錢是否夠用到那一天。試著調整每天的花費，比較不同金額的結果。</p>
     </section>
   </main>
   <footer class="footer wrap">

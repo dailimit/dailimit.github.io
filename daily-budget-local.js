@@ -87,7 +87,15 @@
   }
 
   function clearFeedback() {
-    for (const field of [amount, payday, daysInput, bills, spent]) field.removeAttribute('aria-invalid');
+    for (const field of [amount, payday, daysInput, bills, spent]) {
+      field.removeAttribute('aria-invalid');
+      const old = field.getAttribute('aria-describedby');
+      if (old && old.includes('calculation-error')) {
+        const keep = old.split(/\s+/).filter(id => id !== 'calculation-error').join(' ');
+        if (keep) field.setAttribute('aria-describedby', keep);
+        else field.removeAttribute('aria-describedby');
+      }
+    }
     error.textContent = '';
     error.hidden = breakdown.hidden = note.hidden = details.hidden = true;
     result.value = '–';
@@ -95,6 +103,8 @@
 
   function invalid(field) {
     field.setAttribute('aria-invalid', 'true');
+    const hint = field.getAttribute('aria-describedby');
+    field.setAttribute('aria-describedby', hint ? 'calculation-error ' + hint : 'calculation-error');
     error.textContent = field.dataset.error;
     error.hidden = false;
     field.focus();

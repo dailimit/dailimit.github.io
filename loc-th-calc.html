@@ -10,7 +10,8 @@ permalink: /th/calculator/
   <title>เครื่องคำนวณงบรายวัน | Dailimit</title>
   <meta name="description" content="ใช้เงินได้วันละเท่าไหร่ ใส่ยอดเงินที่มีอยู่ แล้วเลือกวันเงินเดือนออกหรือระบุจำนวนวัน ลองใส่รายจ่ายวันนี้เพื่อดูวงเงินของวันพรุ่งนี้">
   <link rel="canonical" href="https://dailimit.github.io/th/calculator/">
-  <link rel="icon" href="/assets/dailimit-icon.webp" type="image/webp">
+  <link rel="icon" href="/favicon.ico" type="image/x-icon" sizes="16x16 32x32 48x48 192x192">
+  <link rel="icon" href="/assets/dailimit-icon.webp" sizes="192x192" type="image/webp">
   <link rel="stylesheet" href="/styles.css?v=2">
   <meta name="theme-color" content="#111916">
   <meta property="og:type" content="website">
@@ -54,7 +55,7 @@ permalink: /th/calculator/
   <link rel="stylesheet" href="/languages.css?v=1">
   <script src="/language-menu.js" defer></script>
   <script type="application/json" id="calc-config">{"locale":"th-TH","currency":"THB","budget":9000,"lunch":110,"left":"วันนี้ยังใช้ได้อีก","over":"ยอดที่ใช้เกินงบวันนี้","estimate":"วงเงินโดยประมาณของวันพรุ่งนี้คิดจากกรณีที่วันนี้ไม่มีรายจ่ายเพิ่ม","lastDay":"วันนี้เป็นวันสุดท้ายของงบช่วงนี้","overspent":"รายจ่ายเกินงบรวมของช่วงเวลานี้แล้ว"}</script>
-  <script src="/daily-budget-local.js?v=1" defer></script>
+  <script src="/daily-budget-local.js?v=3" defer></script>
 </head>
 <body class="localized">
   <a class="skip" href="#main">ข้ามไปยังเนื้อหาหลัก</a>
@@ -131,6 +132,7 @@ permalink: /th/calculator/
       <h2>งบรายวันคำนวณอย่างไร</h2><p>หักยอดบิลที่ยังไม่ได้จ่ายออกจากยอดเงินเริ่มต้น แล้วนำเงินที่เหลือมาหารด้วยจำนวนวันที่ต้องใช้เงินรวมวันนี้ หากต้องการคำนวณสำหรับหนึ่งสัปดาห์ ให้ใส่ 7 วัน</p>
       <h3>กินมื้อกลางวันแล้วเหลือเงินเท่าไหร่</h3><p>ถ้ามีงบ <bdi>฿9,000</bdi> สำหรับ 30 วัน จะใช้ได้วันละ <bdi>฿300</bdi> เมื่อจ่ายค่าอาหารกลางวัน <bdi>฿110</bdi> วันนี้จะยังใช้ได้อีก <bdi>฿190</bdi> ถ้าวันนี้ไม่จ่ายอะไรเพิ่ม เงินที่เหลือ <bdi>฿8,890</bdi> จะแบ่งใช้ได้อีก 29 วัน เฉลี่ยวันละประมาณ <bdi>฿306.55</bdi></p>
       <p><a href="/th/android-widget/">วิดเจ็ตงบรายวันสำหรับ Android</a></p>
+      <p><a href="/th/days-left-calculator/">เงินที่เหลือจะพอใช้ได้อีกกี่วัน</a> ระบุวันเงินเดือนออกเพื่อดูว่าเงินจะพอใช้ถึงวันนั้นไหม ลองปรับค่าใช้จ่ายต่อวันเพื่อเปรียบเทียบผลลัพธ์</p>
     </section>
   </main>
   <footer class="footer wrap">
