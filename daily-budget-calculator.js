@@ -159,4 +159,8 @@ function lunchExample() {
 }
 sample.hidden = false;
 sample.addEventListener('click', lunchExample);
-if (location.hash === '#lunch') window.addEventListener('load', lunchExample, { once: true });
+function applyExampleLink() {
+  if (location.hash === '#lunch') lunchExample();
+}
+window.addEventListener('load', applyExampleLink, { once: true });
+window.addEventListener('hashchange', applyExampleLink);
