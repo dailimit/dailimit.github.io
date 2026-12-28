@@ -10,9 +10,6 @@ permalink: /payday-budget-calculator/
   <title>Daily Budget Calculator Until Payday | Dailimit</title>
   <meta name="description" content="Calculate a daily budget for a week, a month or until payday. Subtract unpaid bills and see how a purchase changes today’s spending money and tomorrow’s limit.">
   <link rel="canonical" href="https://dailimit.github.io/payday-budget-calculator/">
-  <link rel="alternate" hreflang="en" href="https://dailimit.github.io/payday-budget-calculator/">
-  <link rel="alternate" hreflang="fi" href="https://dailimit.github.io/fi/paivabudjettilaskuri/">
-  <link rel="alternate" hreflang="x-default" href="https://dailimit.github.io/payday-budget-calculator/">
   <link rel="icon" href="/assets/dailimit-icon.webp" type="image/webp">
   <link rel="stylesheet" href="/styles.css?v=2">
   <meta name="theme-color" content="#111916">
@@ -23,7 +20,40 @@ permalink: /payday-budget-calculator/
   <meta property="og:url" content="https://dailimit.github.io/payday-budget-calculator/">
   <meta property="og:image" content="https://dailimit.github.io/assets/today-v18.png">
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Dailimit", "item": "https://dailimit.github.io/"}, {"@type": "ListItem", "position": 2, "name": "Daily budget calculator", "item": "https://dailimit.github.io/payday-budget-calculator/"}]}</script>
-  <script src="/daily-budget-calculator.js?v=2" defer></script>
+  <link rel="alternate" hreflang="en" href="https://dailimit.github.io/payday-budget-calculator/">
+  <link rel="alternate" hreflang="fi" href="https://dailimit.github.io/fi/paivabudjettilaskuri/">
+  <link rel="alternate" hreflang="de" href="https://dailimit.github.io/de/tagesbudget-rechner/">
+  <link rel="alternate" hreflang="ja" href="https://dailimit.github.io/ja/calculator/">
+  <link rel="alternate" hreflang="es" href="https://dailimit.github.io/es/calculadora-presupuesto-diario/">
+  <link rel="alternate" hreflang="fr" href="https://dailimit.github.io/fr/calculateur-budget-quotidien/">
+  <link rel="alternate" hreflang="ko" href="https://dailimit.github.io/ko/calculator/">
+  <link rel="alternate" hreflang="pt-BR" href="https://dailimit.github.io/pt-br/calculadora-de-orcamento-diario/">
+  <link rel="alternate" hreflang="hi" href="https://dailimit.github.io/hi/calculator/">
+  <link rel="alternate" hreflang="id" href="https://dailimit.github.io/id/kalkulator-anggaran-harian/">
+  <link rel="alternate" hreflang="zh-Hant" href="https://dailimit.github.io/zh-hant/calculator/">
+  <link rel="alternate" hreflang="it" href="https://dailimit.github.io/it/calcolo-budget-giornaliero/">
+  <link rel="alternate" hreflang="tr" href="https://dailimit.github.io/tr/gunluk-butce-hesaplama/">
+  <link rel="alternate" hreflang="ar" href="https://dailimit.github.io/ar/calculator/">
+  <link rel="alternate" hreflang="ru" href="https://dailimit.github.io/ru/kalkulyator/">
+  <link rel="alternate" hreflang="nl" href="https://dailimit.github.io/nl/dagbudget-berekenen/">
+  <link rel="alternate" hreflang="pl" href="https://dailimit.github.io/pl/kalkulator-budzetu-dziennego/">
+  <link rel="alternate" hreflang="th" href="https://dailimit.github.io/th/calculator/">
+  <link rel="alternate" hreflang="vi" href="https://dailimit.github.io/vi/tinh-ngan-sach-hang-ngay/">
+  <link rel="alternate" hreflang="sv" href="https://dailimit.github.io/sv/berakna-dagsbudget/">
+  <link rel="alternate" hreflang="ur" href="https://dailimit.github.io/ur/calculator/">
+  <link rel="alternate" hreflang="da" href="https://dailimit.github.io/da/dagsbudget-beregner/">
+  <link rel="alternate" hreflang="nb" href="https://dailimit.github.io/nb/dagsbudsjett-kalkulator/">
+  <link rel="alternate" hreflang="cs" href="https://dailimit.github.io/cs/kalkulacka-denniho-rozpoctu/">
+  <link rel="alternate" hreflang="he" href="https://dailimit.github.io/he/calculator/">
+  <link rel="alternate" hreflang="ro" href="https://dailimit.github.io/ro/calculator-buget-zilnic/">
+  <link rel="alternate" hreflang="el" href="https://dailimit.github.io/el/calculator/">
+  <link rel="alternate" hreflang="hu" href="https://dailimit.github.io/hu/napi-keret-kalkulator/">
+  <link rel="alternate" hreflang="pt-PT" href="https://dailimit.github.io/pt-pt/calculadora-orcamento-diario/">
+  <link rel="alternate" hreflang="x-default" href="https://dailimit.github.io/payday-budget-calculator/">
+  <link rel="stylesheet" href="/languages.css?v=1">
+  <script src="/language-menu.js" defer></script>
+  <script type="application/json" id="calc-config">{"locale":"en-US","currency":"USD","budget":600,"lunch":12,"left":"Left today","over":"Over today’s limit","estimate":"Tomorrow’s estimate assumes no further spending today.","lastDay":"Today is the last day of this budget.","overspent":"Spending exceeds your budget for the entire period."}</script>
+  <script src="/daily-budget-local.js?v=1" defer></script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -33,8 +63,12 @@ permalink: /payday-budget-calculator/
     </a>
     <nav aria-label="Page links">
       <a href="/">About Dailimit</a>
-      <a href="/fi/paivabudjettilaskuri/" lang="fi" hreflang="fi">Suomeksi</a>
+      <a href="/daily-budget-widget-android/">Android widget</a>
     </nav>
+    <details class="language-menu">
+      <summary aria-label="Language · English" title="Language"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M2.5 12h19M12 2.5c-5.3 5.2-5.3 13.8 0 19 5.3-5.2 5.3-13.8 0-19Z"/></svg><span>English</span></summary>
+      <ul><li><a href="/payday-budget-calculator/" lang="en" hreflang="en" dir="ltr" aria-current="page">English</a></li><li><a href="/id/kalkulator-anggaran-harian/" lang="id" hreflang="id" dir="ltr">Bahasa Indonesia</a></li><li><a href="/cs/kalkulacka-denniho-rozpoctu/" lang="cs" hreflang="cs" dir="ltr">Čeština</a></li><li><a href="/da/dagsbudget-beregner/" lang="da" hreflang="da" dir="ltr">Dansk</a></li><li><a href="/de/tagesbudget-rechner/" lang="de" hreflang="de" dir="ltr">Deutsch</a></li><li><a href="/el/calculator/" lang="el" hreflang="el" dir="ltr">Ελληνικά</a></li><li><a href="/es/calculadora-presupuesto-diario/" lang="es" hreflang="es" dir="ltr">Español</a></li><li><a href="/fr/calculateur-budget-quotidien/" lang="fr" hreflang="fr" dir="ltr">Français</a></li><li><a href="/it/calcolo-budget-giornaliero/" lang="it" hreflang="it" dir="ltr">Italiano</a></li><li><a href="/hu/napi-keret-kalkulator/" lang="hu" hreflang="hu" dir="ltr">Magyar</a></li><li><a href="/nl/dagbudget-berekenen/" lang="nl" hreflang="nl" dir="ltr">Nederlands</a></li><li><a href="/nb/dagsbudsjett-kalkulator/" lang="nb" hreflang="nb" dir="ltr">Norsk bokmål</a></li><li><a href="/pl/kalkulator-budzetu-dziennego/" lang="pl" hreflang="pl" dir="ltr">Polski</a></li><li><a href="/pt-br/calculadora-de-orcamento-diario/" lang="pt-BR" hreflang="pt-BR" dir="ltr">Português (Brasil)</a></li><li><a href="/pt-pt/calculadora-orcamento-diario/" lang="pt-PT" hreflang="pt-PT" dir="ltr">Português (Portugal)</a></li><li><a href="/ro/calculator-buget-zilnic/" lang="ro" hreflang="ro" dir="ltr">Română</a></li><li><a href="/fi/paivabudjettilaskuri/" lang="fi" hreflang="fi" dir="ltr">Suomi</a></li><li><a href="/sv/berakna-dagsbudget/" lang="sv" hreflang="sv" dir="ltr">Svenska</a></li><li><a href="/tr/gunluk-butce-hesaplama/" lang="tr" hreflang="tr" dir="ltr">Türkçe</a></li><li><a href="/vi/tinh-ngan-sach-hang-ngay/" lang="vi" hreflang="vi" dir="ltr">Tiếng Việt</a></li><li><a href="/ru/kalkulyator/" lang="ru" hreflang="ru" dir="ltr">Русский</a></li><li><a href="/he/calculator/" lang="he" hreflang="he" dir="rtl">עברית</a></li><li><a href="/ar/calculator/" lang="ar" hreflang="ar" dir="rtl">العربية</a></li><li><a href="/ur/calculator/" lang="ur" hreflang="ur" dir="rtl">اردو</a></li><li><a href="/hi/calculator/" lang="hi" hreflang="hi" dir="ltr">हिन्दी</a></li><li><a href="/th/calculator/" lang="th" hreflang="th" dir="ltr">ไทย</a></li><li><a href="/ko/calculator/" lang="ko" hreflang="ko" dir="ltr">한국어</a></li><li><a href="/ja/calculator/" lang="ja" hreflang="ja" dir="ltr">日本語</a></li><li><a href="/zh-hant/calculator/" lang="zh-Hant" hreflang="zh-Hant" dir="ltr">繁體中文</a></li></ul>
+    </details>
   </header>
 
   <main id="main">
@@ -48,15 +82,11 @@ permalink: /payday-budget-calculator/
           <div class="calculator-field">
             <label for="amount">Starting balance</label>
             <input id="amount" type="text" inputmode="decimal" placeholder="600.00" autocomplete="off" required
-              data-error="Enter an amount of zero or more, with up to two decimal places. Use a space to separate thousands.">
+              data-error="Enter a valid amount of zero or more.">
           </div>
           <div class="calculator-field">
             <label for="currency">Currency</label>
-            <select id="currency">
-              <option value="USD">US dollar ($)</option>
-              <option value="EUR">Euro (€)</option>
-              <option value="GBP">British pound (£)</option>
-            </select>
+            <select id="currency"><option value="USD" selected>USD · US Dollar</option><option value="EUR">EUR · Euro</option><option value="GBP">GBP · British Pound</option><option value="AED">AED · United Arab Emirates Dirham</option><option value="AUD">AUD · Australian Dollar</option><option value="BDT">BDT · Bangladeshi Taka</option><option value="BRL">BRL · Brazilian Real</option><option value="CAD">CAD · Canadian Dollar</option><option value="CDF">CDF · Congolese Franc</option><option value="CHF">CHF · Swiss Franc</option><option value="CNY">CNY · Chinese Yuan</option><option value="CZK">CZK · Czech Koruna</option><option value="DKK">DKK · Danish Krone</option><option value="EGP">EGP · Egyptian Pound</option><option value="ETB">ETB · Ethiopian Birr</option><option value="HKD">HKD · Hong Kong Dollar</option><option value="HUF">HUF · Hungarian Forint</option><option value="IDR">IDR · Indonesian Rupiah</option><option value="ILS">ILS · Israeli New Shekel</option><option value="INR">INR · Indian Rupee</option><option value="IRR">IRR · Iranian Rial</option><option value="JPY">JPY · Japanese Yen</option><option value="KRW">KRW · South Korean Won</option><option value="MXN">MXN · Mexican Peso</option><option value="MYR">MYR · Malaysian Ringgit</option><option value="NGN">NGN · Nigerian Naira</option><option value="NOK">NOK · Norwegian Krone</option><option value="NZD">NZD · New Zealand Dollar</option><option value="PHP">PHP · Philippine Peso</option><option value="PKR">PKR · Pakistani Rupee</option><option value="PLN">PLN · Polish Zloty</option><option value="RON">RON · Romanian Leu</option><option value="RUB">RUB · Russian Ruble</option><option value="SAR">SAR · Saudi Riyal</option><option value="SEK">SEK · Swedish Krona</option><option value="SGD">SGD · Singapore Dollar</option><option value="THB">THB · Thai Baht</option><option value="TRY">TRY · Turkish Lira</option><option value="TWD">TWD · New Taiwan Dollar</option><option value="TZS">TZS · Tanzanian Shilling</option><option value="VND">VND · Vietnamese Dong</option><option value="ZAR">ZAR · South African Rand</option></select>
           </div>
           <fieldset class="budget-period">
             <legend>Budget period</legend>
@@ -79,17 +109,18 @@ permalink: /payday-budget-calculator/
           <div class="calculator-field">
             <label for="bills">Unpaid bills (optional)</label>
             <input id="bills" type="text" inputmode="decimal" placeholder="0.00" autocomplete="off" aria-describedby="bills-help"
-              data-error="Enter a bill total from zero to your starting balance, with up to two decimal places.">
+              data-error="Enter a valid bill total that does not exceed your balance.">
             <p class="calculator-help" id="bills-help">Skip bills already deducted from your starting balance.</p>
           </div>
           <div class="calculator-field">
             <label for="spent">Spending today (optional)</label>
-            <input id="spent" type="text" inputmode="decimal" placeholder="0.00" autocomplete="off" aria-describedby="spent-help" data-error="Enter zero or a positive amount with up to two decimal places.">
+            <input id="spent" type="text" inputmode="decimal" placeholder="0.00" autocomplete="off" aria-describedby="spent-help" data-error="Enter a valid amount of zero or more.">
             <p class="calculator-help" id="spent-help">Skip purchases already deducted from your balance or included in bills.</p>
           </div>
           <p class="calculator-error" id="calculation-error" role="alert" hidden></p>
           <button type="submit" class="button">Calculate daily budget</button>
           <noscript><p class="calculator-help">Enable JavaScript to use the calculator. The example below shows how the calculation works.</p></noscript>
+          <p class="calculator-help">The calculator runs in your browser. The amounts you enter stay on this device.</p>
         </form>
 
         <div class="calculator-result" id="results" tabindex="-1">

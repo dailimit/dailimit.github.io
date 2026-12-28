@@ -1,0 +1,141 @@
+---
+layout: null
+permalink: /it/calcolo-budget-giornaliero/
+---
+<!doctype html>
+<html lang="it" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Calcolatore del budget giornaliero | Dailimit</title>
+  <meta name="description" content="Quanto puoi spendere al giorno? Indica il saldo e la data di paga o il numero di giorni. Simula un acquisto per vedere il limite di domani.">
+  <link rel="canonical" href="https://dailimit.github.io/it/calcolo-budget-giornaliero/">
+  <link rel="icon" href="/assets/dailimit-icon.webp" type="image/webp">
+  <link rel="stylesheet" href="/styles.css?v=2">
+  <meta name="theme-color" content="#111916">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Dailimit">
+  <meta property="og:title" content="Calcolatore del budget giornaliero | Dailimit">
+  <meta property="og:description" content="Quanto puoi spendere al giorno? Indica il saldo e la data di paga o il numero di giorni. Simula un acquisto per vedere il limite di domani.">
+  <meta property="og:url" content="https://dailimit.github.io/it/calcolo-budget-giornaliero/">
+  <meta property="og:image" content="https://dailimit.github.io/assets/it-today.png">
+  <meta property="og:image:alt" content="Dailimit mostra quanto resta per oggi e il limite di domani">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Dailimit","item":"https://dailimit.github.io/it/"},{"@type":"ListItem","position":2,"name":"Calcolatore del budget giornaliero","item":"https://dailimit.github.io/it/calcolo-budget-giornaliero/"}]}</script>
+  <link rel="alternate" hreflang="en" href="https://dailimit.github.io/payday-budget-calculator/">
+  <link rel="alternate" hreflang="fi" href="https://dailimit.github.io/fi/paivabudjettilaskuri/">
+  <link rel="alternate" hreflang="de" href="https://dailimit.github.io/de/tagesbudget-rechner/">
+  <link rel="alternate" hreflang="ja" href="https://dailimit.github.io/ja/calculator/">
+  <link rel="alternate" hreflang="es" href="https://dailimit.github.io/es/calculadora-presupuesto-diario/">
+  <link rel="alternate" hreflang="fr" href="https://dailimit.github.io/fr/calculateur-budget-quotidien/">
+  <link rel="alternate" hreflang="ko" href="https://dailimit.github.io/ko/calculator/">
+  <link rel="alternate" hreflang="pt-BR" href="https://dailimit.github.io/pt-br/calculadora-de-orcamento-diario/">
+  <link rel="alternate" hreflang="hi" href="https://dailimit.github.io/hi/calculator/">
+  <link rel="alternate" hreflang="id" href="https://dailimit.github.io/id/kalkulator-anggaran-harian/">
+  <link rel="alternate" hreflang="zh-Hant" href="https://dailimit.github.io/zh-hant/calculator/">
+  <link rel="alternate" hreflang="it" href="https://dailimit.github.io/it/calcolo-budget-giornaliero/">
+  <link rel="alternate" hreflang="tr" href="https://dailimit.github.io/tr/gunluk-butce-hesaplama/">
+  <link rel="alternate" hreflang="ar" href="https://dailimit.github.io/ar/calculator/">
+  <link rel="alternate" hreflang="ru" href="https://dailimit.github.io/ru/kalkulyator/">
+  <link rel="alternate" hreflang="nl" href="https://dailimit.github.io/nl/dagbudget-berekenen/">
+  <link rel="alternate" hreflang="pl" href="https://dailimit.github.io/pl/kalkulator-budzetu-dziennego/">
+  <link rel="alternate" hreflang="th" href="https://dailimit.github.io/th/calculator/">
+  <link rel="alternate" hreflang="vi" href="https://dailimit.github.io/vi/tinh-ngan-sach-hang-ngay/">
+  <link rel="alternate" hreflang="sv" href="https://dailimit.github.io/sv/berakna-dagsbudget/">
+  <link rel="alternate" hreflang="ur" href="https://dailimit.github.io/ur/calculator/">
+  <link rel="alternate" hreflang="da" href="https://dailimit.github.io/da/dagsbudget-beregner/">
+  <link rel="alternate" hreflang="nb" href="https://dailimit.github.io/nb/dagsbudsjett-kalkulator/">
+  <link rel="alternate" hreflang="cs" href="https://dailimit.github.io/cs/kalkulacka-denniho-rozpoctu/">
+  <link rel="alternate" hreflang="he" href="https://dailimit.github.io/he/calculator/">
+  <link rel="alternate" hreflang="ro" href="https://dailimit.github.io/ro/calculator-buget-zilnic/">
+  <link rel="alternate" hreflang="el" href="https://dailimit.github.io/el/calculator/">
+  <link rel="alternate" hreflang="hu" href="https://dailimit.github.io/hu/napi-keret-kalkulator/">
+  <link rel="alternate" hreflang="pt-PT" href="https://dailimit.github.io/pt-pt/calculadora-orcamento-diario/">
+  <link rel="alternate" hreflang="x-default" href="https://dailimit.github.io/payday-budget-calculator/">
+  <link rel="stylesheet" href="/languages.css?v=1">
+  <script src="/language-menu.js" defer></script>
+  <script type="application/json" id="calc-config">{"locale":"it-IT","currency":"EUR","budget":750,"lunch":13,"left":"Disponibile oggi","over":"Oltre il limite di oggi","estimate":"La stima per domani presuppone che oggi non ci siano altre spese.","lastDay":"Oggi è l’ultimo giorno di questo budget.","overspent":"Le spese superano il budget dell’intero periodo."}</script>
+  <script src="/daily-budget-local.js?v=1" defer></script>
+</head>
+<body class="localized">
+  <a class="skip" href="#main">Vai al contenuto</a>
+  <header class="masthead wrap">
+    <a class="wordmark" href="/it/"><img src="/assets/dailimit-icon.webp" width="36" height="36" alt="">Dailimit</a>
+    <nav><a href="/it/">App</a><a href="/it/widget-budget-giornaliero/">Widget</a></nav>
+    <details class="language-menu">
+      <summary aria-label="Lingua · Italiano" title="Lingua"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M2.5 12h19M12 2.5c-5.3 5.2-5.3 13.8 0 19 5.3-5.2 5.3-13.8 0-19Z"/></svg><span>Italiano</span></summary>
+      <ul><li><a href="/payday-budget-calculator/" lang="en" hreflang="en" dir="ltr">English</a></li><li><a href="/id/kalkulator-anggaran-harian/" lang="id" hreflang="id" dir="ltr">Bahasa Indonesia</a></li><li><a href="/cs/kalkulacka-denniho-rozpoctu/" lang="cs" hreflang="cs" dir="ltr">Čeština</a></li><li><a href="/da/dagsbudget-beregner/" lang="da" hreflang="da" dir="ltr">Dansk</a></li><li><a href="/de/tagesbudget-rechner/" lang="de" hreflang="de" dir="ltr">Deutsch</a></li><li><a href="/el/calculator/" lang="el" hreflang="el" dir="ltr">Ελληνικά</a></li><li><a href="/es/calculadora-presupuesto-diario/" lang="es" hreflang="es" dir="ltr">Español</a></li><li><a href="/fr/calculateur-budget-quotidien/" lang="fr" hreflang="fr" dir="ltr">Français</a></li><li><a href="/it/calcolo-budget-giornaliero/" lang="it" hreflang="it" dir="ltr" aria-current="page">Italiano</a></li><li><a href="/hu/napi-keret-kalkulator/" lang="hu" hreflang="hu" dir="ltr">Magyar</a></li><li><a href="/nl/dagbudget-berekenen/" lang="nl" hreflang="nl" dir="ltr">Nederlands</a></li><li><a href="/nb/dagsbudsjett-kalkulator/" lang="nb" hreflang="nb" dir="ltr">Norsk bokmål</a></li><li><a href="/pl/kalkulator-budzetu-dziennego/" lang="pl" hreflang="pl" dir="ltr">Polski</a></li><li><a href="/pt-br/calculadora-de-orcamento-diario/" lang="pt-BR" hreflang="pt-BR" dir="ltr">Português (Brasil)</a></li><li><a href="/pt-pt/calculadora-orcamento-diario/" lang="pt-PT" hreflang="pt-PT" dir="ltr">Português (Portugal)</a></li><li><a href="/ro/calculator-buget-zilnic/" lang="ro" hreflang="ro" dir="ltr">Română</a></li><li><a href="/fi/paivabudjettilaskuri/" lang="fi" hreflang="fi" dir="ltr">Suomi</a></li><li><a href="/sv/berakna-dagsbudget/" lang="sv" hreflang="sv" dir="ltr">Svenska</a></li><li><a href="/tr/gunluk-butce-hesaplama/" lang="tr" hreflang="tr" dir="ltr">Türkçe</a></li><li><a href="/vi/tinh-ngan-sach-hang-ngay/" lang="vi" hreflang="vi" dir="ltr">Tiếng Việt</a></li><li><a href="/ru/kalkulyator/" lang="ru" hreflang="ru" dir="ltr">Русский</a></li><li><a href="/he/calculator/" lang="he" hreflang="he" dir="rtl">עברית</a></li><li><a href="/ar/calculator/" lang="ar" hreflang="ar" dir="rtl">العربية</a></li><li><a href="/ur/calculator/" lang="ur" hreflang="ur" dir="rtl">اردو</a></li><li><a href="/hi/calculator/" lang="hi" hreflang="hi" dir="ltr">हिन्दी</a></li><li><a href="/th/calculator/" lang="th" hreflang="th" dir="ltr">ไทย</a></li><li><a href="/ko/calculator/" lang="ko" hreflang="ko" dir="ltr">한국어</a></li><li><a href="/ja/calculator/" lang="ja" hreflang="ja" dir="ltr">日本語</a></li><li><a href="/zh-hant/calculator/" lang="zh-Hant" hreflang="zh-Hant" dir="ltr">繁體中文</a></li></ul>
+    </details>
+  </header>
+  <main id="main">
+    <section class="calculator wrap" aria-labelledby="headline">
+      <h1 id="headline">Calcolatore del budget giornaliero</h1>
+      <p class="lead">Quanto puoi spendere al giorno? Indica il saldo e la data di paga o il numero di giorni. Simula un acquisto per vedere il limite di domani.</p>
+      <button class="sample" id="lunch" type="button" hidden>Prova l’esempio del pranzo</button>
+      <div class="calculator-grid">
+        <form class="calculator-form" id="payday-calculator" novalidate>
+          <div class="calculator-field">
+            <label for="amount">Saldo iniziale</label>
+            <input id="amount" type="text" inputmode="decimal" autocomplete="off" required data-error="Inserisci un importo valido pari o superiore a zero."></div>
+          <div class="calculator-field">
+            <label for="currency">Valuta</label>
+            <select id="currency"><option value="EUR" selected>EUR · euro</option><option value="USD">USD · dollaro statunitense</option><option value="GBP">GBP · sterlina britannica</option><option value="AED">AED · dirham degli Emirati Arabi Uniti</option><option value="AUD">AUD · dollaro australiano</option><option value="BDT">BDT · taka bangladese</option><option value="BRL">BRL · real brasiliano</option><option value="CAD">CAD · dollaro canadese</option><option value="CDF">CDF · franco congolese</option><option value="CHF">CHF · franco svizzero</option><option value="CNY">CNY · yuan cinese</option><option value="CZK">CZK · corona ceca</option><option value="DKK">DKK · corona danese</option><option value="EGP">EGP · sterlina egiziana</option><option value="ETB">ETB · birr etiope</option><option value="HKD">HKD · dollaro di Hong Kong</option><option value="HUF">HUF · fiorino ungherese</option><option value="IDR">IDR · rupia indonesiana</option><option value="ILS">ILS · nuovo siclo israeliano</option><option value="INR">INR · rupia indiana</option><option value="IRR">IRR · rial iraniano</option><option value="JPY">JPY · yen giapponese</option><option value="KRW">KRW · won sudcoreano</option><option value="MXN">MXN · peso messicano</option><option value="MYR">MYR · ringgit malese</option><option value="NGN">NGN · naira nigeriana</option><option value="NOK">NOK · corona norvegese</option><option value="NZD">NZD · dollaro neozelandese</option><option value="PHP">PHP · peso filippino</option><option value="PKR">PKR · rupia pakistana</option><option value="PLN">PLN · zloty polacco</option><option value="RON">RON · leu rumeno</option><option value="RUB">RUB · rublo russo</option><option value="SAR">SAR · riyal saudita</option><option value="SEK">SEK · corona svedese</option><option value="SGD">SGD · dollaro di Singapore</option><option value="THB">THB · baht thailandese</option><option value="TRY">TRY · lira turca</option><option value="TWD">TWD · nuovo dollaro taiwanese</option><option value="TZS">TZS · scellino della Tanzania</option><option value="VND">VND · dong vietnamita</option><option value="ZAR">ZAR · rand sudafricano</option></select>
+          </div>
+          <fieldset class="budget-period">
+            <legend>Periodo del budget</legend>
+            <div class="period-switch">
+              <label><input id="by-date" type="radio" name="period" value="date" checked><span>Giorno di paga</span></label>
+              <label><input id="by-days" type="radio" name="period" value="days"><span>Numero di giorni</span></label>
+            </div>
+          </fieldset>
+          <div class="calculator-field" id="date-field">
+            <label for="payday">Data del prossimo stipendio</label>
+            <input id="payday" type="date" required aria-describedby="payday-help" data-error="Scegli una data di paga successiva a oggi.">
+            <p class="calculator-help" id="payday-help">Conta i giorni da oggi fino alla vigilia del giorno di paga.</p>
+          </div>
+          <div class="calculator-field" id="days-field" hidden>
+            <label for="days">Giorni, oggi incluso</label>
+            <input id="days" type="text" inputmode="numeric" placeholder="14" autocomplete="off" disabled data-error="Inserisci un numero intero da 1 a 9999.">
+          </div>
+          <div class="calculator-field">
+            <label for="bills">Bollette da pagare (facoltativo)</label>
+            <input id="bills" type="text" inputmode="decimal" autocomplete="off"  data-error="Inserisci un totale valido per le bollette che non superi il saldo." aria-describedby="bills-help"><p id="bills-help" class="calculator-help">Escludi le bollette già sottratte dal saldo.</p></div>
+          <div class="calculator-field">
+            <label for="spent">Spese di oggi (facoltativo)</label>
+            <input id="spent" type="text" inputmode="decimal" autocomplete="off"  data-error="Inserisci un importo valido pari o superiore a zero." aria-describedby="spent-help"><p id="spent-help" class="calculator-help">Escludi gli acquisti già conteggiati nel saldo o nelle bollette.</p></div>
+          <p class="calculator-error" id="calculation-error" role="alert" hidden></p>
+          <button type="submit" class="button">Calcola il budget giornaliero</button>
+          <noscript><p class="calculator-help">Attiva JavaScript per usare il calcolatore.</p></noscript>
+          <p class="calculator-help">Il calcolatore funziona nel browser. Gli importi che inserisci restano su questo dispositivo.</p>
+        </form>
+        <div class="calculator-result" id="results" tabindex="-1">
+          <div id="daily-result" aria-live="polite" aria-atomic="true">
+            <h2 id="daily-label">Budget giornaliero</h2>
+            <output for="amount payday days bills currency" aria-labelledby="daily-label">–</output>
+            <p class="calculator-help" id="daily-details" hidden>Numero di giorni <strong id="result-days"></strong></p>
+            <dl class="breakdown" id="breakdown" hidden>
+              <div id="net-row" hidden><dt>Al netto delle bollette</dt><dd id="net-total"></dd></div>
+              <div><dt id="today-label">Disponibile oggi</dt><dd id="today-total"></dd></div>
+              <div><dt>Saldo residuo</dt><dd id="balance-total"></dd></div>
+              <div id="tomorrow-row"><dt>Al giorno da domani</dt><dd id="tomorrow-total"></dd></div>
+            </dl>
+            <p class="calculator-help" id="scenario-note" hidden></p>
+          </div>
+          <div class="calculator-app">
+            <p><a href="/it/">Dailimit</a> · App per il budget giornaliero su Android</p>
+            <a class="button" href="https://play.google.com/store/apps/details?id=com.dailimit.app&amp;hl=it&amp;referrer=utm_source%3Ddailimit_calculator_it%26utm_medium%3Dreferral%26utm_campaign%3Ddailimit_launch_2027%26utm_content%3Dpayday_calculator_it">Scarica su Google Play</a><p class="platform">Gratis · Senza pubblicità · Anche offline</p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="calculator-example wrap">
+      <h2>Come funziona il budget giornaliero?</h2><p>Sottrai le bollette da pagare dal saldo iniziale. Dividi il resto per il numero di giorni da coprire, oggi incluso. Per una settimana inserisci 7 giorni.</p>
+      <h3>Quanto ti resta dopo pranzo?</h3><p>Con <bdi>750 €</bdi> per 30 giorni puoi spendere <bdi>25 €</bdi> al giorno. Se spendi <bdi>13 €</bdi> per il pranzo, oggi ti restano <bdi>12 €</bdi>. Se non spendi altro, avrai <bdi>737 €</bdi> per i prossimi 29 giorni, circa <bdi>25,41 €</bdi> al giorno.</p>
+      <p><a href="/it/widget-budget-giornaliero/">Widget del budget giornaliero per Android</a></p>
+    </section>
+  </main>
+  <footer class="footer wrap">
+    <a class="wordmark" href="/it/">Dailimit</a>
+    <nav><a href="/it/">App</a><a href="/it/widget-budget-giornaliero/">Widget</a><a href="/privacy/" hreflang="en">Informativa sulla privacy (in inglese)</a><a href="https://play.google.com/store/apps/details?id=com.dailimit.app&amp;hl=it&amp;referrer=utm_source%3Ddailimit_calculator_it%26utm_medium%3Dreferral%26utm_campaign%3Ddailimit_launch_2027%26utm_content%3Dpayday_calculator_it">Google Play</a></nav>
+  </footer>
+</body>
+</html>

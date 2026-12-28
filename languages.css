@@ -1,0 +1,107 @@
+/* Navigation is available without scripts, including direct links for all locales. */
+.masthead { position: relative; gap: .75rem 1.5rem; }
+.masthead nav { margin-inline-start: auto; align-items: center; }
+.language-menu { position: relative; }
+.language-menu summary {
+  display: flex; align-items: center; justify-content: center; gap: .5rem;
+  color: var(--mint); background: var(--panel); font-size: .94rem;
+  border: 1px solid var(--line); border-radius: 2rem; padding: .45rem .85rem;
+  min-height: 2.75rem; cursor: pointer; list-style: none;
+}
+.language-menu summary::-webkit-details-marker { display: none; }
+.language-menu summary::after {
+  content: ""; width: .44rem; height: .44rem;
+  border-right: 1.5px solid currentColor; border-bottom: 1.5px solid currentColor;
+  transform: translateY(-.1rem) rotate(45deg); margin-inline: .25rem;
+}
+.language-menu[open] summary::after { transform: translateY(.1rem) rotate(225deg); }
+.language-menu summary:is(:hover,:focus-visible), .language-menu[open] summary { border-color: var(--mint); }
+.language-menu summary:focus-visible { outline: 2px solid var(--mint); outline-offset: 3px; }
+.language-menu ul {
+  position: absolute; z-index: 20; inset-inline-end: 0; inset-block-start: calc(100% + .55rem);
+  list-style: none; margin: 0; padding: .6rem; width: min(94vw, 39rem);
+  display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: .1rem;
+  background: #1d2b24; color: var(--text); border-radius: .9rem; border: 1px solid #536a5c;
+  box-shadow: 0 1.5rem 4rem #0008; max-height: min(64vh, 32rem); overflow: auto; overscroll-behavior: contain;
+}
+.language-menu a {
+  display: flex; align-items: center; text-decoration: none; padding: .55rem .7rem;
+  min-height: 2.8rem; height: 100%; font-size: .94rem; line-height: 1.45;
+  border-radius: .55rem; overflow-wrap: anywhere;
+}
+.language-menu a:hover { background: #2a4035; }
+.language-menu a:focus-visible { outline-offset: -2px; }
+.language-menu a[aria-current] { color: var(--ink); background: var(--mint); font-weight: 650; }
+.localized h1, .localized h2, .localized h3, .localized dt, .localized .button,
+.calculator h1, .masthead nav a, .footer nav a { overflow-wrap: anywhere; hyphens: auto; }
+.localized h1, .localized h2, .localized h3 { letter-spacing: -.035em; line-height: 1.13; }
+.localized .hero h1 { font-size: clamp(2.35rem,5.1vw,4.55rem); }
+.localized .lead { max-width: 47ch; }
+.localized .button { max-width: 100%; text-align: center; line-height: 1.45; }
+.localized .platform { font-size: .95rem; margin-block-start: .8rem; }
+.localized .hero-media .screen { width: min(100%, 20.25rem); }
+.localized .guide-shot .screen { width: min(100%, 17.5rem); }
+.localized .ledger { padding: .75rem 1.2rem; background: var(--bg); border: 1px solid var(--line); }
+.localized .ledger div { gap: .12rem .75rem; }
+.localized .ledger div:last-child { padding-block-start: 1rem; }
+.localized .screens figure { background: transparent; padding: 0; border: 0; }
+.localized-screens { grid-template-columns: repeat(3,minmax(0, 1fr)); gap: 2rem clamp(1.3rem,4vw,3rem); }
+.localized-screens .screen { width: min(100%,16.5rem); border-radius: .95rem; }
+.localized-screens figcaption { max-width: 19rem; }
+.localized .screen { box-shadow: 0 .65rem 1.5rem #070d093d; border: 1px solid var(--line); }
+.widget-promo {
+  border-block-start: 1px solid var(--line); display: grid; grid-template-columns: minmax(0, .66fr) minmax(0, 1fr);
+  align-items: center; gap: 2rem 4rem; padding-block: clamp(2.4rem,5.5vw,4.5rem);
+}
+.widget-promo > a { justify-self: center; }
+.widget-promo h2 a { text-decoration: none; }
+.widget-promo .screen { width: min(100%,17.5rem); }
+.localized .guide-body ol { padding-inline: 1.5rem 0; }
+.localized .calculator-example h3 { margin-top: 1.55rem; }
+.calculator-field { grid-template-columns: minmax(0,1fr); }
+.calculator-form .button, .calculator-app .button { text-align: center; line-height: 1.4; max-width: 100%; overflow-wrap: anywhere; }
+.calculator-result output { letter-spacing: -.04em; font-size: clamp(1.9rem,4.5vw,3.35rem); }
+.second-example { display: inline-block; margin-inline-start: 1rem; color: var(--mint); }
+:where(html[dir="rtl"]) .calculator-field select {
+  padding-inline: .75rem 2rem; background-position: .8rem center, 1.05rem center;
+}
+html[dir="rtl"] .skip { left: auto; right: .75rem; }
+html[dir="rtl"] .wordmark { direction: ltr; }
+html[dir="rtl"] .calculator-result output, html[dir="rtl"] .ledger dd { letter-spacing: normal; }
+:lang(ar) body, :lang(ur) body, :lang(hi) body, :lang(th) body { line-height: 1.85; }
+:is(:lang(ar),:lang(ur),:lang(hi),:lang(th),:lang(ja),:lang(ko),:lang(zh)) :is(h1,h2,h3,.guide-body h2,.ledger dd) {
+  letter-spacing: normal; line-height: 1.4;
+}
+:lang(ur) :is(.button, h1, h2, h3, .guide-body h2, .period-switch span) { line-height: 1.65; }
+@media (max-width: 61rem) {
+  .masthead nav { order: 3; margin: 0; width: 100%; gap: .6rem 1.2rem; }
+  .language-menu { margin-inline-start: auto; }
+  .language-menu ul { width: min(calc(100vw - 3rem), 39rem); }
+}
+@media (max-width: 48rem) {
+  .localized-screens, .widget-promo { grid-template-columns: minmax(0,1fr); }
+  .localized-screens figure { grid-template-columns: minmax(0, .72fr) minmax(0, 1fr); align-items: center; }
+  .localized .hero, .localized .guide-hero { padding-block: 2.3rem; }
+  .widget-promo div { order: -1; }
+  .localized .hero-media .screen { width: min(100%,17rem); }
+  .second-example { display: block; margin-inline-start: 0; }
+}
+@media (max-width: 40rem) {
+  .language-menu ul { grid-template-columns: repeat(2, minmax(0,1fr)); }
+  .language-menu a { font-size: .9rem; padding-inline: .5rem; }
+  .localized-screens figure { grid-template-columns: minmax(0, 1fr); gap: 1.2rem; }
+  .localized-screens figcaption { max-width: 25rem; }
+  .localized .hero-copy { min-width: 0; }
+  .localized .calculator-result output { font-size: clamp(1.75rem,7.6vw,2.5rem); }
+}
+@media (max-width: 25rem) {
+  .masthead { gap: .75rem; }
+  .language-menu summary { padding-inline: .65rem; }
+  .language-menu summary span { max-width: 5.2rem; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
+}
+@media (min-width: 61.01rem) and (max-width: 68rem) {
+  .masthead nav { column-gap: .9rem; }
+}
+@media (max-width: 22rem) {
+  .language-menu summary span { display: none; }
+}

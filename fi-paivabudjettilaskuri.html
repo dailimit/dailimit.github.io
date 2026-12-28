@@ -10,9 +10,6 @@ permalink: /fi/paivabudjettilaskuri/
   <title>Päiväbudjettilaskuri palkkapäivään asti | Dailimit</title>
   <meta name="description" content="Laske päiväbudjetti palkkapäivän tai päivien määrän perusteella. Varaa rahaa laskuihin ja katso, paljonko voit käyttää tänään ja huomisesta alkaen.">
   <link rel="canonical" href="https://dailimit.github.io/fi/paivabudjettilaskuri/">
-  <link rel="alternate" hreflang="en" href="https://dailimit.github.io/payday-budget-calculator/">
-  <link rel="alternate" hreflang="fi" href="https://dailimit.github.io/fi/paivabudjettilaskuri/">
-  <link rel="alternate" hreflang="x-default" href="https://dailimit.github.io/payday-budget-calculator/">
   <link rel="icon" href="/assets/dailimit-icon.webp" type="image/webp">
   <link rel="stylesheet" href="/styles.css?v=2">
   <meta name="theme-color" content="#111916">
@@ -23,7 +20,40 @@ permalink: /fi/paivabudjettilaskuri/
   <meta property="og:url" content="https://dailimit.github.io/fi/paivabudjettilaskuri/">
   <meta property="og:image" content="https://dailimit.github.io/assets/fi-today-v18.png">
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Dailimit", "item": "https://dailimit.github.io/fi/"}, {"@type": "ListItem", "position": 2, "name": "Päiväbudjettilaskuri", "item": "https://dailimit.github.io/fi/paivabudjettilaskuri/"}]}</script>
-  <script src="/daily-budget-calculator.js?v=2" defer></script>
+  <link rel="alternate" hreflang="en" href="https://dailimit.github.io/payday-budget-calculator/">
+  <link rel="alternate" hreflang="fi" href="https://dailimit.github.io/fi/paivabudjettilaskuri/">
+  <link rel="alternate" hreflang="de" href="https://dailimit.github.io/de/tagesbudget-rechner/">
+  <link rel="alternate" hreflang="ja" href="https://dailimit.github.io/ja/calculator/">
+  <link rel="alternate" hreflang="es" href="https://dailimit.github.io/es/calculadora-presupuesto-diario/">
+  <link rel="alternate" hreflang="fr" href="https://dailimit.github.io/fr/calculateur-budget-quotidien/">
+  <link rel="alternate" hreflang="ko" href="https://dailimit.github.io/ko/calculator/">
+  <link rel="alternate" hreflang="pt-BR" href="https://dailimit.github.io/pt-br/calculadora-de-orcamento-diario/">
+  <link rel="alternate" hreflang="hi" href="https://dailimit.github.io/hi/calculator/">
+  <link rel="alternate" hreflang="id" href="https://dailimit.github.io/id/kalkulator-anggaran-harian/">
+  <link rel="alternate" hreflang="zh-Hant" href="https://dailimit.github.io/zh-hant/calculator/">
+  <link rel="alternate" hreflang="it" href="https://dailimit.github.io/it/calcolo-budget-giornaliero/">
+  <link rel="alternate" hreflang="tr" href="https://dailimit.github.io/tr/gunluk-butce-hesaplama/">
+  <link rel="alternate" hreflang="ar" href="https://dailimit.github.io/ar/calculator/">
+  <link rel="alternate" hreflang="ru" href="https://dailimit.github.io/ru/kalkulyator/">
+  <link rel="alternate" hreflang="nl" href="https://dailimit.github.io/nl/dagbudget-berekenen/">
+  <link rel="alternate" hreflang="pl" href="https://dailimit.github.io/pl/kalkulator-budzetu-dziennego/">
+  <link rel="alternate" hreflang="th" href="https://dailimit.github.io/th/calculator/">
+  <link rel="alternate" hreflang="vi" href="https://dailimit.github.io/vi/tinh-ngan-sach-hang-ngay/">
+  <link rel="alternate" hreflang="sv" href="https://dailimit.github.io/sv/berakna-dagsbudget/">
+  <link rel="alternate" hreflang="ur" href="https://dailimit.github.io/ur/calculator/">
+  <link rel="alternate" hreflang="da" href="https://dailimit.github.io/da/dagsbudget-beregner/">
+  <link rel="alternate" hreflang="nb" href="https://dailimit.github.io/nb/dagsbudsjett-kalkulator/">
+  <link rel="alternate" hreflang="cs" href="https://dailimit.github.io/cs/kalkulacka-denniho-rozpoctu/">
+  <link rel="alternate" hreflang="he" href="https://dailimit.github.io/he/calculator/">
+  <link rel="alternate" hreflang="ro" href="https://dailimit.github.io/ro/calculator-buget-zilnic/">
+  <link rel="alternate" hreflang="el" href="https://dailimit.github.io/el/calculator/">
+  <link rel="alternate" hreflang="hu" href="https://dailimit.github.io/hu/napi-keret-kalkulator/">
+  <link rel="alternate" hreflang="pt-PT" href="https://dailimit.github.io/pt-pt/calculadora-orcamento-diario/">
+  <link rel="alternate" hreflang="x-default" href="https://dailimit.github.io/payday-budget-calculator/">
+  <link rel="stylesheet" href="/languages.css?v=1">
+  <script src="/language-menu.js" defer></script>
+  <script type="application/json" id="calc-config">{"locale":"fi-FI","currency":"EUR","budget":600,"lunch":12,"left":"Tänään jäljellä","over":"Päiväbudjetin ylitys","estimate":"Arviossa oletetaan, ettei tänään tule enää muita menoja.","lastDay":"Tänään on budjettijakson viimeinen päivä.","overspent":"Menot ylittävät koko jakson budjetin."}</script>
+  <script src="/daily-budget-local.js?v=1" defer></script>
 </head>
 <body>
   <a class="skip" href="#main">Siirry sisältöön</a>
@@ -33,8 +63,12 @@ permalink: /fi/paivabudjettilaskuri/
     </a>
     <nav aria-label="Sivun linkit">
       <a href="/fi/">Tietoa Dailimitista</a>
-      <a href="/payday-budget-calculator/" lang="en" hreflang="en">In English</a>
+      <a href="/fi/paivabudjetti-widget/">Android-widget</a>
     </nav>
+    <details class="language-menu">
+      <summary aria-label="Kieli · Suomi" title="Kieli"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M2.5 12h19M12 2.5c-5.3 5.2-5.3 13.8 0 19 5.3-5.2 5.3-13.8 0-19Z"/></svg><span>Suomi</span></summary>
+      <ul><li><a href="/payday-budget-calculator/" lang="en" hreflang="en" dir="ltr">English</a></li><li><a href="/id/kalkulator-anggaran-harian/" lang="id" hreflang="id" dir="ltr">Bahasa Indonesia</a></li><li><a href="/cs/kalkulacka-denniho-rozpoctu/" lang="cs" hreflang="cs" dir="ltr">Čeština</a></li><li><a href="/da/dagsbudget-beregner/" lang="da" hreflang="da" dir="ltr">Dansk</a></li><li><a href="/de/tagesbudget-rechner/" lang="de" hreflang="de" dir="ltr">Deutsch</a></li><li><a href="/el/calculator/" lang="el" hreflang="el" dir="ltr">Ελληνικά</a></li><li><a href="/es/calculadora-presupuesto-diario/" lang="es" hreflang="es" dir="ltr">Español</a></li><li><a href="/fr/calculateur-budget-quotidien/" lang="fr" hreflang="fr" dir="ltr">Français</a></li><li><a href="/it/calcolo-budget-giornaliero/" lang="it" hreflang="it" dir="ltr">Italiano</a></li><li><a href="/hu/napi-keret-kalkulator/" lang="hu" hreflang="hu" dir="ltr">Magyar</a></li><li><a href="/nl/dagbudget-berekenen/" lang="nl" hreflang="nl" dir="ltr">Nederlands</a></li><li><a href="/nb/dagsbudsjett-kalkulator/" lang="nb" hreflang="nb" dir="ltr">Norsk bokmål</a></li><li><a href="/pl/kalkulator-budzetu-dziennego/" lang="pl" hreflang="pl" dir="ltr">Polski</a></li><li><a href="/pt-br/calculadora-de-orcamento-diario/" lang="pt-BR" hreflang="pt-BR" dir="ltr">Português (Brasil)</a></li><li><a href="/pt-pt/calculadora-orcamento-diario/" lang="pt-PT" hreflang="pt-PT" dir="ltr">Português (Portugal)</a></li><li><a href="/ro/calculator-buget-zilnic/" lang="ro" hreflang="ro" dir="ltr">Română</a></li><li><a href="/fi/paivabudjettilaskuri/" lang="fi" hreflang="fi" dir="ltr" aria-current="page">Suomi</a></li><li><a href="/sv/berakna-dagsbudget/" lang="sv" hreflang="sv" dir="ltr">Svenska</a></li><li><a href="/tr/gunluk-butce-hesaplama/" lang="tr" hreflang="tr" dir="ltr">Türkçe</a></li><li><a href="/vi/tinh-ngan-sach-hang-ngay/" lang="vi" hreflang="vi" dir="ltr">Tiếng Việt</a></li><li><a href="/ru/kalkulyator/" lang="ru" hreflang="ru" dir="ltr">Русский</a></li><li><a href="/he/calculator/" lang="he" hreflang="he" dir="rtl">עברית</a></li><li><a href="/ar/calculator/" lang="ar" hreflang="ar" dir="rtl">العربية</a></li><li><a href="/ur/calculator/" lang="ur" hreflang="ur" dir="rtl">اردو</a></li><li><a href="/hi/calculator/" lang="hi" hreflang="hi" dir="ltr">हिन्दी</a></li><li><a href="/th/calculator/" lang="th" hreflang="th" dir="ltr">ไทย</a></li><li><a href="/ko/calculator/" lang="ko" hreflang="ko" dir="ltr">한국어</a></li><li><a href="/ja/calculator/" lang="ja" hreflang="ja" dir="ltr">日本語</a></li><li><a href="/zh-hant/calculator/" lang="zh-Hant" hreflang="zh-Hant" dir="ltr">繁體中文</a></li></ul>
+    </details>
   </header>
 
   <main id="main">
@@ -43,20 +77,17 @@ permalink: /fi/paivabudjettilaskuri/
       <p class="lead">Paljonko voit käyttää päivässä? Syötä saldo ja valitse palkkapäivä tai päivien määrä. Näet, miten ostos vaikuttaa tämän päivän käyttövaraan ja huomisen päiväbudjettiin.</p>
 
       <button class="sample" id="lunch" type="button" hidden>Kokeile 12 euron lounasesimerkkiä</button>
+      <a class="second-example" id="widget-example" href="#widget-example">Kokeile widgetin 15 euron lounasta</a>
       <div class="calculator-grid">
         <form class="calculator-form" id="payday-calculator" novalidate>
           <div class="calculator-field">
             <label for="amount">Alkusaldo</label>
             <input id="amount" type="text" inputmode="decimal" placeholder="600,00" autocomplete="off" required
-              data-error="Syötä nolla tai suurempi summa, jossa on enintään kaksi desimaalia. Käytä tuhaterottimena välilyöntiä.">
+              data-error="Syötä kelvollinen summa, joka on vähintään nolla.">
           </div>
           <div class="calculator-field">
             <label for="currency">Valuutta</label>
-            <select id="currency">
-              <option value="EUR">Euro (€)</option>
-              <option value="USD">Yhdysvaltain dollari ($)</option>
-              <option value="GBP">Englannin punta (£)</option>
-            </select>
+            <select id="currency"><option value="EUR" selected>EUR · euro</option><option value="USD">USD · Yhdysvaltain dollari</option><option value="GBP">GBP · Englannin punta</option><option value="AED">AED · Arabiemiirikuntien dirhami</option><option value="AUD">AUD · Australian dollari</option><option value="BDT">BDT · Bangladeshin taka</option><option value="BRL">BRL · Brasilian real</option><option value="CAD">CAD · Kanadan dollari</option><option value="CDF">CDF · Kongon frangi</option><option value="CHF">CHF · Sveitsin frangi</option><option value="CNY">CNY · Kiinan juan</option><option value="CZK">CZK · Tšekin koruna</option><option value="DKK">DKK · Tanskan kruunu</option><option value="EGP">EGP · Egyptin punta</option><option value="ETB">ETB · Etiopian birr</option><option value="HKD">HKD · Hongkongin dollari</option><option value="HUF">HUF · Unkarin forintti</option><option value="IDR">IDR · Indonesian rupia</option><option value="ILS">ILS · Israelin uusi sekeli</option><option value="INR">INR · Intian rupia</option><option value="IRR">IRR · Iranin rial</option><option value="JPY">JPY · Japanin jeni</option><option value="KRW">KRW · Etelä-Korean won</option><option value="MXN">MXN · Meksikon peso</option><option value="MYR">MYR · Malesian ringgit</option><option value="NGN">NGN · Nigerian naira</option><option value="NOK">NOK · Norjan kruunu</option><option value="NZD">NZD · Uuden-Seelannin dollari</option><option value="PHP">PHP · Filippiinien peso</option><option value="PKR">PKR · Pakistanin rupia</option><option value="PLN">PLN · Puolan złoty</option><option value="RON">RON · Romanian leu</option><option value="RUB">RUB · Venäjän rupla</option><option value="SAR">SAR · Saudi-Arabian rial</option><option value="SEK">SEK · Ruotsin kruunu</option><option value="SGD">SGD · Singaporen dollari</option><option value="THB">THB · Thaimaan baht</option><option value="TRY">TRY · Turkin liira</option><option value="TWD">TWD · Taiwanin uusi dollari</option><option value="TZS">TZS · Tansanian šillinki</option><option value="VND">VND · Vietnamin dong</option><option value="ZAR">ZAR · Etelä-Afrikan randi</option></select>
           </div>
           <fieldset class="budget-period">
             <legend>Budjettijakso</legend>
@@ -79,17 +110,18 @@ permalink: /fi/paivabudjettilaskuri/
           <div class="calculator-field">
             <label for="bills">Maksamattomat laskut (valinnainen)</label>
             <input id="bills" type="text" inputmode="decimal" placeholder="0,00" autocomplete="off" aria-describedby="bills-help"
-              data-error="Syötä laskujen summa enintään kahden desimaalin tarkkuudella. Summa ei saa olla negatiivinen eikä ylittää alkusaldoa.">
+              data-error="Syötä laskujen yhteissumma. Se voi olla enintään saldon suuruinen.">
             <p class="calculator-help" id="bills-help">Laske mukaan vain jakson aikana erääntyvät laskut. Jätä tyhjäksi, jos olet jo vähentänyt laskut alkusaldosta.</p>
           </div>
           <div class="calculator-field">
             <label for="spent">Tämän päivän menot (valinnainen)</label>
-            <input id="spent" type="text" inputmode="decimal" placeholder="0,00" autocomplete="off" aria-describedby="spent-help" data-error="Syötä nolla tai suurempi summa, jossa on enintään kaksi desimaalia.">
+            <input id="spent" type="text" inputmode="decimal" placeholder="0,00" autocomplete="off" aria-describedby="spent-help" data-error="Syötä kelvollinen summa, joka on vähintään nolla.">
             <p class="calculator-help" id="spent-help">Jätä pois ostokset, jotka on jo vähennetty alkusaldosta tai laskettu mukaan laskuihin.</p>
           </div>
           <p class="calculator-error" id="calculation-error" role="alert" hidden></p>
           <button type="submit" class="button">Laske päiväbudjetti</button>
           <noscript><p class="calculator-help">Ota JavaScript käyttöön käyttääksesi laskuria. Alta näet esimerkin laskutavasta.</p></noscript>
+          <p class="calculator-help">Laskuri toimii selaimessasi. Syöttämäsi summat pysyvät tällä laitteella.</p>
         </form>
 
         <div class="calculator-result" id="results" tabindex="-1">
