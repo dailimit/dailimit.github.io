@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Dailimit – Free Daily Budget App for Android</title>
-  <meta name="description" content="See what you can spend today and still make it to payday. Dailimit is a free daily budget app for Android. It works offline without ads or a bank login.">
+  <meta name="description" content="Dailimit is a free daily budget app for Android. See what you can spend until payday and try the $12 lunch demo. Works offline without ads or a bank login.">
 
   <link rel="canonical" href="https://dailimit.github.io/">
   <link rel="icon" href="/favicon.ico" type="image/x-icon" sizes="16x16 32x32 48x48 192x192">
@@ -16,7 +16,9 @@
   <meta property="og:title" content="Dailimit – Free Daily Budget App for Android">
   <meta property="og:description" content="See what you can spend today. A free offline daily budget app for Android.">
   <meta property="og:url" content="https://dailimit.github.io/">
-  <meta property="og:image" content="https://dailimit.github.io/assets/showcase.png">
+  <meta property="og:image" content="https://dailimit.github.io/dailimit-daily-budget-android.png">
+  <meta property="og:image:width" content="1024">
+  <meta property="og:image:height" content="500">
   <meta property="og:image:alt" content="Dailimit for Android showing how much is left to spend today">
   <script type="application/ld+json">
   {
@@ -77,6 +79,22 @@
   <link rel="alternate" hreflang="x-default" href="https://dailimit.github.io/">
   <link rel="stylesheet" href="/languages.css?v=1">
   <script src="/language-menu.js" defer></script>
+  <style>
+    #daily-budget-demo {scroll-margin-top:1rem}
+    .daily-demo {min-width:0;background:var(--bg);border:1px solid var(--line);border-radius:1.3rem;padding:clamp(1rem,2.5vw,1.9rem)}
+    .daily-demo label {font-weight:650}
+    .daily-demo input {display:block;width:100%;margin:.25rem 0;height:2.6rem;accent-color:var(--mint);cursor:pointer}
+    .demo-options {display:flex;flex-wrap:wrap;gap:.45rem;margin-bottom:1.2rem}
+    .demo-options button {font:inherit;font-size:.9rem;min-height:44px;background:transparent;color:var(--text);border:1px solid #688575;border-radius:.65rem;cursor:pointer;padding:.4rem .65rem}
+    .demo-options button:hover {border-color:var(--mint)}
+    .demo-options button[aria-pressed=true] {color:var(--ink);background:var(--mint)}
+    .daily-demo :focus-visible {outline:2px solid var(--mint);outline-offset:3px}
+    .daily-demo.over #demo-left {color:#ffb79b}
+    .daily-demo strong {color:var(--mint)}
+    .daily-demo .amounts dd {font-size:clamp(1.6rem,4vw,2.6rem);letter-spacing:-.04em}
+    @media(max-width:25rem){.daily-demo .amounts{grid-template-columns:1fr}.daily-demo .amounts div{display:flex;align-items:center;justify-content:space-between;gap:.25rem}}
+  </style>
+  <script defer src="/daily-demo.js"></script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -107,7 +125,7 @@
           Get it on Google Play
         </a>
         <p class="platform">Free for Android 8.0 and up</p>
-        <p class="try-link"><a href="/payday-budget-calculator/">Try the daily budget calculator</a></p>
+        <p class="try-link"><a href="/payday-budget-calculator/">Try the daily budget calculator</a> · <a href="#daily-budget-demo">See a $20 day</a></p>
         <ul class="benefits" aria-label="App features">
           <li>Works offline</li>
           <li>No ads</li>
@@ -120,19 +138,30 @@
       </figure>
     </section>
 
-    <section class="example" aria-labelledby="example-title">
+    <section id="daily-budget-demo" class="example" aria-labelledby="example-title">
       <div class="wrap example-inner">
         <div>
           <h2 id="example-title">How much can I spend today?</h2>
           <p>A daily budget is the amount you can spend each day on average until your next payday. For example, start with $705. In <strong>Balance</strong>, set aside $65 for electricity and $40 for internet. That leaves $600 until payday. With 30 days to go, your daily budget is <strong>$20</strong>.</p>
-          <p>Log a $12 lunch and <strong>Today</strong> shows $8 left. If that’s all you spend, the remaining $588 gives you about $20.28 a day for the next 29 days.</p>
+          <p>After a $12 lunch, <strong>Today</strong> shows $8 left. Spend another $20 on groceries and you’re $12 over. Dailimit spreads the difference across the remaining 29 days, bringing tomorrow’s limit down to $19.59.</p>
         </div>
-        <dl class="amounts">
-          <div><dt>Daily limit</dt><dd>$20</dd></div>
-          <div><dt>Spent today</dt><dd>$12</dd></div>
-          <div><dt>Left today</dt><dd>$8</dd></div>
-        </dl>
-      </div>
+        <div class="daily-demo">
+          <div id="demo-controls" hidden>
+            <label for="demo-spend">Try a different spending total</label>
+            <input id="demo-spend" type="range" min="0" max="60" step="1" value="12" aria-valuetext="$12" aria-describedby="demo-hint">
+            <div class="demo-options" role="group" aria-label="Example purchases">
+              <button type="button" data-total="0">No spending</button>
+              <button type="button" data-total="12">$12 lunch</button>
+              <button type="button" data-total="32">Lunch + groceries</button>
+            </div>
+          </div>
+          <dl class="amounts">
+            <div><dt>Daily limit</dt><dd>$20</dd></div>
+            <div><dt>Spent today</dt><dd id="demo-spent">$12</dd></div>
+            <div><dt id="demo-label">Left today</dt><dd id="demo-left">$8</dd></div>
+          </dl>
+          <p id="demo-hint" aria-live="polite" aria-atomic="true">Tomorrow’s limit <strong>$20.28</strong> · $588 over 29 days</p>
+        </div>      </div>
     </section>
 
     <section class="wrap walkthrough" id="how-it-works" aria-labelledby="walkthrough-title">
@@ -168,6 +197,10 @@
     <section class="questions wrap" id="questions" aria-labelledby="questions-title">
       <h2 id="questions-title">Common questions</h2>
       <dl>
+        <div>
+          <dt>How is a daily budget different from an expense tracker?</dt>
+          <dd>An expense tracker tells you where the money went. A daily budget gives you a number to check before you spend. Dailimit does both. Record purchases by hand, then check Today to see what’s left before your next purchase.</dd>
+        </div>
         <div>
           <dt>Can I budget until a date other than payday?</dt>
           <dd>Yes. Choose the date your money needs to last until, and enter the amount available for that period.</dd>
