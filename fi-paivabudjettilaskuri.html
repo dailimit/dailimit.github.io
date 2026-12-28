@@ -53,7 +53,7 @@ permalink: /fi/paivabudjettilaskuri/
   <link rel="stylesheet" href="/languages.css?v=1">
   <script src="/language-menu.js" defer></script>
   <script type="application/json" id="calc-config">{"locale":"fi-FI","currency":"EUR","budget":600,"lunch":12,"left":"Tänään jäljellä","over":"Päiväbudjetin ylitys","estimate":"Arviossa oletetaan, ettei tänään tule enää muita menoja.","lastDay":"Tänään on budjettijakson viimeinen päivä.","overspent":"Menot ylittävät koko jakson budjetin."}</script>
-  <script src="/daily-budget-local.js?v=1" defer></script>
+  <script src="/daily-budget-local.js?v=2" defer></script>
 </head>
 <body>
   <a class="skip" href="#main">Siirry sisältöön</a>
@@ -77,7 +77,7 @@ permalink: /fi/paivabudjettilaskuri/
       <p class="lead">Paljonko voit käyttää päivässä? Syötä saldo ja valitse palkkapäivä tai päivien määrä. Näet, miten ostos vaikuttaa tämän päivän käyttövaraan ja huomisen päiväbudjettiin.</p>
 
       <button class="sample" id="lunch" type="button" hidden>Kokeile 12 euron lounasesimerkkiä</button>
-      <a class="second-example" id="widget-example" href="#widget-example">Kokeile widgetin 15 euron lounasta</a>
+      <button class="sample second-example" id="widget-example" type="button" hidden>Kokeile widgetin 15 euron lounasta</button>
       <div class="calculator-grid">
         <form class="calculator-form" id="payday-calculator" novalidate>
           <div class="calculator-field">

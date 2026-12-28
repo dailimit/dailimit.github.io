@@ -184,6 +184,11 @@
     event.preventDefault();
     if (calculate() && narrow()) results.focus();
   });
+  const widgetSample = get('#widget-example');
+  if (locale === 'fi-FI' && widgetSample) {
+    widgetSample.hidden = false;
+    widgetSample.addEventListener('click', () => showExample(true));
+  }
   sample.hidden = false;
   sample.addEventListener('click', () => showExample());
   window.addEventListener('load', applyExampleLink, { once: true });
