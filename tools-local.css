@@ -1,0 +1,16 @@
+body[data-tool] .masthead{flex-wrap:wrap}
+body[data-tool] .intro h1{hyphens:auto;text-wrap:balance;font-size:clamp(1.95rem,5vw,4.1rem);line-height:1.16}
+#grid button{overflow-wrap:anywhere;white-space:pre-line}
+#detail dd{text-align:end;unicode-bidi:isolate}
+#detail dt{padding-inline-end:.65rem}
+#value{font-size:clamp(1.7rem,3.8vw,3.3rem);font-variant-numeric:tabular-nums}
+[dir=rtl] :is(#value,.intro h1,.eyebrow){letter-spacing:normal}
+[dir=rtl] .intro h1{line-height:1.45}
+[dir=rtl] :is(textarea,input[type=text]){text-align:right}
+[dir=rtl] .ex ul{padding-inline-start:1.25rem}
+#panel,#detail,#grid,select,form,.calculator-app>div{min-width:0}
+form button,#print{white-space:normal;overflow-wrap:anywhere}
+body[data-tool] .calculator-app{grid-template-columns:minmax(0,1fr) minmax(0,23rem)}
+@media(max-width:940px){body[data-tool] .calculator-app{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:660px){body[data-tool] .masthead nav{order:3;flex:0 0 100%;margin:0}body[data-tool] .masthead{justify-content:space-between}}
+@media print{body[data-tool] .intro h1{font-size:20pt}}
