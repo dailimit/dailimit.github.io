@@ -79,22 +79,6 @@
   <link rel="alternate" hreflang="x-default" href="https://dailimit.github.io/">
   <link rel="stylesheet" href="/languages.css?v=1">
   <script src="/language-menu.js?v=4" defer></script>
-  <style>
-    #daily-budget-demo {scroll-margin-top:1rem}
-    .daily-demo {min-width:0;background:var(--bg);border:1px solid var(--line);border-radius:1.3rem;padding:clamp(1rem,2.5vw,1.9rem)}
-    .daily-demo label {font-weight:650}
-    .daily-demo input {display:block;width:100%;margin:.25rem 0;height:2.6rem;accent-color:var(--mint);cursor:pointer}
-    .demo-options {display:flex;flex-wrap:wrap;gap:.45rem;margin-bottom:1.2rem}
-    .demo-options button {font:inherit;font-size:.9rem;min-height:44px;background:transparent;color:var(--text);border:1px solid #688575;border-radius:.65rem;cursor:pointer;padding:.4rem .65rem}
-    .demo-options button:hover {border-color:var(--mint)}
-    .demo-options button[aria-pressed=true] {color:var(--ink);background:var(--mint)}
-    .daily-demo :focus-visible {outline:2px solid var(--mint);outline-offset:3px}
-    .daily-demo.over #demo-left {color:#ffb79b}
-    .daily-demo strong {color:var(--mint)}
-    .daily-demo .amounts dd {font-size:clamp(1.6rem,4vw,2.6rem);letter-spacing:-.04em}
-    @media(max-width:25rem){.daily-demo .amounts{grid-template-columns:1fr}.daily-demo .amounts div{display:flex;align-items:center;justify-content:space-between;gap:.25rem}}
-  </style>
-  <script defer src="/daily-demo.js"></script>
   <meta name="twitter:card" content="summary_large_image">
 </head>
 <body>
@@ -126,7 +110,7 @@
           Get it on Google Play
         </a>
         <p class="platform">Free for Android 8.0 and up</p>
-        <p class="try-link"><a href="/payday-budget-calculator/">Try the daily budget calculator</a> · <a href="#daily-budget-demo">See a $20 day</a></p>
+        <p class="try-link"><a href="/payday-budget-calculator/">Try the daily budget calculator</a></p>
         <ul class="benefits" aria-label="App features">
           <li>Works offline</li>
           <li>No ads</li>
@@ -137,32 +121,6 @@
         <img class="screen" fetchpriority="high" src="/assets/today-v18.png" width="1080" height="2400" alt="Dailimit Today screen showing $8 left, $12 spent, and the limits for today and tomorrow">
         <figcaption>Today shows $8 left after a $12 lunch</figcaption>
       </figure>
-    </section>
-
-    <section id="daily-budget-demo" class="example" aria-labelledby="example-title">
-      <div class="wrap example-inner">
-        <div>
-          <h2 id="example-title">How much can I spend today?</h2>
-          <p>A daily budget is the amount you can spend each day on average until your next payday. For example, start with $705. In <strong>Balance</strong>, set aside $65 for electricity and $40 for internet. That leaves $600 until payday. With 30 days to go, your daily budget is <strong>$20</strong>.</p>
-          <p>After a $12 lunch, <strong>Today</strong> shows $8 left. Spend another $20 on groceries and you’re $12 over. Dailimit spreads the difference across the remaining 29 days, bringing tomorrow’s limit down to $19.59.</p>
-        </div>
-        <div class="daily-demo">
-          <div id="demo-controls" hidden>
-            <label for="demo-spend">Try a different spending total</label>
-            <input id="demo-spend" type="range" min="0" max="60" step="1" value="12" aria-valuetext="$12" aria-describedby="demo-hint">
-            <div class="demo-options" role="group" aria-label="Example purchases">
-              <button type="button" data-total="0">No spending</button>
-              <button type="button" data-total="12">$12 lunch</button>
-              <button type="button" data-total="32">Lunch + groceries</button>
-            </div>
-          </div>
-          <dl class="amounts">
-            <div><dt>Daily limit</dt><dd>$20</dd></div>
-            <div><dt>Spent today</dt><dd id="demo-spent">$12</dd></div>
-            <div><dt id="demo-label">Left today</dt><dd id="demo-left">$8</dd></div>
-          </dl>
-          <p id="demo-hint" aria-live="polite" aria-atomic="true">Tomorrow’s limit <strong>$20.28</strong> · $588 over 29 days</p>
-        </div>      </div>
     </section>
 
     <section class="wrap walkthrough" id="how-it-works" aria-labelledby="walkthrough-title">
