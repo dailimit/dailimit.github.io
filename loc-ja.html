@@ -55,61 +55,33 @@ permalink: /ja/
   <link rel="alternate" hreflang="pt-PT" href="https://dailimit.github.io/pt-pt/">
   <link rel="alternate" hreflang="x-default" href="https://dailimit.github.io/">
   <link rel="stylesheet" href="/languages.css?v=1">
-  <script src="/language-menu.js" defer></script>
+  <link rel="stylesheet" href="/landing.css">
+  <script src="/landing.js" defer></script>
   <meta name="twitter:card" content="summary_large_image">
 </head>
 <body class="localized">
   <a class="skip" href="#main">本文へ移動</a>
   <header class="masthead wrap">
     <a class="wordmark" href="/ja/"><img src="/assets/dailimit-icon.webp" width="36" height="36" alt="">Dailimit</a>
-    <nav><a href="/ja/calculator/">予算計算</a><a href="/ja/android-widget/">ウィジェット</a></nav>
+
     <details class="language-menu">
       <summary aria-label="言語 · 日本語" title="言語"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M2.5 12h19M12 2.5c-5.3 5.2-5.3 13.8 0 19 5.3-5.2 5.3-13.8 0-19Z"/></svg><span>日本語</span></summary>
       <ul><li><a href="/" lang="en" hreflang="en" dir="ltr">English</a></li><li><a href="/id/" lang="id" hreflang="id" dir="ltr">Bahasa Indonesia</a></li><li><a href="/cs/" lang="cs" hreflang="cs" dir="ltr">Čeština</a></li><li><a href="/da/" lang="da" hreflang="da" dir="ltr">Dansk</a></li><li><a href="/de/" lang="de" hreflang="de" dir="ltr">Deutsch</a></li><li><a href="/el/" lang="el" hreflang="el" dir="ltr">Ελληνικά</a></li><li><a href="/es/" lang="es" hreflang="es" dir="ltr">Español</a></li><li><a href="/fr/" lang="fr" hreflang="fr" dir="ltr">Français</a></li><li><a href="/it/" lang="it" hreflang="it" dir="ltr">Italiano</a></li><li><a href="/hu/" lang="hu" hreflang="hu" dir="ltr">Magyar</a></li><li><a href="/nl/" lang="nl" hreflang="nl" dir="ltr">Nederlands</a></li><li><a href="/nb/" lang="nb" hreflang="nb" dir="ltr">Norsk bokmål</a></li><li><a href="/pl/" lang="pl" hreflang="pl" dir="ltr">Polski</a></li><li><a href="/pt-br/" lang="pt-BR" hreflang="pt-BR" dir="ltr">Português (Brasil)</a></li><li><a href="/pt-pt/" lang="pt-PT" hreflang="pt-PT" dir="ltr">Português (Portugal)</a></li><li><a href="/ro/" lang="ro" hreflang="ro" dir="ltr">Română</a></li><li><a href="/fi/" lang="fi" hreflang="fi" dir="ltr">Suomi</a></li><li><a href="/sv/" lang="sv" hreflang="sv" dir="ltr">Svenska</a></li><li><a href="/tr/" lang="tr" hreflang="tr" dir="ltr">Türkçe</a></li><li><a href="/vi/" lang="vi" hreflang="vi" dir="ltr">Tiếng Việt</a></li><li><a href="/ru/" lang="ru" hreflang="ru" dir="ltr">Русский</a></li><li><a href="/he/" lang="he" hreflang="he" dir="rtl">עברית</a></li><li><a href="/ar/" lang="ar" hreflang="ar" dir="rtl">العربية</a></li><li><a href="/ur/" lang="ur" hreflang="ur" dir="rtl">اردو</a></li><li><a href="/hi/" lang="hi" hreflang="hi" dir="ltr">हिन्दी</a></li><li><a href="/th/" lang="th" hreflang="th" dir="ltr">ไทย</a></li><li><a href="/ko/" lang="ko" hreflang="ko" dir="ltr">한국어</a></li><li><a href="/ja/" lang="ja" hreflang="ja" dir="ltr" aria-current="page">日本語</a></li><li><a href="/zh-hant/" lang="zh-Hant" hreflang="zh-Hant" dir="ltr">繁體中文</a></li></ul>
     </details>
   </header>
-  <main id="main">
-    <section class="hero wrap" aria-labelledby="headline">
+  <main id="main" class="wrap">
+    <section class="hero" aria-labelledby="headline">
       <div class="hero-copy">
         <h1 id="headline">1日の予算がわかる Android 向け家計簿アプリ</h1>
-        <p class="lead">次の給料日まで、今日はいくら使える？ Dailimit なら、口座連携もアカウント登録もせずに確認できます。</p>
-        <a class="button" href="https://play.google.com/store/apps/details?id=com.dailimit.app&amp;hl=ja&amp;referrer=utm_source%3Ddailimit_website_ja%26utm_medium%3Dreferral%26utm_campaign%3Ddailimit_launch_2027%26utm_content%3Dlanding_ja">Google Play で入手</a><p class="platform">無料・広告なし・オフライン対応</p>
-        <p class="try-link"><a href="/ja/calculator/">1日の予算を計算</a></p>
+        <p class="lead">次の給料日まで、今日はいくら使える？</p>
+        <div class="actions"><a class="button" href="https://play.google.com/store/apps/details?id=com.dailimit.app&amp;hl=ja&amp;referrer=utm_source%3Ddailimit_website_ja%26utm_medium%3Dreferral%26utm_campaign%3Ddailimit_launch_2027%26utm_content%3Dlanding_ja">Google Play で入手</a></div>
+        <p class="platform">無料・広告なし・オフライン対応</p>
       </div>
       <figure class="hero-media"><img class="screen" src="/assets/ja-today.png" width="1080" height="1920" alt="今日あといくら使えるかと明日の上限額を表示する Dailimit の画面" fetchpriority="high"></figure>
     </section>
-    <section class="example" id="lunch">
-      <div class="wrap example-inner">
-        <div><h2>ランチの後、いくら残る？</h2><p>30日間の予算が<bdi>￥66,000</bdi>なら、1日あたり<bdi>￥2,200</bdi>です。ランチに<bdi>￥1,030</bdi>使うと、今日はあと<bdi>￥1,170</bdi>使えます。このまま今日は他に支出がなければ、残りの<bdi>￥64,970</bdi>を次の29日間で分けて、1日あたり約<bdi>￥2,240</bdi>使えます。</p><p class="try-link"><a href="/ja/calculator/#lunch">ランチの例で計算してみる</a></p></div>
-        <dl class="ledger">
-          <div><dt>1日の予算</dt><dd><bdi>￥2,200</bdi></dd></div>
-          <div><dt>今日の支出</dt><dd>−<bdi>￥1,030</bdi></dd></div>
-          <div><dt>今日使える残りの額</dt><dd><bdi>￥1,170</bdi></dd></div>
-        </dl>
-      </div>
-    </section>
-    <section class="wrap walkthrough" id="how-it-works">
-      <h2>1日の予算はどうやって決まる？</h2>
-      <div class="screens localized-screens"><figure><img class="screen" src="/assets/ja-balance.png" width="1080" height="1920" alt="収入と給料日前に支払う金額を入力する残高計算画面" loading="lazy" decoding="async"><figcaption><h3>これから支払う分を差し引く</h3><p>次の給料日を選び、今あるお金を入力して、これから支払う分を取り分けます。使える予算がわかっていれば、その金額を直接入力できます。</p></figcaption></figure>
-<figure><img class="screen" src="/assets/ja-spending.png" width="1080" height="1920" alt="Dailimit に記録した支出の一覧" loading="lazy" decoding="async"><figcaption><h3>買い物を記録する</h3><p>金額を入力します。品名は省略できます。「今日」の画面で、あといくら使えるかを確認できます。支出は一覧から修正や削除ができます。</p></figcaption></figure>
-<figure><img class="screen" src="/assets/ja-overview.png" width="1080" height="1920" alt="予算の残額と給料日までの日数がわかる概要画面" loading="lazy" decoding="async"><figcaption><h3>期間全体の収支を確認する</h3><p>概要画面で、支出の合計、残額、残りの日数を確認できます。買い物を記録するたびに、明日からの予算の目安が変わります。</p></figcaption></figure></div>
-    </section>
-    <section class="wrap widget-promo">
-      <a href="/ja/android-widget/"><img class="screen" src="/assets/ja-widget.png" width="1080" height="1920" alt="Android のホーム画面に置いた Dailimit ウィジェット" loading="lazy" decoding="async"></a>
-      <div><h2><a href="/ja/android-widget/">Android で1日の予算を表示するウィジェット</a></h2>
-        <p class="lead">今日あといくら使えるか、Android のホーム画面で確認できます。金額をタップすると Dailimit が開き、支出を記録できます。</p><p class="try-link"><a href="/ja/android-widget/">ウィジェットの追加方法</a></p>
-      </div>
-    </section>
-    <section class="questions wrap" id="questions">
-      <h2>よくある質問</h2><dl>
-        <div><dt>今日の予算が余ったらどうなる？</dt><dd>余ったお金は予算に残り、残りの日数に振り分けられます。今日の予算を超えた場合は、明日から使える額が少なくなります。</dd></div>
-        <div><dt>Dailimit はオフラインでも使える？</dt><dd>はい。支出はスマートフォンに自分で入力します。Dailimit が銀行から取引履歴を取り込むことはありません。</dd></div>
-      </dl>
-    </section>
-</main>
+  </main>
   <footer class="footer wrap">
-    <a class="wordmark" href="/ja/">Dailimit</a>
-    <nav><a href="/ja/calculator/">予算計算</a><a href="/ja/android-widget/">ウィジェット</a><a href="/privacy/" hreflang="en">プライバシーポリシー（英語）</a><a href="https://play.google.com/store/apps/details?id=com.dailimit.app&amp;hl=ja&amp;referrer=utm_source%3Ddailimit_website_ja%26utm_medium%3Dreferral%26utm_campaign%3Ddailimit_launch_2027%26utm_content%3Dlanding_ja">Google Play</a></nav>
+    <nav><a href="/ja/calculator/">予算計算</a> <a href="/ja/android-widget/">ウィジェット</a> <a href="/privacy/" hreflang="en">プライバシーポリシー（英語）</a></nav>
   </footer>
 </body>
 </html>

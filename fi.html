@@ -77,7 +77,8 @@ permalink: /fi/
   <link rel="alternate" hreflang="pt-PT" href="https://dailimit.github.io/pt-pt/">
   <link rel="alternate" hreflang="x-default" href="https://dailimit.github.io/">
   <link rel="stylesheet" href="/languages.css?v=1">
-  <script src="/language-menu.js" defer></script>
+  <link rel="stylesheet" href="/landing.css">
+  <script src="/landing.js" defer></script>
   <meta name="twitter:card" content="summary_large_image">
 </head>
 <body>
@@ -86,115 +87,27 @@ permalink: /fi/
     <a class="wordmark" href="/fi/" aria-label="Dailimitin etusivu">
       <img src="/assets/dailimit-icon.webp" width="36" height="36" alt="">Dailimit
     </a>
-    <nav aria-label="Sivun linkit">
-      <a href="#miten-toimii">Näin se toimii</a>
-      <a href="/fi/paivabudjettilaskuri/">Budjettilaskuri</a>
-      <a href="#kysymykset">Usein kysyttyä</a>
-      <a href="/privacy/" hreflang="en">Tietosuoja (EN)</a>
-      <a href="/fi/paivabudjetti-widget/">Widget</a>
-    </nav>
+
     <details class="language-menu">
       <summary aria-label="Kieli · Suomi" title="Kieli"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M2.5 12h19M12 2.5c-5.3 5.2-5.3 13.8 0 19 5.3-5.2 5.3-13.8 0-19Z"/></svg><span>Suomi</span></summary>
       <ul><li><a href="/" lang="en" hreflang="en" dir="ltr">English</a></li><li><a href="/id/" lang="id" hreflang="id" dir="ltr">Bahasa Indonesia</a></li><li><a href="/cs/" lang="cs" hreflang="cs" dir="ltr">Čeština</a></li><li><a href="/da/" lang="da" hreflang="da" dir="ltr">Dansk</a></li><li><a href="/de/" lang="de" hreflang="de" dir="ltr">Deutsch</a></li><li><a href="/el/" lang="el" hreflang="el" dir="ltr">Ελληνικά</a></li><li><a href="/es/" lang="es" hreflang="es" dir="ltr">Español</a></li><li><a href="/fr/" lang="fr" hreflang="fr" dir="ltr">Français</a></li><li><a href="/it/" lang="it" hreflang="it" dir="ltr">Italiano</a></li><li><a href="/hu/" lang="hu" hreflang="hu" dir="ltr">Magyar</a></li><li><a href="/nl/" lang="nl" hreflang="nl" dir="ltr">Nederlands</a></li><li><a href="/nb/" lang="nb" hreflang="nb" dir="ltr">Norsk bokmål</a></li><li><a href="/pl/" lang="pl" hreflang="pl" dir="ltr">Polski</a></li><li><a href="/pt-br/" lang="pt-BR" hreflang="pt-BR" dir="ltr">Português (Brasil)</a></li><li><a href="/pt-pt/" lang="pt-PT" hreflang="pt-PT" dir="ltr">Português (Portugal)</a></li><li><a href="/ro/" lang="ro" hreflang="ro" dir="ltr">Română</a></li><li><a href="/fi/" lang="fi" hreflang="fi" dir="ltr" aria-current="page">Suomi</a></li><li><a href="/sv/" lang="sv" hreflang="sv" dir="ltr">Svenska</a></li><li><a href="/tr/" lang="tr" hreflang="tr" dir="ltr">Türkçe</a></li><li><a href="/vi/" lang="vi" hreflang="vi" dir="ltr">Tiếng Việt</a></li><li><a href="/ru/" lang="ru" hreflang="ru" dir="ltr">Русский</a></li><li><a href="/he/" lang="he" hreflang="he" dir="rtl">עברית</a></li><li><a href="/ar/" lang="ar" hreflang="ar" dir="rtl">العربية</a></li><li><a href="/ur/" lang="ur" hreflang="ur" dir="rtl">اردو</a></li><li><a href="/hi/" lang="hi" hreflang="hi" dir="ltr">हिन्दी</a></li><li><a href="/th/" lang="th" hreflang="th" dir="ltr">ไทย</a></li><li><a href="/ko/" lang="ko" hreflang="ko" dir="ltr">한국어</a></li><li><a href="/ja/" lang="ja" hreflang="ja" dir="ltr">日本語</a></li><li><a href="/zh-hant/" lang="zh-Hant" hreflang="zh-Hant" dir="ltr">繁體中文</a></li></ul>
     </details>
   </header>
-
-  <main id="main">
-    <section class="hero wrap" aria-labelledby="headline">
+  <main id="main" class="wrap">
+    <section class="hero" aria-labelledby="headline">
       <div class="hero-copy">
-        <h1 id="headline">Paljonko voit käyttää tänään?</h1>
-        <p class="lead">Dailimit laskee päivän käyttövaran seuraavaan palkkapäivään asti. Syötä käytettävissä oleva summa ja palkkapäivä. Kun kirjaat ostoksen, näet heti, paljonko tälle päivälle jää.</p>
-        <a class="button" href="https://play.google.com/store/apps/details?id=com.dailimit.app&amp;hl=fi&amp;referrer=utm_source%3Ddailimit_website_fi%26utm_medium%3Dreferral%26utm_campaign%3Ddailimit_launch_2027%26utm_content%3Dlanding_fi">
+        <h1 id="headline">Päiväbudjetti Androidille</h1>
+        <p class="lead">Dailimit laskee, paljonko voit käyttää päivässä seuraavaan palkkapäivään asti.</p>
+        <div class="actions"><a class="button" href="https://play.google.com/store/apps/details?id=com.dailimit.app&amp;hl=fi&amp;referrer=utm_source%3Ddailimit_website_fi%26utm_medium%3Dreferral%26utm_campaign%3Ddailimit_launch_2027%26utm_content%3Dlanding_fi">
           Lataa Google Playsta
-        </a>
-        <p class="platform">Maksuton Android 8.0:lle ja uudemmille versioille</p>
-        <p class="try-link"><a href="/fi/paivabudjettilaskuri/">Kokeile päiväbudjettilaskuria</a></p>
-        <ul class="benefits" aria-label="Sovelluksen ominaisuudet">
-          <li>Toimii ilman nettiä</li>
-          <li>Ei mainoksia</li>
-          <li>Ei käyttäjätiliä tai pankkiyhteyttä</li>
-        </ul>
+        </a><a id="lunch" href="/assets/dailimit-lunch-1-8.mp4"><svg aria-hidden="true" width="15" height="15" viewBox="0 0 16 16" fill="currentColor"><path d="M3 1.8v12.4L14 8z"/></svg>Katso video</a></div>
+        <p class="platform">Maksuton · Ei mainoksia · Toimii ilman nettiä</p>
       </div>
-      <figure class="hero-media">
-        <img class="screen" fetchpriority="high" src="/assets/fi-today-v18.png" width="1080" height="2400" alt="Dailimitin Tänään-näkymässä näkyvät jäljellä oleva summa, päivän menot sekä tämän päivän ja huomisen budjetit">
-        <figcaption>Tänään jäljellä oleva summa sekä tämän päivän ja huomisen budjetit</figcaption>
-      </figure>
+      <figure class="hero-media"><img class="screen" fetchpriority="high" src="/assets/fi-today-v18.png" width="1080" height="2400" alt="Dailimitin Tänään-näkymässä näkyvät jäljellä oleva summa, päivän menot sekä tämän päivän ja huomisen budjetit"></figure>
     </section>
-
-    <section class="example" aria-labelledby="example-title">
-      <div class="wrap example-inner">
-        <div>
-          <h2 id="example-title">200 € ja 10 päivää palkkapäivään</h2>
-          <p>Jos käytettävissä on 200 € kymmeneksi päiväksi, päivän käyttövara on 20 €. Kun kirjaat 15 €:n ostoksen, tälle päivälle jää 5 €.</p>
-        </div>
-        <dl class="amounts">
-          <div><dt>Päivän käyttövara</dt><dd>20 €</dd></div>
-          <div><dt>Käytetty tänään</dt><dd>15 €</dd></div>
-          <div><dt>Jäljellä tänään</dt><dd>5 €</dd></div>
-        </dl>
-      </div>
-    </section>
-
-    <section class="wrap walkthrough" id="miten-toimii" aria-labelledby="walkthrough-title">
-      <h2 id="walkthrough-title">Näin se toimii</h2>
-      <div class="screens">
-        <figure>
-          <img class="screen" src="/assets/fi-balance.webp" width="1350" height="2400" loading="lazy" decoding="async" alt="Dailimitin näkymä käytettävissä olevan summan laskemiseen">
-          <figcaption>
-            <h3>Aseta budjetti ja seuraava palkkapäivä</h3>
-            <p>Syötä summa, jonka voit käyttää. Halutessasi voit laskea käyttövaran vähentämällä vielä maksamatta olevat laskut tuloistasi tai tilisi saldosta.</p>
-          </figcaption>
-        </figure>
-        <figure>
-          <img class="screen" src="/assets/fi-overview-v18.png" width="1080" height="2400" loading="lazy" decoding="async" alt="Dailimitin Yhteenveto näyttää jäljellä olevan budjetin, jäljellä olevien päivien määrän ja menot yhteensä">
-          <figcaption>
-            <h3>Kirjaa ostokset ja seuraa käyttövaraa</h3>
-            <p>Tänään-näkymästä näet, paljonko olet käyttänyt ja paljonko voit vielä käyttää tänään. Siinä näkyvät myös tämän päivän budjetti ja arvio huomisen budjetista. Yhteenvedosta näet jäljellä olevan budjetin ja koko budjettijakson menot yhteensä.</p>
-          </figcaption>
-        </figure>
-      </div>
-    </section>
-
-    <section class="wrap lunch-demo" aria-labelledby="lunch-demo-title">
-      <h2 id="lunch-demo-title">Paljonko jää 12 dollarin lounaan jälkeen?</h2>
-      <video controls playsinline preload="none" width="1080" height="1920"
-        poster="/assets/dailimit-lunch-1-8.png" aria-labelledby="lunch-demo-title">
-        <source src="/assets/dailimit-lunch-1-8.mp4" type="video/mp4">
-        <track kind="subtitles" src="/assets/dailimit-lunch-1-8-fi.vtt" srclang="fi" label="Suomi" default>
-        <a href="/assets/dailimit-lunch-1-8.mp4">Lataa video (MP4)</a>
-      </video>
-      <a href="/fi/paivabudjettilaskuri/#lunch">Kokeile samaa laskua euroina</a>
-    </section>
-
-    <section class="questions wrap" id="kysymykset" aria-labelledby="questions-title">
-      <h2 id="questions-title">Usein kysyttyä</h2>
-      <dl>
-        <div>
-          <dt>Voinko valita jonkin muun päivän kuin palkkapäivän?</dt>
-          <dd>Kyllä. Valitse päivä, johon asti rahojen pitää riittää, ja syötä siihen asti käytettävissä oleva summa.</dd>
-        </div>
-        <div>
-          <dt>Miten huomisen käyttövara lasketaan?</dt>
-          <dd>Dailimit jakaa jäljellä olevan saldon niiden päivien määrällä, jotka ovat jäljellä huomisesta palkkapäivään asti.</dd>
-        </div>
-        <div>
-          <dt>Näenkö päivän käyttövaran aloitusnäytöllä?</dt>
-          <dd>Kyllä. Lisää <a href="/fi/paivabudjetti-widget/">Dailimitin widget Androidin aloitusnäytölle</a>. Se näyttää, paljonko voit vielä käyttää tänään tai kuinka paljon olet ylittänyt päiväbudjetin. Napauttamalla summaa pääset Tänään-näkymään.</dd>
-        </div>
-        <div>
-          <dt>Toimiiko Dailimit ilman nettiä?</dt>
-          <dd>Kyllä. Budjetin laskeminen ja menojen kirjaaminen toimivat ilman nettiä, käyttäjätiliä tai pankkiyhteyttä.</dd>
-        </div>
-      </dl>
-    </section>
-</main>
-
+  </main>
   <footer class="footer wrap">
-    <a class="wordmark" href="/fi/">Dailimit</a>
-    <nav aria-label="Alatunnisteen linkit">
-      <a href="/privacy/" hreflang="en">Tietosuojaseloste (englanniksi)</a>
-      <a href="https://play.google.com/store/apps/details?id=com.dailimit.app&amp;hl=fi&amp;referrer=utm_source%3Ddailimit_website_fi%26utm_medium%3Dreferral%26utm_campaign%3Ddailimit_launch_2027%26utm_content%3Dlanding_fi">Google Play</a>
-    </nav>
+    <nav><a href="/fi/paivabudjettilaskuri/">Budjettilaskuri</a> <a href="/fi/paivabudjetti-widget/">Widget</a> <a href="/privacy/" hreflang="en">Tietosuojaseloste (englanniksi)</a></nav>
   </footer>
 </body>
 </html>

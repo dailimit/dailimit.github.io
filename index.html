@@ -78,7 +78,8 @@
   <link rel="alternate" hreflang="pt-PT" href="https://dailimit.github.io/pt-pt/">
   <link rel="alternate" hreflang="x-default" href="https://dailimit.github.io/">
   <link rel="stylesheet" href="/languages.css?v=1">
-  <script src="/language-menu.js?v=4" defer></script>
+  <link rel="stylesheet" href="/landing.css">
+  <script src="/landing.js" defer></script>
   <meta name="twitter:card" content="summary_large_image">
 </head>
 <body>
@@ -87,139 +88,27 @@
     <a class="wordmark" href="/" aria-label="Dailimit home">
       <img src="/assets/dailimit-icon.webp" width="36" height="36" alt="">Dailimit
     </a>
-    <nav aria-label="Page links">
-      <a href="#how-it-works">How it works</a>
-      <a href="/payday-budget-calculator/">Calculator</a>
-      <a href="#budget-guides">Guides</a>
-      <a href="#questions">FAQ</a>
-      <a href="/privacy/">Privacy Policy</a>
-      <a href="/daily-budget-widget-android/">Widget</a>
-    </nav>
+
     <details class="language-menu">
       <summary aria-label="Language · English" title="Language"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M2.5 12h19M12 2.5c-5.3 5.2-5.3 13.8 0 19 5.3-5.2 5.3-13.8 0-19Z"/></svg><span>English</span></summary>
       <ul><li><a href="/" lang="en" hreflang="en" dir="ltr" aria-current="page">English</a></li><li><a href="/id/" lang="id" hreflang="id" dir="ltr">Bahasa Indonesia</a></li><li><a href="/cs/" lang="cs" hreflang="cs" dir="ltr">Čeština</a></li><li><a href="/da/" lang="da" hreflang="da" dir="ltr">Dansk</a></li><li><a href="/de/" lang="de" hreflang="de" dir="ltr">Deutsch</a></li><li><a href="/el/" lang="el" hreflang="el" dir="ltr">Ελληνικά</a></li><li><a href="/es/" lang="es" hreflang="es" dir="ltr">Español</a></li><li><a href="/fr/" lang="fr" hreflang="fr" dir="ltr">Français</a></li><li><a href="/it/" lang="it" hreflang="it" dir="ltr">Italiano</a></li><li><a href="/hu/" lang="hu" hreflang="hu" dir="ltr">Magyar</a></li><li><a href="/nl/" lang="nl" hreflang="nl" dir="ltr">Nederlands</a></li><li><a href="/nb/" lang="nb" hreflang="nb" dir="ltr">Norsk bokmål</a></li><li><a href="/pl/" lang="pl" hreflang="pl" dir="ltr">Polski</a></li><li><a href="/pt-br/" lang="pt-BR" hreflang="pt-BR" dir="ltr">Português (Brasil)</a></li><li><a href="/pt-pt/" lang="pt-PT" hreflang="pt-PT" dir="ltr">Português (Portugal)</a></li><li><a href="/ro/" lang="ro" hreflang="ro" dir="ltr">Română</a></li><li><a href="/fi/" lang="fi" hreflang="fi" dir="ltr">Suomi</a></li><li><a href="/sv/" lang="sv" hreflang="sv" dir="ltr">Svenska</a></li><li><a href="/tr/" lang="tr" hreflang="tr" dir="ltr">Türkçe</a></li><li><a href="/vi/" lang="vi" hreflang="vi" dir="ltr">Tiếng Việt</a></li><li><a href="/ru/" lang="ru" hreflang="ru" dir="ltr">Русский</a></li><li><a href="/he/" lang="he" hreflang="he" dir="rtl">עברית</a></li><li><a href="/ar/" lang="ar" hreflang="ar" dir="rtl">العربية</a></li><li><a href="/ur/" lang="ur" hreflang="ur" dir="rtl">اردو</a></li><li><a href="/hi/" lang="hi" hreflang="hi" dir="ltr">हिन्दी</a></li><li><a href="/th/" lang="th" hreflang="th" dir="ltr">ไทย</a></li><li><a href="/ko/" lang="ko" hreflang="ko" dir="ltr">한국어</a></li><li><a href="/ja/" lang="ja" hreflang="ja" dir="ltr">日本語</a></li><li><a href="/zh-hant/" lang="zh-Hant" hreflang="zh-Hant" dir="ltr">繁體中文</a></li></ul>
     </details>
   </header>
-
-  <main id="main">
-    <section class="hero wrap" aria-labelledby="headline">
+  <main id="main" class="wrap">
+    <section class="hero" aria-labelledby="headline">
       <div class="hero-copy">
-        <h1 id="headline">Daily budget app<br class="headline-break"> for Android</h1>
-        <p class="lead">See what you can spend today and still make it to payday.</p>
-        <a class="button" href="https://play.google.com/store/apps/details?id=com.dailimit.app&amp;referrer=utm_source%3Ddailimit_website%26utm_medium%3Dreferral%26utm_campaign%3Ddailimit_launch_2027%26utm_content%3Dlanding_en">
+        <h1 id="headline">Daily budget app for Android</h1>
+        <p class="lead">See how much you can spend today and still make it to payday.</p>
+        <div class="actions"><a class="button" href="https://play.google.com/store/apps/details?id=com.dailimit.app&amp;referrer=utm_source%3Ddailimit_website%26utm_medium%3Dreferral%26utm_campaign%3Ddailimit_launch_2027%26utm_content%3Dlanding_en">
           Get it on Google Play
-        </a>
-        <p class="platform">Free for Android 8.0 and up</p>
-        <p class="try-link"><a href="/payday-budget-calculator/">Try the daily budget calculator</a></p>
-        <ul class="benefits" aria-label="App features">
-          <li>Works offline</li>
-          <li>No ads</li>
-          <li>No account or bank connection</li>
-        </ul>
+        </a><a id="lunch" href="/assets/dailimit-lunch-1-8.mp4"><svg aria-hidden="true" width="15" height="15" viewBox="0 0 16 16" fill="currentColor"><path d="M3 1.8v12.4L14 8z"/></svg>Watch demo</a></div>
+        <p class="platform">Free · No ads · Works offline</p>
       </div>
-      <figure class="hero-media">
-        <img class="screen" fetchpriority="high" src="/assets/today-v18.png" width="1080" height="2400" alt="Dailimit Today screen showing $8 left, $12 spent, and the limits for today and tomorrow">
-        <figcaption>Today shows $8 left after a $12 lunch</figcaption>
-      </figure>
-    </section>
-
-    <section class="wrap walkthrough" id="how-it-works" aria-labelledby="walkthrough-title">
-      <h2 id="walkthrough-title">How it works</h2>
-      <div class="screens">
-        <figure>
-          <img class="screen" src="/assets/overview-v18.png" width="1080" height="2400" loading="lazy" decoding="async" alt="Dailimit Overview showing the days left, remaining budget, and total spent">
-          <figcaption>
-            <h3>Work out your budget after bills</h3>
-            <p>In <strong>Overview</strong>, choose your next payday. Enter what’s available after bills or tap <strong>Help me calculate</strong> to subtract upcoming payments in Balance. <a href="/how-to-calculate-a-daily-budget/">See which bills to count</a>.</p>
-          </figcaption>
-        </figure>
-        <figure>
-          <img class="screen" src="/assets/spending.png" width="1080" height="2400" loading="lazy" decoding="async" alt="Dailimit Spending screen listing a $3.50 coffee and $8.50 in groceries">
-          <figcaption>
-            <h3>Log purchases as you go</h3>
-            <p>Record a purchase in <strong>Today</strong> to see what’s left for the day and how tomorrow’s limit changes. Tap <strong>Spending</strong> to edit an entry or remove a duplicate.</p>
-          </figcaption>
-        </figure>
-      </div>
-    </section>
-
-    <section class="wrap lunch-demo" id="lunch" aria-labelledby="lunch-demo-title">
-      <h2 id="lunch-demo-title">What’s left after a $12 lunch?</h2>
-      <video controls playsinline preload="none" width="1080" height="1920"
-        poster="/assets/dailimit-lunch-1-8.png" aria-labelledby="lunch-demo-title">
-        <source src="/assets/dailimit-lunch-1-8.mp4" type="video/mp4">
-        <a href="/assets/dailimit-lunch-1-8.mp4">Download the video (MP4)</a>
-      </video>
-      <a href="/payday-budget-calculator/#lunch">Try the $12 lunch in the calculator</a>
-    </section>
-
-    <section class="questions wrap" id="questions" aria-labelledby="questions-title">
-      <h2 id="questions-title">Common questions</h2>
-      <dl>
-        <div>
-          <dt>How is a daily budget different from an expense tracker?</dt>
-          <dd>An expense tracker tells you where the money went. A daily budget gives you a number to check before you spend. Dailimit does both. Record purchases by hand, then check Today to see what’s left before your next purchase.</dd>
-        </div>
-        <div>
-          <dt>Can I budget until a date other than payday?</dt>
-          <dd>Yes. Choose the date your money needs to last until, and enter the amount available for that period.</dd>
-        </div>
-        <div>
-          <dt>Does unused money roll over?</dt>
-          <dd>Yes. The $8 left after lunch stays in your budget. Spread across 29 days, it adds about 28 cents to each day. <a href="/how-much-can-i-spend-until-payday/">See what changes if you go over today’s limit</a>.</dd>
-        </div>
-        <div>
-          <dt>Can I see my daily budget on my Android home screen?</dt>
-          <dd>Yes. The <a href="/daily-budget-widget-android/">Dailimit widget</a> shows how much you have left today or how far you’ve gone over. Tap it to open Today and log a purchase.</dd>
-        </div>
-        <div>
-          <dt>Can I use Dailimit offline?</dt>
-          <dd>Yes. Budget calculations and expense logging work offline. You can <a href="/offline-budget-app-android/">track spending without an account or bank connection</a>.</dd>
-        </div>
-        <div>
-          <dt>Is Dailimit free?</dt>
-          <dd>Yes. Dailimit is free to download on Google Play and contains no ads.</dd>
-        </div>
-      </dl>
-    </section>
-    <section class="guide-index wrap" aria-labelledby="guides" id="budget-guides">
-      <h2 id="guides">Daily budgeting guides</h2>
-      <ul><li><a href="/how-to-calculate-a-daily-budget/">How to calculate a daily budget until payday</a></li><li><a href="/how-much-can-i-spend-until-payday/">How much can I spend each day until payday?</a></li><li><a href="/offline-budget-app-android/">Budgeting offline on Android</a></li><li><a href="/daily-budget-original-alternative-android/">An Android alternative to Daily Budget Original</a></li><li><a href="/daily-budget-widget-android/">How to add a daily budget widget on Android</a></li></ul>
-    </section>
-    <section data-nosnippet class="wrap legacy-privacy" aria-label="App privacy policy">
-      <details>
-        <summary>Privacy Policy</summary>
-        <div class="policy-text">
-          <p><a href="/privacy/">Open the privacy policy on its own page</a></p>
-          <p class="date">Last updated: 19 November 2026</p>
-<p>This policy explains how Dailimit, an Android budgeting application developed in Finland, handles information.</p>
-<h2>App data</h2>
-<p>Dailimit does not require an account. Budgets, expenses (including optional names and dates), budgeting periods and preferences are processed and stored locally on your device to provide the app's functionality. The app does not send these data to the developer, and the developer cannot access them. Dailimit does not include advertising, analytics or tracking services and does not sell budgeting data.</p>
-<h2>Backup and restoration</h2>
-<p>Android may back up, transfer and restore app data, including budgeting information, depending on your device and system settings. These services are provided by Android or your backup service provider, and are subject to their own privacy policies and settings.</p>
-<h2>Storage, security and deletion</h2>
-<p>Dailimit uses Android's private application storage. The developer does not operate a server for your budgeting data. You can delete individual expenses in the app. To remove all locally stored Dailimit data, use Android's app storage settings to clear the app's data. System-managed backup copies are controlled separately through your device or backup service settings.</p>
-<h2>Support and privacy inquiries</h2>
-<p>If you contact the developer, your email address and the information you choose to provide are processed to respond to your inquiry, based on the legitimate interest in providing support. This information is handled through the developer's email service (Gmail) and retained only as long as reasonably necessary to resolve the inquiry or meet applicable legal obligations. Please avoid including sensitive financial information in support messages.</p>
-<p>Where applicable, you may request access to, correction or deletion of personal data held by the developer, restriction of processing, or object to processing. You may also lodge a complaint with your data protection authority.</p>
-<h2>This website</h2>
-<p>This policy is hosted on GitHub Pages. This page does not include analytics or tracking scripts. GitHub logs visitors' IP addresses for security purposes. See the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a> for information about its practices.</p>
-<h2>Contact</h2>
-<p>For support or privacy-related questions, contact the developer of Dailimit at <a href="mailto:dailimit.app@gmail.com">dailimit.app@gmail.com</a>.</p>
-<h2>Changes to this policy</h2>
-<p>This policy may be updated if the app or its data handling practices change. The date at the top of this page indicates the most recent update.</p>
-        </div>
-      </details>
+      <figure class="hero-media"><img class="screen" fetchpriority="high" src="/assets/today-v18.png" width="1080" height="2400" alt="Dailimit Today screen showing $8 left, $12 spent, and the limits for today and tomorrow"></figure>
     </section>
   </main>
-
   <footer class="footer wrap">
-    <a class="wordmark" href="/">Dailimit</a>
-    <nav aria-label="Footer links">
-      <a href="/press/">Press kit</a>
-      <a href="/privacy/">App privacy policy</a>
-      <a href="https://play.google.com/store/apps/details?id=com.dailimit.app&amp;referrer=utm_source%3Ddailimit_website%26utm_medium%3Dreferral%26utm_campaign%3Ddailimit_launch_2027%26utm_content%3Dlanding_en">Google Play</a>
-    </nav>
+    <nav><a href="/payday-budget-calculator/">Calculator</a> <a href="/daily-budget-widget-android/">Widget</a> <a href="/how-to-calculate-a-daily-budget/">Guides</a> <a href="/press/">Press kit</a> <a href="/privacy/">Privacy Policy</a></nav>
   </footer>
 </body>
 </html>
