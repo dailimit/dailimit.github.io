@@ -52,7 +52,7 @@ permalink: /payday-budget-calculator/
   <link rel="alternate" hreflang="pt-PT" href="https://dailimit.github.io/pt-pt/calculadora-orcamento-diario/">
   <link rel="alternate" hreflang="x-default" href="https://dailimit.github.io/payday-budget-calculator/">
   <link rel="stylesheet" href="/languages.css?v=1">
-  <script src="/language-menu.js?v=4" defer></script>
+  <script src="/landing.js?v=42" defer></script>
   <script type="application/json" id="calc-config">{"locale":"en-US","currency":"USD","budget":600,"lunch":12,"left":"Left today","over":"Over today’s limit","estimate":"Tomorrow’s estimate assumes no further spending today.","lastDay":"Today is the last day of this budget.","overspent":"Spending exceeds your budget for the entire period."}</script>
   <script src="/daily-budget-local.js?v=3" defer></script>
 </head>
@@ -62,10 +62,7 @@ permalink: /payday-budget-calculator/
     <a class="wordmark" href="/" aria-label="Dailimit home">
       <img src="/assets/dailimit-icon.webp" width="36" height="36" alt="">Dailimit
     </a>
-    <nav aria-label="Page links">
-      <a href="/">About Dailimit</a>
-      <a href="/daily-budget-widget-android/">Android widget</a>
-    </nav>
+    
     <details class="language-menu">
       <summary aria-label="Language · English" title="Language"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M2.5 12h19M12 2.5c-5.3 5.2-5.3 13.8 0 19 5.3-5.2 5.3-13.8 0-19Z"/></svg><span>English</span></summary>
       <ul><li><a href="/payday-budget-calculator/" lang="en" hreflang="en" dir="ltr" aria-current="page">English</a></li><li><a href="/id/kalkulator-anggaran-harian/" lang="id" hreflang="id" dir="ltr">Bahasa Indonesia</a></li><li><a href="/cs/kalkulacka-denniho-rozpoctu/" lang="cs" hreflang="cs" dir="ltr">Čeština</a></li><li><a href="/da/dagsbudget-beregner/" lang="da" hreflang="da" dir="ltr">Dansk</a></li><li><a href="/de/tagesbudget-rechner/" lang="de" hreflang="de" dir="ltr">Deutsch</a></li><li><a href="/el/calculator/" lang="el" hreflang="el" dir="ltr">Ελληνικά</a></li><li><a href="/es/calculadora-presupuesto-diario/" lang="es" hreflang="es" dir="ltr">Español</a></li><li><a href="/fr/calculateur-budget-quotidien/" lang="fr" hreflang="fr" dir="ltr">Français</a></li><li><a href="/it/calcolo-budget-giornaliero/" lang="it" hreflang="it" dir="ltr">Italiano</a></li><li><a href="/hu/napi-keret-kalkulator/" lang="hu" hreflang="hu" dir="ltr">Magyar</a></li><li><a href="/nl/dagbudget-berekenen/" lang="nl" hreflang="nl" dir="ltr">Nederlands</a></li><li><a href="/nb/dagsbudsjett-kalkulator/" lang="nb" hreflang="nb" dir="ltr">Norsk bokmål</a></li><li><a href="/pl/kalkulator-budzetu-dziennego/" lang="pl" hreflang="pl" dir="ltr">Polski</a></li><li><a href="/pt-br/calculadora-de-orcamento-diario/" lang="pt-BR" hreflang="pt-BR" dir="ltr">Português (Brasil)</a></li><li><a href="/pt-pt/calculadora-orcamento-diario/" lang="pt-PT" hreflang="pt-PT" dir="ltr">Português (Portugal)</a></li><li><a href="/ro/calculator-buget-zilnic/" lang="ro" hreflang="ro" dir="ltr">Română</a></li><li><a href="/fi/paivabudjettilaskuri/" lang="fi" hreflang="fi" dir="ltr">Suomi</a></li><li><a href="/sv/berakna-dagsbudget/" lang="sv" hreflang="sv" dir="ltr">Svenska</a></li><li><a href="/tr/gunluk-butce-hesaplama/" lang="tr" hreflang="tr" dir="ltr">Türkçe</a></li><li><a href="/vi/tinh-ngan-sach-hang-ngay/" lang="vi" hreflang="vi" dir="ltr">Tiếng Việt</a></li><li><a href="/ru/kalkulyator/" lang="ru" hreflang="ru" dir="ltr">Русский</a></li><li><a href="/he/calculator/" lang="he" hreflang="he" dir="rtl">עברית</a></li><li><a href="/ar/calculator/" lang="ar" hreflang="ar" dir="rtl">العربية</a></li><li><a href="/ur/calculator/" lang="ur" hreflang="ur" dir="rtl">اردو</a></li><li><a href="/hi/calculator/" lang="hi" hreflang="hi" dir="ltr">हिन्दी</a></li><li><a href="/th/calculator/" lang="th" hreflang="th" dir="ltr">ไทย</a></li><li><a href="/ko/calculator/" lang="ko" hreflang="ko" dir="ltr">한국어</a></li><li><a href="/ja/calculator/" lang="ja" hreflang="ja" dir="ltr">日本語</a></li><li><a href="/zh-hant/calculator/" lang="zh-Hant" hreflang="zh-Hant" dir="ltr">繁體中文</a></li></ul>
@@ -75,7 +72,7 @@ permalink: /payday-budget-calculator/
   <main id="main">
     <section class="calculator wrap" aria-labelledby="headline">
       <h1 id="headline">Daily budget calculator</h1>
-      <p class="lead">How much can you spend each day? Enter your balance and choose a payday or a number of days. See how a purchase changes today’s budget and tomorrow’s limit.</p>
+      
 
       <button class="sample" id="lunch" type="button" hidden>Try the $12 lunch example</button>
       <div class="calculator-grid">
@@ -137,30 +134,14 @@ permalink: /payday-budget-calculator/
             </dl>
             <p class="calculator-help" id="scenario-note" hidden></p>
           </div>
-          <div class="calculator-app">
-            <p>Track each purchase in <a href="/">Dailimit, a daily budget app for Android</a>. See what’s left today without linking your bank account.</p>
-            <a class="button" href="https://play.google.com/store/apps/details?id=com.dailimit.app&amp;hl=en&amp;referrer=utm_source%3Ddailimit_calculator_en%26utm_medium%3Dreferral%26utm_campaign%3Ddailimit_launch_2027%26utm_content%3Dpayday_calculator_en">Get Dailimit on Google Play</a>
-            <p class="platform">Free, offline and ad-free on Android</p>
-          </div>
+          <div class="calculator-app"><a class="button" href="https://play.google.com/store/apps/details?id=com.dailimit.app&amp;hl=en&amp;referrer=utm_source%3Ddailimit_calculator_en%26utm_medium%3Dreferral%26utm_campaign%3Ddailimit_launch_2027%26utm_content%3Dpayday_calculator_en">Get Dailimit on Google Play</a></div>
         </div>
       </div>
     </section>
 
-    <section class="calculator-example wrap" aria-labelledby="example-title">
-      <h2 id="example-title">How to calculate a daily budget until payday</h2>
-      <p>Set aside any bills you still need to pay. Divide the money left by the number of days until payday. Count today and stop at the day before payday.</p>
-      <p>For example, start with $530 and set aside $180 for an unpaid bill. That leaves $350 for 14 days, or <strong>$25 a day</strong>. If you enter $350 as your starting balance instead, leave the bills field empty.</p>
-      <p>With $600 for 30 days, your daily limit is $20. Spend $12 on lunch and you have $8 left today. The remaining $588 divided over 29 days gives you about $20.28 a day from tomorrow.</p>
-      <p><a href="/how-to-calculate-a-daily-budget/">Which bills and days should I count?</a> &nbsp; <a href="/how-much-can-i-spend-until-payday/">What if I go over today’s limit?</a></p>
-    </section>
+    
   </main>
 
-  <footer class="footer wrap">
-    <a class="wordmark" href="/">Dailimit</a>
-    <nav aria-label="Footer links">
-      <a href="/">About the app</a>
-      <a href="/privacy/">App privacy policy</a>
-    </nav>
-  </footer>
+  <footer class="footer wrap"><nav><a href="/privacy/">App privacy policy</a></nav></footer>
 </body>
 </html>
