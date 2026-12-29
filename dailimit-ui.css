@@ -30,8 +30,39 @@ main #headline:is(:lang(ar),:lang(ur),:lang(hi),:lang(th)) {letter-spacing:norma
 }
 @media(max-width:40rem) {
  header.masthead {gap:.4rem .8rem;padding:.7rem 0}
- header.masthead nav {order:3;flex:1 0 100%;gap:.3rem 1.1rem}
- header.masthead nav a {font-size:.92rem;min-height:36px}
- header.masthead nav + details {margin-inline-start:auto}
+ header.masthead nav a {font-size:.92rem}
  .policy,.calculator.wrap {padding-top:1rem}
+}
+
+/* Mobile navigation and variable-length translations */
+header.masthead .language-menu summary {line-height:1.35}
+header.masthead .language-menu summary svg {flex:none}
+header.masthead .language-menu ul {width:min(90vw,39rem);max-height:min(65dvh,32rem,100dvh - 6.5rem)}
+@media (max-width:68rem) {
+ header.masthead nav {order:3;flex:1 0 100%;gap:.25rem 1rem;margin:0}
+ header.masthead nav + .language-menu {margin-inline-start:auto}
+ header.masthead nav a {min-height:44px;min-width:0;max-width:100%}
+ header.masthead .language-menu {max-width:calc(100% - 8.5rem)}
+ header.masthead .language-menu summary span {display:block;white-space:normal;max-width:none;overflow:visible;min-width:0;overflow-wrap:anywhere}
+ header.masthead .language-menu summary {padding-inline:.55rem;gap:.35rem}
+}
+@media (max-width:25rem) {
+ header.masthead .language-menu summary svg {display:none}
+ header.masthead .language-menu summary span {font-size:.875rem}
+}
+@media (max-width:21rem) {
+ header.masthead .language-menu ul {grid-template-columns:1fr}
+}
+@media (max-width:28rem) {
+ main.policy #headline {font-size:clamp(1.45rem,7.3vw,2rem)}
+ main .calculator #headline:lang(fi) {font-size:clamp(1.65rem,8.4vw,2rem)}
+}
+.calculator :is(.calculator-field,.calculator-form,.calculator-result,.budget-period,.period-switch label,.button,.sample),.actions a {min-width:0;max-width:100%;overflow-wrap:anywhere}
+.calculator-field input[type=date] {width:100%;max-width:100%;min-width:0}
+.calculator .calculator-app img {max-width:100%;height:auto}
+@media (max-width:32rem) {
+ #tutorials .bar {display:grid;grid-template-columns:44px 44px 1fr 44px;gap:.3rem}
+ #tutorials .bar select {grid-column:1/-1;grid-row:2;width:100%;font-size:clamp(.77rem,4vw,1rem);padding:0 .2rem}
+ #tutorials .bar .dismiss {grid-column:4}
+ #tutorials video {max-height:calc(94dvh - 7.5rem)}
 }
