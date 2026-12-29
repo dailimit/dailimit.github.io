@@ -34,12 +34,7 @@
     "sameAs": "https://play.google.com/store/apps/details?id=com.dailimit.app",
     "image": "https://dailimit.github.io/assets/dailimit-icon.webp",
     "featureList": ["Daily spending limit until payday", "Balance after bills", "Manual expense tracking", "Android home screen widget"],
-    "screenshot": [
-      "https://dailimit.github.io/assets/today-v18.png",
-      "https://dailimit.github.io/assets/overview-v18.png",
-      "https://dailimit.github.io/assets/spending.png",
-      "https://dailimit.github.io/dailimit-widget-android.png"
-    ],
+    "screenshot": ["https://dailimit.github.io/dailimit-en-today.png", "https://dailimit.github.io/dailimit-en-balance.png", "https://dailimit.github.io/dailimit-en-overview.png", "https://dailimit.github.io/dailimit-en-spending.png", "https://dailimit.github.io/dailimit-en-widget.png"],
     "inLanguage": "en",
     "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
   }
@@ -78,8 +73,8 @@
   <link rel="alternate" hreflang="pt-PT" href="https://dailimit.github.io/pt-pt/">
   <link rel="alternate" hreflang="x-default" href="https://dailimit.github.io/">
   <link rel="stylesheet" href="/languages.css?v=1">
-  <link rel="stylesheet" href="/landing.css">
-  <script src="/landing.js" defer></script>
+  <link rel="stylesheet" href="/gallery.css">
+  <script src="/gallery.js" defer></script>
   <meta name="twitter:card" content="summary_large_image">
 </head>
 <body>
@@ -95,20 +90,22 @@
     </details>
   </header>
   <main id="main" class="wrap">
-    <section class="hero" aria-labelledby="headline">
-      <div class="hero-copy">
-        <h1 id="headline">Daily budget app for Android</h1>
-        <p class="lead">See how much you can spend today and still make it to payday.</p>
-        <div class="actions"><a class="button" href="https://play.google.com/store/apps/details?id=com.dailimit.app&amp;referrer=utm_source%3Ddailimit_website%26utm_medium%3Dreferral%26utm_campaign%3Ddailimit_launch_2027%26utm_content%3Dlanding_en">
+    <div class="intro">
+      <h1 id="headline">Daily budget app for Android</h1>
+      <p class="platform">Free · No ads · Works offline</p>
+      <div class="actions"><a class="button" href="https://play.google.com/store/apps/details?id=com.dailimit.app&amp;referrer=utm_source%3Ddailimit_website%26utm_medium%3Dreferral%26utm_campaign%3Ddailimit_launch_2027%26utm_content%3Dlanding_en">
           Get it on Google Play
-        </a><a id="lunch" href="/assets/dailimit-lunch-1-8.mp4"><svg aria-hidden="true" width="15" height="15" viewBox="0 0 16 16" fill="currentColor"><path d="M3 1.8v12.4L14 8z"/></svg>Watch demo</a></div>
-        <p class="platform">Free · No ads · Works offline</p>
+        </a>
+        <a class="watch" id="lunch" href="/Dailimit-Full-Walkthrough.mp4"><svg viewBox="0 0 16 16" width="15" height="15" fill="currentColor" aria-hidden="true"><path d="M3 2v12l11-6z"/></svg>Tutorials</a>
       </div>
-      <figure class="hero-media"><img class="screen" fetchpriority="high" src="/assets/today-v18.png" width="1080" height="2400" alt="Dailimit Today screen showing $8 left, $12 spent, and the limits for today and tomorrow"></figure>
-    </section>
+    </div>
+    <div class="shots" dir="ltr"><a href="/dailimit-en-today.png" class="shot"><img src="/dailimit-en-today.png" width="1080" height="1920" alt="Dailimit · Today" decoding="async"></a><a href="/dailimit-en-balance.png" class="shot"><img src="/dailimit-en-balance.png" width="1080" height="1920" alt="Dailimit · Balance" decoding="async"></a><a href="/dailimit-en-overview.png" class="shot"><img src="/dailimit-en-overview.png" width="1080" height="1920" alt="Dailimit · Overview" decoding="async"></a><a href="/dailimit-en-spending.png" class="shot"><img src="/dailimit-en-spending.png" width="1080" height="1920" alt="Dailimit · Spending" decoding="async"></a><a href="/dailimit-en-widget.png" class="shot"><img src="/dailimit-en-widget.png" width="1080" height="1920" alt="Dailimit · Widget" decoding="async"></a></div>
   </main>
-  <footer class="footer wrap">
-    <nav><a href="/payday-budget-calculator/">Calculator</a> <a href="/daily-budget-widget-android/">Widget</a> <a href="/how-to-calculate-a-daily-budget/">Guides</a> <a href="/press/">Press kit</a> <a href="/privacy/">Privacy Policy</a></nav>
-  </footer>
+  <footer class="footer wrap"><nav><a href="/payday-budget-calculator/">Calculator</a> <a href="/how-to-calculate-a-daily-budget/">Guides</a> <a href="/press/">Press kit</a> <a href="/privacy/">Privacy</a></nav></footer>
+  <dialog id="tutorials" aria-label="Tutorials">
+    <div class="bar"><select dir="ltr" aria-label="Tutorials"><option value="/Dailimit-Full-Walkthrough.mp4">Full walkthrough — 2:01</option><option value="/Dailimit-01-Set-Your-Budget.mp4">01 · Set your budget — 0:18</option><option value="/Dailimit-02-Record-an-Expense.mp4">02 · Record an expense — 0:11</option><option value="/Dailimit-03-Read-Your-Daily-Limit.mp4">03 · Your daily limit — 0:16</option><option value="/Dailimit-04-Check-Tomorrows-Limit.mp4">04 · Tomorrow’s limit — 0:15</option><option value="/Dailimit-05-Read-Your-Overview.mp4">05 · Overview — 0:12</option><option value="/Dailimit-06-Add-Expenses-from-Spending.mp4">06 · Add purchases in Spending — 0:18</option><option value="/Dailimit-07-When-You-Go-Over.mp4">07 · Over budget — 0:20</option><option value="/Dailimit-08-Finish-Under-Budget.mp4">08 · Under budget — 0:13</option><option value="/assets/dailimit-lunch-1-8.mp4">$12 lunch — 0:15</option></select><button aria-label="Close" type="button">×</button></div>
+    <video controls playsinline preload="none"></video>
+  </dialog>
+  <dialog id="zoom" aria-label="Dailimit"><button aria-label="Close" type="button">×</button><img alt=""></dialog>
 </body>
 </html>

@@ -37,11 +37,7 @@ permalink: /fi/
     "installUrl": "https://play.google.com/store/apps/details?id=com.dailimit.app&hl=fi",
     "sameAs": "https://play.google.com/store/apps/details?id=com.dailimit.app",
     "image": "https://dailimit.github.io/assets/dailimit-icon.webp",
-    "screenshot": [
-      "https://dailimit.github.io/assets/fi-today-v18.png",
-      "https://dailimit.github.io/assets/fi-overview-v18.png",
-      "https://dailimit.github.io/assets/fi-balance.webp"
-    ],
+    "screenshot": ["https://dailimit.github.io/dailimit-fi-today.png", "https://dailimit.github.io/dailimit-fi-balance.png", "https://dailimit.github.io/dailimit-fi-overview.png", "https://dailimit.github.io/dailimit-fi-spending.png", "https://dailimit.github.io/assets/fi-widget.png"],
     "inLanguage": "fi",
     "offers": { "@type": "Offer", "price": "0", "priceCurrency": "EUR" }
   }
@@ -77,8 +73,8 @@ permalink: /fi/
   <link rel="alternate" hreflang="pt-PT" href="https://dailimit.github.io/pt-pt/">
   <link rel="alternate" hreflang="x-default" href="https://dailimit.github.io/">
   <link rel="stylesheet" href="/languages.css?v=1">
-  <link rel="stylesheet" href="/landing.css">
-  <script src="/landing.js" defer></script>
+  <link rel="stylesheet" href="/gallery.css">
+  <script src="/gallery.js" defer></script>
   <meta name="twitter:card" content="summary_large_image">
 </head>
 <body>
@@ -94,20 +90,22 @@ permalink: /fi/
     </details>
   </header>
   <main id="main" class="wrap">
-    <section class="hero" aria-labelledby="headline">
-      <div class="hero-copy">
-        <h1 id="headline">Päiväbudjetti Androidille</h1>
-        <p class="lead">Dailimit laskee, paljonko voit käyttää päivässä seuraavaan palkkapäivään asti.</p>
-        <div class="actions"><a class="button" href="https://play.google.com/store/apps/details?id=com.dailimit.app&amp;hl=fi&amp;referrer=utm_source%3Ddailimit_website_fi%26utm_medium%3Dreferral%26utm_campaign%3Ddailimit_launch_2027%26utm_content%3Dlanding_fi">
+    <div class="intro">
+      <h1 id="headline">Päiväbudjetti Androidille</h1>
+      <p class="platform">Maksuton · Ei mainoksia · Toimii ilman nettiä</p>
+      <div class="actions"><a class="button" href="https://play.google.com/store/apps/details?id=com.dailimit.app&amp;hl=fi&amp;referrer=utm_source%3Ddailimit_website_fi%26utm_medium%3Dreferral%26utm_campaign%3Ddailimit_launch_2027%26utm_content%3Dlanding_fi">
           Lataa Google Playsta
-        </a><a id="lunch" href="/assets/dailimit-lunch-1-8.mp4"><svg aria-hidden="true" width="15" height="15" viewBox="0 0 16 16" fill="currentColor"><path d="M3 1.8v12.4L14 8z"/></svg>Katso video</a></div>
-        <p class="platform">Maksuton · Ei mainoksia · Toimii ilman nettiä</p>
+        </a>
+        <a class="watch" id="lunch" href="/Dailimit-Full-Walkthrough.mp4"><svg viewBox="0 0 16 16" width="15" height="15" fill="currentColor" aria-hidden="true"><path d="M3 2v12l11-6z"/></svg>Opasvideot · EN</a>
       </div>
-      <figure class="hero-media"><img class="screen" fetchpriority="high" src="/assets/fi-today-v18.png" width="1080" height="2400" alt="Dailimitin Tänään-näkymässä näkyvät jäljellä oleva summa, päivän menot sekä tämän päivän ja huomisen budjetit"></figure>
-    </section>
+    </div>
+    <div class="shots" dir="ltr"><a href="/dailimit-fi-today.png" class="shot"><img src="/dailimit-fi-today.png" width="1080" height="1920" alt="Dailimit · Tänään" decoding="async"></a><a href="/dailimit-fi-balance.png" class="shot"><img src="/dailimit-fi-balance.png" width="1080" height="1920" alt="Dailimit · Saldo" decoding="async"></a><a href="/dailimit-fi-overview.png" class="shot"><img src="/dailimit-fi-overview.png" width="1080" height="1920" alt="Dailimit · Yhteenveto" decoding="async"></a><a href="/dailimit-fi-spending.png" class="shot"><img src="/dailimit-fi-spending.png" width="1080" height="1920" alt="Dailimit · Menot" decoding="async"></a><a href="/assets/fi-widget.png" class="shot"><img src="/assets/fi-widget.png" width="1080" height="1920" alt="Dailimit · Widget" decoding="async"></a></div>
   </main>
-  <footer class="footer wrap">
-    <nav><a href="/fi/paivabudjettilaskuri/">Budjettilaskuri</a> <a href="/fi/paivabudjetti-widget/">Widget</a> <a href="/privacy/" hreflang="en">Tietosuojaseloste (englanniksi)</a></nav>
-  </footer>
+  <footer class="footer wrap"><nav><a href="/fi/paivabudjettilaskuri/">Budjettilaskuri</a> <a href="/privacy/" hreflang="en">Tietosuojaseloste (englanniksi)</a></nav></footer>
+  <dialog id="tutorials" aria-label="Opasvideot · EN">
+    <div class="bar"><select dir="ltr" aria-label="Opasvideot · EN"><option value="/Dailimit-Full-Walkthrough.mp4">Koko opas — 2:01</option><option value="/Dailimit-01-Set-Your-Budget.mp4">01 · Aseta budjetti — 0:18</option><option value="/Dailimit-02-Record-an-Expense.mp4">02 · Kirjaa meno — 0:11</option><option value="/Dailimit-03-Read-Your-Daily-Limit.mp4">03 · Päivän raja — 0:16</option><option value="/Dailimit-04-Check-Tomorrows-Limit.mp4">04 · Huomisen raja — 0:15</option><option value="/Dailimit-05-Read-Your-Overview.mp4">05 · Yhteenveto — 0:12</option><option value="/Dailimit-06-Add-Expenses-from-Spending.mp4">06 · Lisää ostos menolistalla — 0:18</option><option value="/Dailimit-07-When-You-Go-Over.mp4">07 · Budjetin ylitys — 0:20</option><option value="/Dailimit-08-Finish-Under-Budget.mp4">08 · Budjetin alitus — 0:13</option><option value="/assets/dailimit-lunch-1-8.mp4">12 dollarin lounas — 0:15</option></select><button aria-label="Sulje" type="button">×</button></div>
+    <video controls playsinline preload="none"></video>
+  </dialog>
+  <dialog id="zoom" aria-label="Dailimit"><button aria-label="Sulje" type="button">×</button><img alt=""></dialog>
 </body>
 </html>
