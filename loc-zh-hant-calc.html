@@ -56,11 +56,8 @@ permalink: /zh-hant/calculator/
   <script src="/landing.js?v=43" defer></script>
   <script type="application/json" id="calc-config">{"locale":"zh-TW","currency":"TWD","budget":19500,"lunch":235,"left":"今天還能花","over":"今天超支","estimate":"試算明天起的預算時，會假設今天沒有其他支出。","lastDay":"今天是這個預算期間的最後一天。","overspent":"支出已超過整段期間的總預算。"}</script>
   <script src="/daily-budget-local.js?v=3" defer></script>
-  <style>
-    .calculator-app {display:flex;align-items:center;gap:1rem;flex-wrap:wrap}
-    .calculator-app .button {margin:0;flex:1 1 10rem;text-align:center;overflow-wrap:anywhere}
-    .calculator-app img {width:159px;height:auto;max-width:100%;margin-inline:auto;border-radius:.5rem}
-  </style>
+  
+  <link rel="stylesheet" href="/dailimit-ui.css?v=44">
 </head>
 <body class="localized">
   <a class="skip" href="#main">跳到主要內容</a>
@@ -74,9 +71,11 @@ permalink: /zh-hant/calculator/
   </header>
   <main id="main">
     <section class="calculator wrap" aria-labelledby="headline">
-      <h1 id="headline">每日預算計算機</h1>
+      <h1 id="headline">Dailimit – 每日預算計算機</h1>
+      <div class="examples">
       
       <button class="sample" id="lunch" type="button" hidden>用午餐範例試算</button>
+      </div>
       <div class="calculator-grid">
         <form class="calculator-form" id="payday-calculator" novalidate>
           <div class="calculator-field">

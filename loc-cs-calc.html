@@ -56,11 +56,8 @@ permalink: /cs/kalkulacka-denniho-rozpoctu/
   <script src="/landing.js?v=43" defer></script>
   <script type="application/json" id="calc-config">{"locale":"cs-CZ","currency":"CZK","budget":15000,"lunch":230,"left":"Zbývá na dnešek","over":"Překročení dnešního limitu","estimate":"Odhad na zítřek počítá s tím, že dnes už nic neutratíte.","lastDay":"Dnes je poslední den tohoto období.","overspent":"Výdaje překračují rozpočet na celé období."}</script>
   <script src="/daily-budget-local.js?v=3" defer></script>
-  <style>
-    .calculator-app {display:flex;align-items:center;gap:1rem;flex-wrap:wrap}
-    .calculator-app .button {margin:0;flex:1 1 10rem;text-align:center;overflow-wrap:anywhere}
-    .calculator-app img {width:159px;height:auto;max-width:100%;margin-inline:auto;border-radius:.5rem}
-  </style>
+  
+  <link rel="stylesheet" href="/dailimit-ui.css?v=44">
 </head>
 <body class="localized">
   <a class="skip" href="#main">Přejít k obsahu</a>
@@ -74,9 +71,11 @@ permalink: /cs/kalkulacka-denniho-rozpoctu/
   </header>
   <main id="main">
     <section class="calculator wrap" aria-labelledby="headline">
-      <h1 id="headline">Kalkulačka denního rozpočtu</h1>
+      <h1 id="headline">Dailimit – Kalkulačka denního rozpočtu</h1>
+      <div class="examples">
       
       <button class="sample" id="lunch" type="button" hidden>Vyzkoušet příklad s obědem</button>
+      </div>
       <div class="calculator-grid">
         <form class="calculator-form" id="payday-calculator" novalidate>
           <div class="calculator-field">

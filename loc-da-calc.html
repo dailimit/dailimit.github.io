@@ -56,11 +56,8 @@ permalink: /da/dagsbudget-beregner/
   <script src="/landing.js?v=43" defer></script>
   <script type="application/json" id="calc-config">{"locale":"da-DK","currency":"DKK","budget":6000,"lunch":120,"left":"Tilbage i dag","over":"Over dagsbudgettet","estimate":"Beregningen for i morgen forudsætter, at du ikke bruger mere i dag.","lastDay":"I dag er den sidste dag i denne budgetperiode.","overspent":"Dit forbrug overstiger budgettet for hele perioden."}</script>
   <script src="/daily-budget-local.js?v=3" defer></script>
-  <style>
-    .calculator-app {display:flex;align-items:center;gap:1rem;flex-wrap:wrap}
-    .calculator-app .button {margin:0;flex:1 1 10rem;text-align:center;overflow-wrap:anywhere}
-    .calculator-app img {width:159px;height:auto;max-width:100%;margin-inline:auto;border-radius:.5rem}
-  </style>
+  
+  <link rel="stylesheet" href="/dailimit-ui.css?v=44">
 </head>
 <body class="localized">
   <a class="skip" href="#main">Gå til indhold</a>
@@ -74,9 +71,11 @@ permalink: /da/dagsbudget-beregner/
   </header>
   <main id="main">
     <section class="calculator wrap" aria-labelledby="headline">
-      <h1 id="headline">Beregn dit dagsbudget</h1>
+      <h1 id="headline">Dailimit – Beregn dit dagsbudget</h1>
+      <div class="examples">
       
       <button class="sample" id="lunch" type="button" hidden>Prøv eksemplet med frokost</button>
+      </div>
       <div class="calculator-grid">
         <form class="calculator-form" id="payday-calculator" novalidate>
           <div class="calculator-field">

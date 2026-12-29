@@ -56,11 +56,8 @@ permalink: /ja/calculator/
   <script src="/landing.js?v=43" defer></script>
   <script type="application/json" id="calc-config">{"locale":"ja-JP","currency":"JPY","budget":66000,"lunch":1030,"left":"今日使える残りの額","over":"今日の予算を超えた額","estimate":"明日からの予算は、今日これ以上お金を使わない場合の目安です。","lastDay":"今日がこの予算の最終日です。","overspent":"支出が期間全体の予算を超えています。"}</script>
   <script src="/daily-budget-local.js?v=3" defer></script>
-  <style>
-    .calculator-app {display:flex;align-items:center;gap:1rem;flex-wrap:wrap}
-    .calculator-app .button {margin:0;flex:1 1 10rem;text-align:center;overflow-wrap:anywhere}
-    .calculator-app img {width:159px;height:auto;max-width:100%;margin-inline:auto;border-radius:.5rem}
-  </style>
+  
+  <link rel="stylesheet" href="/dailimit-ui.css?v=44">
 </head>
 <body class="localized">
   <a class="skip" href="#main">本文へ移動</a>
@@ -74,9 +71,11 @@ permalink: /ja/calculator/
   </header>
   <main id="main">
     <section class="calculator wrap" aria-labelledby="headline">
-      <h1 id="headline">1日の予算を計算</h1>
+      <h1 id="headline">Dailimit – 1日の予算を計算</h1>
+      <div class="examples">
       
       <button class="sample" id="lunch" type="button" hidden>ランチの例で計算してみる</button>
+      </div>
       <div class="calculator-grid">
         <form class="calculator-form" id="payday-calculator" novalidate>
           <div class="calculator-field">

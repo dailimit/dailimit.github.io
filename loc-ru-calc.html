@@ -56,11 +56,8 @@ permalink: /ru/kalkulyator/
   <script src="/landing.js?v=43" defer></script>
   <script type="application/json" id="calc-config">{"locale":"ru-RU","currency":"RUB","budget":54000,"lunch":840,"left":"Осталось на сегодня","over":"Сверх лимита за сегодня","estimate":"Лимит на завтра рассчитан при условии, что сегодня больше не будет расходов.","lastDay":"Сегодня последний день этого периода.","overspent":"Расходы превысили бюджет на весь период."}</script>
   <script src="/daily-budget-local.js?v=3" defer></script>
-  <style>
-    .calculator-app {display:flex;align-items:center;gap:1rem;flex-wrap:wrap}
-    .calculator-app .button {margin:0;flex:1 1 10rem;text-align:center;overflow-wrap:anywhere}
-    .calculator-app img {width:159px;height:auto;max-width:100%;margin-inline:auto;border-radius:.5rem}
-  </style>
+  
+  <link rel="stylesheet" href="/dailimit-ui.css?v=44">
 </head>
 <body class="localized">
   <a class="skip" href="#main">Перейти к содержанию</a>
@@ -74,9 +71,11 @@ permalink: /ru/kalkulyator/
   </header>
   <main id="main">
     <section class="calculator wrap" aria-labelledby="headline">
-      <h1 id="headline">Калькулятор дневного бюджета до зарплаты</h1>
+      <h1 id="headline">Dailimit – калькулятор дневного бюджета до зарплаты</h1>
+      <div class="examples">
       
       <button class="sample" id="lunch" type="button" hidden>Рассчитать на примере обеда</button>
+      </div>
       <div class="calculator-grid">
         <form class="calculator-form" id="payday-calculator" novalidate>
           <div class="calculator-field">

@@ -56,11 +56,8 @@ permalink: /th/calculator/
   <script src="/landing.js?v=43" defer></script>
   <script type="application/json" id="calc-config">{"locale":"th-TH","currency":"THB","budget":9000,"lunch":110,"left":"วันนี้ยังใช้ได้อีก","over":"ยอดที่ใช้เกินงบวันนี้","estimate":"วงเงินโดยประมาณของวันพรุ่งนี้คิดจากกรณีที่วันนี้ไม่มีรายจ่ายเพิ่ม","lastDay":"วันนี้เป็นวันสุดท้ายของงบช่วงนี้","overspent":"รายจ่ายเกินงบรวมของช่วงเวลานี้แล้ว"}</script>
   <script src="/daily-budget-local.js?v=3" defer></script>
-  <style>
-    .calculator-app {display:flex;align-items:center;gap:1rem;flex-wrap:wrap}
-    .calculator-app .button {margin:0;flex:1 1 10rem;text-align:center;overflow-wrap:anywhere}
-    .calculator-app img {width:159px;height:auto;max-width:100%;margin-inline:auto;border-radius:.5rem}
-  </style>
+  
+  <link rel="stylesheet" href="/dailimit-ui.css?v=44">
 </head>
 <body class="localized">
   <a class="skip" href="#main">ข้ามไปยังเนื้อหาหลัก</a>
@@ -74,9 +71,11 @@ permalink: /th/calculator/
   </header>
   <main id="main">
     <section class="calculator wrap" aria-labelledby="headline">
-      <h1 id="headline">เครื่องคำนวณงบรายวัน</h1>
+      <h1 id="headline">Dailimit – เครื่องคำนวณงบรายวัน</h1>
+      <div class="examples">
       
       <button class="sample" id="lunch" type="button" hidden>ลองคำนวณจากตัวอย่างมื้อกลางวัน</button>
+      </div>
       <div class="calculator-grid">
         <form class="calculator-form" id="payday-calculator" novalidate>
           <div class="calculator-field">

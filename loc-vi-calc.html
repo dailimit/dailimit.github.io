@@ -56,11 +56,8 @@ permalink: /vi/tinh-ngan-sach-hang-ngay/
   <script src="/landing.js?v=43" defer></script>
   <script type="application/json" id="calc-config">{"locale":"vi-VN","currency":"VND","budget":900000,"lunch":25000,"left":"Hôm nay còn có thể chi","over":"Số tiền vượt hạn mức hôm nay","estimate":"Ước tính cho ngày mai dựa trên giả định hôm nay bạn không chi thêm.","lastDay":"Hôm nay là ngày cuối cùng của kỳ ngân sách này.","overspent":"Chi tiêu đã vượt ngân sách của cả kỳ."}</script>
   <script src="/daily-budget-local.js?v=3" defer></script>
-  <style>
-    .calculator-app {display:flex;align-items:center;gap:1rem;flex-wrap:wrap}
-    .calculator-app .button {margin:0;flex:1 1 10rem;text-align:center;overflow-wrap:anywhere}
-    .calculator-app img {width:159px;height:auto;max-width:100%;margin-inline:auto;border-radius:.5rem}
-  </style>
+  
+  <link rel="stylesheet" href="/dailimit-ui.css?v=44">
 </head>
 <body class="localized">
   <a class="skip" href="#main">Chuyển đến nội dung chính</a>
@@ -74,9 +71,11 @@ permalink: /vi/tinh-ngan-sach-hang-ngay/
   </header>
   <main id="main">
     <section class="calculator wrap" aria-labelledby="headline">
-      <h1 id="headline">Công cụ tính ngân sách hằng ngày</h1>
+      <h1 id="headline">Dailimit – Công cụ tính ngân sách hằng ngày</h1>
+      <div class="examples">
       
       <button class="sample" id="lunch" type="button" hidden>Tính thử với ví dụ bữa trưa</button>
+      </div>
       <div class="calculator-grid">
         <form class="calculator-form" id="payday-calculator" novalidate>
           <div class="calculator-field">

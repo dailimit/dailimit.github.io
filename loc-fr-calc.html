@@ -56,11 +56,8 @@ permalink: /fr/calculateur-budget-quotidien/
   <script src="/landing.js?v=43" defer></script>
   <script type="application/json" id="calc-config">{"locale":"fr-FR","currency":"EUR","budget":960,"lunch":17,"left":"Disponible aujourd’hui","over":"Dépassement du jour","estimate":"L’estimation pour demain suppose que vous ne dépenserez plus rien aujourd’hui.","lastDay":"C’est le dernier jour de ce budget.","overspent":"Vos dépenses dépassent le budget de toute la période."}</script>
   <script src="/daily-budget-local.js?v=3" defer></script>
-  <style>
-    .calculator-app {display:flex;align-items:center;gap:1rem;flex-wrap:wrap}
-    .calculator-app .button {margin:0;flex:1 1 10rem;text-align:center;overflow-wrap:anywhere}
-    .calculator-app img {width:159px;height:auto;max-width:100%;margin-inline:auto;border-radius:.5rem}
-  </style>
+  
+  <link rel="stylesheet" href="/dailimit-ui.css?v=44">
 </head>
 <body class="localized">
   <a class="skip" href="#main">Aller au contenu</a>
@@ -74,9 +71,11 @@ permalink: /fr/calculateur-budget-quotidien/
   </header>
   <main id="main">
     <section class="calculator wrap" aria-labelledby="headline">
-      <h1 id="headline">Calculateur de budget quotidien</h1>
+      <h1 id="headline">Dailimit – Calculateur de budget quotidien</h1>
+      <div class="examples">
       
       <button class="sample" id="lunch" type="button" hidden>Essayer l’exemple du déjeuner</button>
+      </div>
       <div class="calculator-grid">
         <form class="calculator-form" id="payday-calculator" novalidate>
           <div class="calculator-field">

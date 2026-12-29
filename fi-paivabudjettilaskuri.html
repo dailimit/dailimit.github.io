@@ -55,11 +55,8 @@ permalink: /fi/paivabudjettilaskuri/
   <script src="/landing.js?v=43" defer></script>
   <script type="application/json" id="calc-config">{"locale":"fi-FI","currency":"EUR","budget":600,"lunch":12,"left":"Tänään jäljellä","over":"Päiväbudjetin ylitys","estimate":"Arviossa oletetaan, ettei tänään tule enää muita menoja.","lastDay":"Tänään on budjettijakson viimeinen päivä.","overspent":"Menot ylittävät koko jakson budjetin."}</script>
   <script src="/daily-budget-local.js?v=3" defer></script>
-  <style>
-    .calculator-app {display:flex;align-items:center;gap:1rem;flex-wrap:wrap}
-    .calculator-app .button {margin:0;flex:1 1 10rem;text-align:center;overflow-wrap:anywhere}
-    .calculator-app img {width:159px;height:auto;max-width:100%;margin-inline:auto;border-radius:.5rem}
-  </style>
+  
+  <link rel="stylesheet" href="/dailimit-ui.css?v=44">
 </head>
 <body>
   <a class="skip" href="#main">Siirry sisältöön</a>
@@ -76,11 +73,13 @@ permalink: /fi/paivabudjettilaskuri/
 
   <main id="main">
     <section class="calculator wrap" aria-labelledby="headline">
-      <h1 id="headline">Päiväbudjettilaskuri</h1>
+      <h1 id="headline">Dailimit – Päiväbudjettilaskuri</h1>
+      <div class="examples">
       
 
       <button class="sample" id="lunch" type="button" hidden>Kokeile 12 euron lounasesimerkkiä</button>
       <button class="sample second-example" id="widget-example" type="button" hidden>Kokeile widgetin 15 euron lounasta</button>
+      </div>
       <div class="calculator-grid">
         <form class="calculator-form" id="payday-calculator" novalidate>
           <div class="calculator-field">

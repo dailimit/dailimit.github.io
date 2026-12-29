@@ -56,11 +56,8 @@ permalink: /id/kalkulator-anggaran-harian/
   <script src="/landing.js?v=43" defer></script>
   <script type="application/json" id="calc-config">{"locale":"id-ID","currency":"IDR","budget":900000,"lunch":17000,"left":"Sisa hari ini","over":"Kelebihan pengeluaran hari ini","estimate":"Perkiraan untuk besok mengasumsikan tidak ada pengeluaran lagi hari ini.","lastDay":"Hari ini adalah hari terakhir dalam periode anggaran ini.","overspent":"Pengeluaran melebihi anggaran untuk seluruh periode."}</script>
   <script src="/daily-budget-local.js?v=3" defer></script>
-  <style>
-    .calculator-app {display:flex;align-items:center;gap:1rem;flex-wrap:wrap}
-    .calculator-app .button {margin:0;flex:1 1 10rem;text-align:center;overflow-wrap:anywhere}
-    .calculator-app img {width:159px;height:auto;max-width:100%;margin-inline:auto;border-radius:.5rem}
-  </style>
+  
+  <link rel="stylesheet" href="/dailimit-ui.css?v=44">
 </head>
 <body class="localized">
   <a class="skip" href="#main">Lewati ke konten utama</a>
@@ -74,9 +71,11 @@ permalink: /id/kalkulator-anggaran-harian/
   </header>
   <main id="main">
     <section class="calculator wrap" aria-labelledby="headline">
-      <h1 id="headline">Kalkulator anggaran harian</h1>
+      <h1 id="headline">Dailimit – Kalkulator anggaran harian</h1>
+      <div class="examples">
       
       <button class="sample" id="lunch" type="button" hidden>Coba hitung dengan contoh makan siang</button>
+      </div>
       <div class="calculator-grid">
         <form class="calculator-form" id="payday-calculator" novalidate>
           <div class="calculator-field">
