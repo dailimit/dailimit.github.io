@@ -121,3 +121,8 @@ https://dailimit.github.io/daily-budget-original-alternative-android/
 https://dailimit.github.io/privacy/
 https://dailimit.github.io/weekly-budget-planner/
 https://dailimit.github.io/press/
+https://dailimit.github.io/50-30-20-budget-calculator/
+https://dailimit.github.io/monthly-to-daily-budget-calculator/
+https://dailimit.github.io/daily-savings-goal-calculator/
+https://dailimit.github.io/average-daily-spending-calculator/
+https://dailimit.github.io/no-spend-challenge-tracker/

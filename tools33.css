@@ -1,0 +1,35 @@
+main.wrap{max-width:62rem;padding-block:clamp(2rem,6vw,5rem);overflow-wrap:anywhere}
+.intro{max-width:51rem;margin-bottom:2rem}
+.intro h1{font-size:clamp(2.2rem,5.5vw,4.4rem);letter-spacing:-.046em;margin:.7rem 0 1.2rem}
+.eyebrow{font-size:.77rem;letter-spacing:.13em;text-transform:uppercase;color:var(--mint);font-weight:700}
+.intro p:not(.eyebrow),.ex p,.calculator-app p{color:var(--muted);max-width:68ch;margin-top:1rem}
+.work{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:1.2rem;align-items:start}
+form,#panel{padding:clamp(1rem,3vw,2rem);border-radius:1.3rem;background:var(--panel);border:1px solid var(--line);min-width:0}
+form{display:grid;gap:1.1rem}
+label{min-width:0;font-size:.95rem;font-weight:600}
+input,select,textarea,button{font:inherit;color:inherit;min-width:0}
+input,select,textarea{display:block;width:100%;margin-top:.35rem;background:var(--bg);border:1px solid #536c60;border-radius:.65rem;padding:.65rem;font-size:1rem}
+textarea{resize:vertical}
+button{border:none;cursor:pointer}
+form .button{margin:0}
+.hint{font-size:.86rem;color:var(--muted)}
+#panel{background:#dff5e5;color:#142c20;scroll-margin-top:1rem}
+#metric{font-size:1.07rem;letter-spacing:0}
+#value{display:block;font-weight:700;font-size:clamp(2rem,4.2vw,3.8rem);line-height:1.12;letter-spacing:-.045em;padding:1rem 0}
+#detail{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);font-variant-numeric:tabular-nums}
+#detail>*{border-top:1px solid #b2d8be;padding-block:.75rem}
+dd{text-align:right;font-weight:700}
+#error{color:#882413}
+#grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(62px,1fr));gap:5px;margin:1rem 0}
+#grid button,#print{border-radius:9px;min-height:48px;background:white;color:#142c20;white-space:pre-line;font-weight:600;padding:6px;font-size:.85rem}
+#grid [data-state="1"],#print{color:white;background:#22563c}
+#grid [data-state="2"]{background:#ffdcbf}
+#print{padding-inline:1rem}
+.ex,.calculator-app{padding-top:2.2rem;margin-top:2.2rem;border-top:1px solid var(--line)}
+.ex h2,.calculator-app h2{font-size:clamp(1.45rem,3vw,2rem)}
+.ex li{margin:.5rem 0}
+.ex a{color:var(--mint)}
+.calculator-app{display:grid;grid-template-columns:1fr auto;align-items:center;gap:1rem}
+.calculator-app .dl-share{margin-top:0}
+@media(max-width:780px){.work,.calculator-app{grid-template-columns:minmax(0,1fr)}}
+@media print{body,form,#panel{background:white!important;color:black!important}header,footer,.ex,.calculator-app,.hint,.button,#print,.intro p{display:none!important}.work{display:block}main.wrap,.intro,form,#panel{padding:0;margin:0;border:0}form{display:flex}#grid{grid-template-columns:repeat(7,1fr)}#grid button{color:black!important;border:1px solid gray}h1{font-size:22pt!important}}
