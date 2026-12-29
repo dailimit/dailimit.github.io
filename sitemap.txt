@@ -85,9 +85,4 @@ https://dailimit.github.io/hu/napi-keret-widget/
 https://dailimit.github.io/pt-pt/
 https://dailimit.github.io/pt-pt/calculadora-orcamento-diario/
 https://dailimit.github.io/pt-pt/widget-orcamento-diario/
-https://dailimit.github.io/how-to-calculate-a-daily-budget/
-https://dailimit.github.io/how-much-can-i-spend-until-payday/
-https://dailimit.github.io/offline-budget-app-android/
-https://dailimit.github.io/daily-budget-original-alternative-android/
 https://dailimit.github.io/privacy/
-https://dailimit.github.io/press/

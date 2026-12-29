@@ -52,9 +52,14 @@ permalink: /fi/paivabudjettilaskuri/
   <link rel="alternate" hreflang="pt-PT" href="https://dailimit.github.io/pt-pt/calculadora-orcamento-diario/">
   <link rel="alternate" hreflang="x-default" href="https://dailimit.github.io/payday-budget-calculator/">
   <link rel="stylesheet" href="/languages.css?v=1">
-  <script src="/landing.js" defer></script>
+  <script src="/landing.js?v=43" defer></script>
   <script type="application/json" id="calc-config">{"locale":"fi-FI","currency":"EUR","budget":600,"lunch":12,"left":"Tänään jäljellä","over":"Päiväbudjetin ylitys","estimate":"Arviossa oletetaan, ettei tänään tule enää muita menoja.","lastDay":"Tänään on budjettijakson viimeinen päivä.","overspent":"Menot ylittävät koko jakson budjetin."}</script>
   <script src="/daily-budget-local.js?v=3" defer></script>
+  <style>
+    .calculator-app {display:flex;align-items:center;gap:1rem;flex-wrap:wrap}
+    .calculator-app .button {margin:0;flex:1 1 10rem;text-align:center;overflow-wrap:anywhere}
+    .calculator-app img {width:159px;height:auto;max-width:100%;margin-inline:auto;border-radius:.5rem}
+  </style>
 </head>
 <body>
   <a class="skip" href="#main">Siirry sisältöön</a>
@@ -135,7 +140,7 @@ permalink: /fi/paivabudjettilaskuri/
             </dl>
             <p class="calculator-help" id="scenario-note" hidden></p>
           </div>
-          <div class="calculator-app"><a class="button" href="https://play.google.com/store/apps/details?id=com.dailimit.app&amp;hl=fi&amp;referrer=utm_source%3Ddailimit_calculator_fi%26utm_medium%3Dreferral%26utm_campaign%3Ddailimit_launch_2027%26utm_content%3Dpayday_calculator_fi">Lataa Dailimit Google Playsta</a></div>
+          <div class="calculator-app"><a class="button" href="https://play.google.com/store/apps/details?id=com.dailimit.app&amp;hl=fi&amp;referrer=utm_source%3Ddailimit_calculator_fi%26utm_medium%3Dreferral%26utm_campaign%3Ddailimit_launch_2027%26utm_content%3Dpayday_calculator_fi">Lataa Dailimit Google Playsta</a><img src="/play-qr.svg" alt="Dailimit · Google Play QR" width="159" height="159"></div>
         </div>
       </div>
     </section>
@@ -143,6 +148,6 @@ permalink: /fi/paivabudjettilaskuri/
     
   </main>
 
-  <footer class="footer wrap"><nav><a href="/privacy/" hreflang="en">Tietosuojaseloste (englanniksi)</a></nav></footer>
+
 </body>
 </html>

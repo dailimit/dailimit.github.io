@@ -53,9 +53,14 @@ permalink: /th/calculator/
   <link rel="alternate" hreflang="pt-PT" href="https://dailimit.github.io/pt-pt/calculadora-orcamento-diario/">
   <link rel="alternate" hreflang="x-default" href="https://dailimit.github.io/payday-budget-calculator/">
   <link rel="stylesheet" href="/languages.css?v=1">
-  <script src="/landing.js" defer></script>
+  <script src="/landing.js?v=43" defer></script>
   <script type="application/json" id="calc-config">{"locale":"th-TH","currency":"THB","budget":9000,"lunch":110,"left":"วันนี้ยังใช้ได้อีก","over":"ยอดที่ใช้เกินงบวันนี้","estimate":"วงเงินโดยประมาณของวันพรุ่งนี้คิดจากกรณีที่วันนี้ไม่มีรายจ่ายเพิ่ม","lastDay":"วันนี้เป็นวันสุดท้ายของงบช่วงนี้","overspent":"รายจ่ายเกินงบรวมของช่วงเวลานี้แล้ว"}</script>
   <script src="/daily-budget-local.js?v=3" defer></script>
+  <style>
+    .calculator-app {display:flex;align-items:center;gap:1rem;flex-wrap:wrap}
+    .calculator-app .button {margin:0;flex:1 1 10rem;text-align:center;overflow-wrap:anywhere}
+    .calculator-app img {width:159px;height:auto;max-width:100%;margin-inline:auto;border-radius:.5rem}
+  </style>
 </head>
 <body class="localized">
   <a class="skip" href="#main">ข้ามไปยังเนื้อหาหลัก</a>
@@ -121,12 +126,12 @@ permalink: /th/calculator/
             </dl>
             <p class="calculator-help" id="scenario-note" hidden></p>
           </div>
-          <div class="calculator-app"><a class="button" href="https://play.google.com/store/apps/details?id=com.dailimit.app&amp;hl=th&amp;referrer=utm_source%3Ddailimit_calculator_th%26utm_medium%3Dreferral%26utm_campaign%3Ddailimit_launch_2027%26utm_content%3Dpayday_calculator_th">ดาวน์โหลดบน Google Play</a></div>
+          <div class="calculator-app"><a class="button" href="https://play.google.com/store/apps/details?id=com.dailimit.app&amp;hl=th&amp;referrer=utm_source%3Ddailimit_calculator_th%26utm_medium%3Dreferral%26utm_campaign%3Ddailimit_launch_2027%26utm_content%3Dpayday_calculator_th">ดาวน์โหลดบน Google Play</a><img src="/play-qr.svg" alt="Dailimit · Google Play QR" width="159" height="159"></div>
         </div>
       </div>
     </section>
     
   </main>
-  <footer class="footer wrap"><nav><a href="/privacy/" hreflang="en">นโยบายความเป็นส่วนตัว (ภาษาอังกฤษ)</a></nav></footer>
+
 </body>
 </html>

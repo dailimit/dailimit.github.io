@@ -53,9 +53,14 @@ permalink: /cs/kalkulacka-denniho-rozpoctu/
   <link rel="alternate" hreflang="pt-PT" href="https://dailimit.github.io/pt-pt/calculadora-orcamento-diario/">
   <link rel="alternate" hreflang="x-default" href="https://dailimit.github.io/payday-budget-calculator/">
   <link rel="stylesheet" href="/languages.css?v=1">
-  <script src="/landing.js" defer></script>
+  <script src="/landing.js?v=43" defer></script>
   <script type="application/json" id="calc-config">{"locale":"cs-CZ","currency":"CZK","budget":15000,"lunch":230,"left":"Zbývá na dnešek","over":"Překročení dnešního limitu","estimate":"Odhad na zítřek počítá s tím, že dnes už nic neutratíte.","lastDay":"Dnes je poslední den tohoto období.","overspent":"Výdaje překračují rozpočet na celé období."}</script>
   <script src="/daily-budget-local.js?v=3" defer></script>
+  <style>
+    .calculator-app {display:flex;align-items:center;gap:1rem;flex-wrap:wrap}
+    .calculator-app .button {margin:0;flex:1 1 10rem;text-align:center;overflow-wrap:anywhere}
+    .calculator-app img {width:159px;height:auto;max-width:100%;margin-inline:auto;border-radius:.5rem}
+  </style>
 </head>
 <body class="localized">
   <a class="skip" href="#main">Přejít k obsahu</a>
@@ -121,12 +126,12 @@ permalink: /cs/kalkulacka-denniho-rozpoctu/
             </dl>
             <p class="calculator-help" id="scenario-note" hidden></p>
           </div>
-          <div class="calculator-app"><a class="button" href="https://play.google.com/store/apps/details?id=com.dailimit.app&amp;hl=cs&amp;referrer=utm_source%3Ddailimit_calculator_cs%26utm_medium%3Dreferral%26utm_campaign%3Ddailimit_launch_2027%26utm_content%3Dpayday_calculator_cs">Stáhnout z Google Play</a></div>
+          <div class="calculator-app"><a class="button" href="https://play.google.com/store/apps/details?id=com.dailimit.app&amp;hl=cs&amp;referrer=utm_source%3Ddailimit_calculator_cs%26utm_medium%3Dreferral%26utm_campaign%3Ddailimit_launch_2027%26utm_content%3Dpayday_calculator_cs">Stáhnout z Google Play</a><img src="/play-qr.svg" alt="Dailimit · Google Play QR" width="159" height="159"></div>
         </div>
       </div>
     </section>
     
   </main>
-  <footer class="footer wrap"><nav><a href="/privacy/" hreflang="en">Ochrana soukromí (anglicky)</a></nav></footer>
+
 </body>
 </html>

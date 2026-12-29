@@ -183,3 +183,10 @@ exclude:
   - tools33.js
   - weekly-budget-planner.html
   - weekly-plan.js
+# Archived guides and press page
+  - daily-budget-original-alternative-android.html
+  - how-to-calculate-a-daily-budget.html
+  - how-much-can-i-spend-until-payday.html
+  - offline-budget-app-android.html
+  - press.html
+  - press-links.js
