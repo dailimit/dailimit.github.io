@@ -6,6 +6,15 @@
   const form = get('#payday-calculator');
   const amount = get('#amount');
   const currency = get('#currency');
+  if (typeof Intl.DisplayNames === 'function') {
+    try {
+      const names = new Intl.DisplayNames([locale], {type:'currency'});
+      for (const option of currency.options) {
+        const name = names.of(option.value);
+        if (name && name !== option.value) option.textContent = option.value + ' · ' + name;
+      }
+    } catch { /* ISO codes remain usable on older browsers. */ }
+  }
   const byDays = get('#by-days');
   const daysInput = get('#days');
   const payday = get('#payday');
@@ -41,7 +50,8 @@
 
   function updateCurrency() {
     const code = currency.value;
-    const digits = ['JPY', 'KRW', 'VND'].includes(code) ? 0 : 2;
+    const digits = new Intl.NumberFormat(locale, { style: 'currency', currency: code })
+      .resolvedOptions().maximumFractionDigits === 0 ? 0 : 2;
     scale = digits === 0 ? 1 : 100;
     const precision = { minimumFractionDigits: digits, maximumFractionDigits: digits };
     const formatter = new Intl.NumberFormat(locale, { style: 'currency', currency: code, ...precision });
@@ -52,7 +62,7 @@
   }
 
   // Accept common mobile keyboards, including Arabic, Persian, Hindi and Thai digits.
-  const zeros = [0x0660, 0x06f0, 0x0966, 0x0e50, 0xff10];
+  const zeros = [0x0660, 0x06f0, 0x0966, 0x09e6, 0x0be6, 0x0e50, 0xff10];
   function normalize(raw) {
     return raw.trim().replace(/[٠-٩۰-۹०-९๐-๙０-９]/gu, char => {
       const code = char.charCodeAt(0);
