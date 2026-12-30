@@ -25,6 +25,27 @@ if (['#privacy','#privacy-policy'].includes(location.hash)) location.replace('/p
   const list = film.querySelector('select');
   const photo = zoom.querySelector('img');
   const cards = [...document.querySelectorAll('.shot')];
+  const cueData = document.getElementById('tutorial-cues');
+  if (cueData && window.VTTCue) {
+    const chapters = JSON.parse(cueData.textContent);
+    const offsets = [0,18,28.5,44.5,59.5,71,88.5,108.5];
+    const lang = document.documentElement.lang;
+    const label = document.querySelector('.language-menu summary span')?.textContent || lang;
+    const subtitles = video.addTextTrack('subtitles', label, lang);
+    subtitles.mode = 'showing';
+    video.addEventListener('loadedmetadata', () => {
+      const mode = subtitles.mode;
+      subtitles.mode = 'hidden';
+      for (const cue of Array.from(subtitles.cues || [])) subtitles.removeCue(cue);
+      const full = list.selectedIndex === 8;
+      const lines = full ? chapters.flatMap((rows,i) => rows.map(([at,text]) => [offsets[i]+at,text])) : chapters[list.selectedIndex];
+      lines.forEach(([at,text],i) => {
+        const end = lines[i+1]?.[0] ?? video.duration;
+        if (at < end) subtitles.addCue(new VTTCue(at,end,text));
+      });
+      subtitles.mode = mode;
+    });
+  }
   let current = 0;
   const play = index => {
     if (!film.open) return;
