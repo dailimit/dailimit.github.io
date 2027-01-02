@@ -70,6 +70,7 @@ permalink: /ja/calculator/
   <script src="/daily-budget-local.js?v=19" defer></script>
   
   <link rel="stylesheet" href="/dailimit-ui.css?v=47">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Dailimit – 1日の予算を計算","url":"https://dailimit.github.io/ja/calculator/","inLanguage":"ja","applicationCategory":"FinanceApplication","operatingSystem":"Any","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"EUR","url":"https://dailimit.github.io/ja/calculator/#pricing"}}</script>
 </head>
 <body class="localized">
   <a class="skip" href="#main">本文へ移動</a>
@@ -121,6 +122,7 @@ permalink: /ja/calculator/
             <input id="spent" type="text" inputmode="decimal" autocomplete="off"  data-error="0以上の正しい金額を入力してください。" aria-describedby="spent-help"><p id="spent-help" class="calculator-help">残高や支払いに反映済みの買い物は除いてください。</p></div>
           <p class="calculator-error" id="calculation-error" role="alert" hidden></p>
           <button type="submit" class="button">1日の予算を計算する</button>
+          <p class="calculator-help" id="pricing">すべて無料。サブスクリプションも会員登録も不要です。</p>
           <noscript><p class="calculator-help">計算するには JavaScript を有効にしてください。</p></noscript>
           <p class="calculator-help">計算はブラウザ内で行います。入力した金額がこの端末の外に送られることはありません。</p>
         </form>
